@@ -1,0 +1,90 @@
+/* ===== FARBEN: hier ändern, dann ändert sich die ganze Seite ===== */
+:root {
+  --blau: #1e3a8a;
+  --dunkelblau: #14275f;
+  --hellblau: #7cc0ff;
+  --text: #17213d;
+  --weiss: #ffffff;
+  color-scheme: light;
+}
+
+/* ===== GRUNDLAGEN ===== */
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--weiss);
+  color: var(--text);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+img { max-width: 100%; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--hellblau); outline-offset: 3px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(34px, 4.6vw, 52px); line-height: 1.07; letter-spacing: -0.02em; }
+h2 { font-size: clamp(32px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 32px; }
+h3 { font-size: 23px; line-height: 1.25; margin-bottom: 8px; }
+small { font-size: 14px; }
+
+/* Abstand links und rechts: auf großen Bildschirmen bleibt der Inhalt mittig */
+header, section, footer { padding: 72px max(20px, calc((100% - 1160px) / 2)); }
+
+/* Nebeneinander, auf dem Handy automatisch untereinander */
+.spalten { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px; }
+
+/* ===== HINWEIS UND MENÜ ===== */
+.hinweis { background: var(--hellblau); padding: 6px 20px; text-align: center; font-size: 14px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-block: 12px; }
+.logo { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 700; text-decoration: none; }
+.logo img { width: 46px; border-radius: 50%; }
+nav { display: flex; gap: 20px; }
+nav a { padding: 10px 0; font-size: 16px; text-decoration: none; }
+nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+/* ===== START ===== */
+#start {
+  display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center;
+  padding-block: 48px; background: var(--blau); color: var(--weiss);
+}
+#start p { margin: 20px 0 28px; font-size: 19px; max-width: 34em; }
+#start img { display: block; width: 100%; }
+.knopf { display: inline-block; padding: 13px 26px; border-radius: 99px; background: var(--weiss); color: var(--blau); font-weight: 650; text-decoration: none; }
+.knopf:hover { background: var(--hellblau); color: var(--text); }
+
+/* ===== LEISTUNGEN ===== */
+#leistungen article { padding: 32px; border-radius: 20px; background: var(--blau); color: var(--weiss); }
+#leistungen h3 { font-size: 28px; }
+#leistungen small { display: block; margin-top: 24px; color: var(--hellblau); }
+ul, ol { list-style: none; margin: 0; padding: 0; }
+#leistungen li { padding: 11px 0; border-bottom: 1px solid #4a63ab; }
+
+/* ===== WARUM WIR ===== */
+#warum { background: var(--hellblau); }
+#warum .spalten { gap: 36px; }
+
+/* ===== ABLAUF: die Nummern zählt der Browser selbst ===== */
+#ablauf ol { counter-reset: schritt; }
+#ablauf li { counter-increment: schritt; display: grid; grid-template-columns: 56px 1fr 2fr; gap: 4px 20px; align-items: center; padding: 22px 0; border-top: 1px solid #ccd3e4; }
+#ablauf li::before { content: counter(schritt); width: 48px; line-height: 48px; border-radius: 50%; background: var(--blau); color: var(--weiss); text-align: center; font-weight: 700; }
+#ablauf h3 { margin: 0; }
+
+/* ===== TEAM ===== */
+#team { background: #eaf4ff; }
+.foto { display: grid; place-items: center; width: 132px; height: 132px; margin-bottom: 16px; border-radius: 50%; object-fit: cover; background: var(--hellblau); }
+
+/* ===== KONTAKT UND FUSSZEILE ===== */
+#kontakt { background: var(--blau); color: var(--weiss); }
+#kontakt .spalten { margin-top: 32px; font-size: 21px; }
+#kontakt small { display: block; color: var(--hellblau); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-block: 28px; background: var(--dunkelblau); color: var(--weiss); font-size: 15px; }
+
+/* ===== HANDY UND SCHMALE FENSTER ===== */
+@media (max-width: 760px) {
+  header, section, footer { padding-block: 52px; }
+  header { padding-block: 10px 4px; }
+  footer { padding-block: 28px; }
+  #ablauf li { grid-template-columns: 56px 1fr; }
+  #ablauf li p { grid-column: 2; }
+  #start { grid-template-columns: 1fr; gap: 28px; padding-block: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
