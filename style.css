@@ -67,6 +67,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 #ablauf li { counter-increment: schritt; display: grid; grid-template-columns: 56px 1fr 2fr; gap: 4px 20px; align-items: center; padding: 22px 0; border-top: 1px solid #ccd3e4; }
 #ablauf li::before { content: counter(schritt); width: 48px; line-height: 48px; border-radius: 50%; background: var(--blau); color: var(--weiss); text-align: center; font-weight: 700; }
 #ablauf h3 { margin: 0; }
+#ablauf h3 small { display: block; font-weight: 400; }
+#ablauf > p { margin: -16px 0 32px; font-size: 19px; }
 
 /* ===== TEAM ===== */
 #team { background: #eaf4ff; }
