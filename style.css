@@ -58,6 +58,12 @@ nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
 ul, ol { list-style: none; margin: 0; padding: 0; }
 #leistungen li { padding: 11px 0; border-bottom: 1px solid #4a63ab; }
 
+/* ===== GEBÄUDE ===== */
+#gebaeude { background: var(--dunkelblau); color: var(--weiss); }
+#gebaeude p { max-width: 34em; margin: -16px 0 32px; font-size: 19px; }
+#gebaeude ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); column-gap: 40px; }
+#gebaeude li { padding: 14px 0; border-top: 1px solid #4a63ab; font-size: 21px; font-weight: 600; }
+
 /* ===== WARUM WIR ===== */
 #warum { background: var(--hellblau); }
 #warum .spalten { gap: 36px; }
