@@ -81,6 +81,11 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 #team { background: #eaf4ff; }
 .foto { display: grid; place-items: center; width: 132px; height: 132px; margin-bottom: 16px; border-radius: 50%; object-fit: cover; background: var(--hellblau); }
 
+/* ===== IMPRESSUM UND DATENSCHUTZ ===== */
+.text h2 { font-size: 24px; margin: 36px 0 8px; }
+.text p { max-width: 42em; overflow-wrap: anywhere; }
+mark { background: #ffe37a; padding: 0 4px; }
+
 /* ===== KONTAKT UND FUSSZEILE ===== */
 #kontakt { background: var(--blau); color: var(--weiss); }
 #kontakt .spalten { margin-top: 32px; font-size: 21px; }
