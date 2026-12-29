@@ -8,27 +8,24 @@ Jede Änderung, die du hier speicherst, ist nach wenigen Minuten online.
 ## Was liegt wo?
 
 ```
-index.html          Startseite: alle Texte
-impressum.html      Impressum
-datenschutz.html    Datenschutz
-style.css           Aussehen: Farben, Schriftgrößen, Abstände
-bilder/             Logo und Zeichnung vom Gebäude
-CNAME               Verbindung zur Domain, nicht ändern
-README.md           Diese Anleitung
+index.html                  Startseite: fast alle Texte
+projekte.html               Seite mit den Projekten
+impressum.html              Impressum
+datenschutz.html            Datenschutz
+404.html                    Erscheint, wenn es eine Adresse nicht gibt
+style.css                   Aussehen: Farben, Schriftgrößen, Abstände
+menue.js                    Klappmenü am Handy
 
-variante-2/         Zweite Fassung der Website, mit eigener Anleitung
-variante-3/         Dritte Fassung, wie Variante 2, aber mit Klappmenü
+bilder/haus.svg             Zeichnung mit dem fließenden Strom
+bilder/musterprojekt.svg    Zeichnung vom Musterprojekt
+bilder/vorschau.jpg         Bild, das beim Verschicken des Links erscheint
+bilder/logo.png             Logo
 
-band/               Website von Flora Falls, getrennt von allem anderen
+schriften/                  Schrift Barlow, frei nutzbar
+band/                       Website von Flora Falls, getrennt von allem anderen
+CNAME                       Verbindung zur Domain, nicht ändern
+README.md                   Diese Anleitung
 ```
-
-## Drei Varianten
-
-- **Variante 1** ist die Hauptseite: https://ibpk-berlin.de
-- **Variante 2** wird weiter ausgebaut: https://ibpk-berlin.de/variante-2/ Sie hat eine [eigene Anleitung](variante-2/README.md).
-- **Variante 3** ist ein älterer Stand von Variante 2 mit drei Strichen als Menü, auch am Computer: https://ibpk-berlin.de/variante-3/
-
-Alle verlinken oben aufeinander. Jede Variante hat eigene Texte und Dateien. Eine Änderung in einer Variante ändert die anderen nicht. Nur Impressum und Datenschutz benutzen alle gemeinsam.
 
 ## So änderst du etwas am Handy
 
@@ -47,33 +44,59 @@ Alle verlinken oben aufeinander. Jede Variante hat eigene Texte und Dateien. Ein
 
 ## Was ändere ich wo?
 
-Das hier gilt für Variante 1, also die Hauptseite.
-
-In `index.html` steht über jedem Abschnitt eine Überschrift, zum Beispiel `===== LEISTUNGEN =====`.
+Über jedem Abschnitt steht eine Überschrift, zum Beispiel `===== LEISTUNGEN =====`.
 
 | Ich möchte ändern | Datei | Abschnitt |
 |---|---|---|
 | Große Überschrift und Einleitung | `index.html` | START |
-| Leistungen | `index.html` | LEISTUNGEN |
+| Leistungen und ihre Erklärungen | `index.html` | LEISTUNGEN |
 | Gebäudearten und bisherige Erfahrung | `index.html` | GEBÄUDE |
 | Unsere Stärken | `index.html` | WAS UNS AUSMACHT |
 | Leistungsphasen | `index.html` | ABLAUF |
+| Kurzer Text zum Projekt | `index.html` | PROJEKT |
+| Ganze Projektgeschichte | `projekte.html` | EIN PROJEKT |
 | Namen und Fotos | `index.html` | TEAM |
+| Häufige Fragen | `index.html` | FRAGEN |
 | E-Mail, Telefon, Adresse | `index.html` | KONTAKT |
-| Hellblauer Hinweis ganz oben | `index.html` | über MENÜ, Zeile mit `class="hinweis"` |
-| Gruß und Knopf ganz unten | `index.html` | Gruß |
+| Link zu Flora Falls ganz unten | `index.html` | LINK ZUR BAND |
+| Menü und Hinweis ganz oben | `index.html` **und** `projekte.html` | MENÜ |
+| Text beim Verschicken des Links | `index.html` **und** `projekte.html` | KOPF, Zeilen mit `og:` |
 | Rechtliche Angaben | `impressum.html` und `datenschutz.html` | gelbe Stellen mit `<mark>` |
-| Farben | `style.css` | FARBEN, ganz oben |
+| Farben der Website | `style.css` | FARBEN |
+| Farben und Animation vom Haus | `bilder/haus.svg` | ganz oben, dort erklärt |
 
 ## Beispiele
 
-### Einen Punkt in einer Liste ergänzen
+### Eine Leistung ergänzen
 
-Kopiere eine ganze Zeile, füge sie darunter ein und ändere den Text:
+Zwischen `<b>` und `</b>` steht der Name, dahinter die Erklärung. Kopiere eine ganze Zeile und ändere beides:
 
 ```html
-<li>Beleuchtung</li>
-<li>Notbeleuchtung</li>
+<li><b>Beleuchtung</b> Licht für innen und außen, auch für den Notfall</li>
+```
+
+### Eine Frage ergänzen
+
+Kopiere alles von `<details>` bis `</details>` und füge es darunter ein:
+
+```html
+<details>
+  <summary>Hier steht die Frage?</summary>
+  <p>Hier steht die Antwort.</p>
+</details>
+```
+
+### Ein Projekt ergänzen
+
+Kopiere in `projekte.html` alles von `<article>` bis `</article>` und füge es darunter ein. Bei einem echten Projekt löschst du die Zeile mit „Musterprojekt, frei erfunden“.
+
+### Ein Teamfoto einsetzen
+
+1. Lade das Foto in den Ordner `bilder` hoch: **Add file**, dann **Upload files**. Benenne es ohne Leerzeichen und Umlaute, zum Beispiel `max.jpg`.
+2. Ersetze in `index.html` die Zeile `<div class="foto">Foto</div>` durch:
+
+```html
+<img class="foto" src="bilder/max.jpg" alt="Max Mustermann">
 ```
 
 ### E-Mail oder Telefon ändern
@@ -88,30 +111,15 @@ Beides steht **zweimal** in der Zeile: einmal für den Link und einmal sichtbar.
 - Hinter `tel:` steht die Nummer ohne Leerzeichen, mit `+49` statt der ersten Null.
 - `&nbsp;` ist ein Leerzeichen, an dem die Zeile nicht umbricht.
 
-### Ein Teamfoto einsetzen
-
-1. Öffne den Ordner `bilder`, tippe auf **Add file** und dann **Upload files**. Benenne das Foto ohne Leerzeichen und Umlaute, zum Beispiel `max.jpg`.
-2. Ersetze in `index.html` diese Zeile:
-
-```html
-<div class="foto">Foto</div>
-```
-
-durch diese:
-
-```html
-<img class="foto" src="bilder/max.jpg" alt="Max Mustermann">
-```
-
 ### Eine Farbe ändern
 
-Ganz oben in `style.css` steht zum Beispiel `--blau: #1e3a8a;`. Ändere nur den Wert hinter dem Doppelpunkt. Die Farbe ändert sich dann überall. Farbwerte findest du, wenn du nach „Color Picker“ suchst.
+Ganz oben in `style.css` steht zum Beispiel `--strom: #f0a020;`. Ändere nur den Wert hinter dem Doppelpunkt. Die Farbe ändert sich dann überall, nur im Haus nicht: Dessen Farben stehen in `bilder/haus.svg`. Farbwerte findest du, wenn du nach „Color Picker“ suchst.
 
-**Danach wichtig:** Erhöhe in `index.html`, `impressum.html` und `datenschutz.html` die Zahl in dieser Zeile um 1. Sonst zeigen Handys noch das alte Aussehen.
+**Danach wichtig:** Erhöhe in allen fünf HTML-Dateien die Zahl hinter `style.css?v=` um 1. Bei `bilder/haus.svg` machst du dasselbe hinter `haus.svg?v=` in `index.html`. Sonst zeigen Handys noch die alte Fassung.
 
-```html
-<link rel="stylesheet" href="style.css?v=6">
-```
+### Das Vorschaubild ändern
+
+Ersetze `bilder/vorschau.jpg` durch ein Bild mit 1200 × 630 Pixeln. WhatsApp und andere merken sich die alte Vorschau oft eine Weile.
 
 ## Wenn etwas kaputt ist
 
@@ -127,13 +135,19 @@ Häufige Ursachen:
 - Ein Teil wie `</li>` oder `</p>` am Ende fehlt.
 - Der Dateiname eines Bildes ist anders geschrieben. Groß und klein zählt.
 
+## Frühere Varianten
+
+Zum Vergleichen gab es drei Varianten. Variante 2 ist jetzt die Website. Die beiden anderen kannst du dir im [alten Stand](https://github.com/KukasLee/webseiten-entwurf-ingenieurburo-elektrotechnik/tree/eec873c) noch ansehen: Variante 1 liegt dort ganz oben, Variante 3 im Ordner `variante-3`.
+
 ## Bevor es richtig losgeht
 
 - [ ] Impressum und Datenschutz ausfüllen und prüfen lassen
 - [ ] Team und Kontakt ausfüllen
-- [ ] Bei Variante 2 zusätzlich die Liste in ihrer eigenen Anleitung abhaken
+- [ ] Musterprojekt ersetzen oder löschen, in `index.html` und `projekte.html`
 - [ ] Klären, welche früheren Projekte genannt werden dürfen
-- [ ] Hellblauen Hinweis oben und Gruß unten löschen
-- [ ] In allen drei HTML-Dateien die Zeile mit `noindex` löschen, damit Google die Website findet
+- [ ] Leistungen, Stärken und Antworten auf die Fragen fachlich prüfen
+- [ ] Hinweis ganz oben und „(Entwurf)“ in den `og:`-Zeilen löschen
+- [ ] Link zu Flora Falls löschen
+- [ ] In allen HTML-Dateien außer `404.html` die Zeile mit `noindex` löschen, damit Google die Website findet
 
 **Achtung:** Dieses Projekt ist öffentlich. Auch gelöschte Texte bleiben in alten Versionen sichtbar. Schreib nie Passwörter oder private Daten hinein.

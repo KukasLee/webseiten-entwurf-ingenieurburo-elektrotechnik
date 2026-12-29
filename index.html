@@ -9,19 +9,31 @@
   <meta name="description" content="Planung von Elektrotechnik und Fernmeldetechnik in Berlin">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="bilder/logo.png">
-  <link rel="stylesheet" href="style.css?v=6"> <!-- Nach jeder Änderung an style.css die Zahl in allen drei Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="style.css?v=8"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <script src="menue.js" defer></script>
+  <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
+  <meta property="og:title" content="PlanKubik, Ingenieurbüro in Berlin (Entwurf)">
+  <meta property="og:description" content="Wir planen Strom und Datennetze für Ihr Gebäude.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ibpk-berlin.de/">
+  <meta property="og:image" content="https://ibpk-berlin.de/bilder/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 </head>
 
 <body>
 
-  <p class="hinweis">Nur eine Idee: Das Büro ist noch nicht gegründet, Team und Kontakt sind Platzhalter. Vergleichen: <a href="variante-2/index.html">Variante 2</a> oder <a href="variante-3/index.html">Variante 3</a></p>
+  <p class="hinweis">Nur eine Idee: Das Büro ist noch nicht gegründet, Team und Kontakt sind Platzhalter.</p>
 
-  <!-- ===== MENÜ ===== -->
+  <!-- ===== MENÜ: am Computer eine Zeile, am Handy drei Striche. Steht genauso in projekte.html, immer beide ändern. ===== -->
   <header>
     <a class="logo" href="#start"><img src="bilder/logo.png" alt=""> PlanKubik</a>
-    <nav>
+    <button type="button" class="auf" popovertarget="menue" aria-label="Menü öffnen"><i></i><i></i><i></i></button>
+    <nav id="menue" popover>
+      <button type="button" class="zu" popovertarget="menue" popovertargetaction="hide" aria-label="Menü schließen"><i></i><i></i><i></i></button>
       <a href="#leistungen">Leistungen</a>
       <a href="#ablauf">Ablauf</a>
+      <a href="projekte.html">Projekte</a>
       <a href="#team">Team</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
@@ -32,38 +44,37 @@
   <!-- ===== START ===== -->
   <section id="start">
     <div>
-      <h1>Wir planen Strom und Datennetze für&nbsp;Ihr&nbsp;Gebäude</h1>
+      <h1>Wir planen Strom und Datennetze für Ihr Gebäude</h1>
       <p>Wir sind ein Ingenieurbüro für technische Gebäudeausrüstung in Berlin-Kreuzberg und arbeiten für Bauherren, Architekturbüros und Generalplaner.</p>
       <a class="knopf" href="#kontakt">Projekt besprechen</a>
     </div>
-    <img src="bilder/gebaeude.svg" alt="Schnitt durch ein Gebäude mit Photovoltaik, Beleuchtung, Netzwerk, Verteilung und Ladestation">
+    <!-- Als object statt img, damit die Animation in der Zeichnung laufen kann. Nach einer Änderung an haus.svg die Zahl um 1 erhöhen. -->
+    <object id="haus" tabindex="-1" type="image/svg+xml" data="bilder/haus.svg?v=2" role="img" aria-label="Haus in vier Ebenen: Photovoltaik auf dem Dach, darunter Arbeitsplätze, Netzwerk und im Keller Verteilung und Ladestation, verbunden durch Leitungen für Strom und Daten"></object>
   </section>
 
-  <!-- ===== LEISTUNGEN ===== -->
+  <!-- ===== LEISTUNGEN: strom und daten bestimmen die Farbe der Leitung ===== -->
   <section id="leistungen">
     <h2>Leistungen</h2>
     <div class="spalten">
 
-      <article>
-        <h3>Elektrotechnik</h3>
+      <article class="strom">
+        <h3>Elektrotechnik <small>Kostengruppe 440</small></h3>
         <ul>
-          <li>Stromversorgung und Verteilung</li>
-          <li>Beleuchtung</li>
-          <li>Blitzschutz und Erdung</li>
-          <li>Photovoltaik</li>
+          <li><b>Stromversorgung und Verteilung</b> Vom Hausanschluss bis zur Steckdose</li>
+          <li><b>Beleuchtung</b> Licht für innen und außen, auch für den Notfall</li>
+          <li><b>Blitzschutz und Erdung</b> Schutz für Gebäude und Geräte bei Blitz und Überspannung</li>
+          <li><b>Photovoltaik</b> Strom vom eigenen Dach, auf Wunsch mit Speicher</li>
         </ul>
-        <small>Kostengruppe 440</small>
       </article>
 
-      <article>
-        <h3>Fernmeldetechnik</h3>
+      <article class="daten">
+        <h3>Fernmeldetechnik <small>Kostengruppe 450</small></h3>
         <ul>
-          <li>Datennetze</li>
-          <li>Telefonie</li>
-          <li>Brand- und Einbruchmeldeanlagen</li>
-          <li>Sprech- und Videoanlagen</li>
+          <li><b>Datennetze</b> Leitungen, Verteiler und WLAN für alle Räume</li>
+          <li><b>Telefonie</b> Telefonanlagen und ihre Anschlüsse</li>
+          <li><b>Brand- und Einbruchmeldeanlagen</b> Erkennen Gefahren früh und schlagen Alarm</li>
+          <li><b>Sprech- und Videoanlagen</b> Klingel, Türöffner und Kameras am Eingang</li>
         </ul>
-        <small>Kostengruppe 450</small>
       </article>
 
     </div>
@@ -72,18 +83,17 @@
   <!-- ===== GEBÄUDE ===== -->
   <section id="gebaeude">
     <h2>Wofür wir planen</h2>
-    <p>Wir planen Neubauten und Umbauten, ob klein oder groß.</p>
+    <p>Unser Schwerpunkt sind Gebäude, in denen Strom und Daten zuverlässig laufen müssen, im Neubau und im Bestand.</p>
     <ul>
-      <li>Wohnhäuser</li>
-      <li>Büros</li>
+      <li>Bahnhöfe</li>
+      <li>Justizbauten</li>
+      <li>Bürogebäude</li>
       <li>Schulen und Kitas</li>
       <li>Gewerbe</li>
       <li>Industrie</li>
       <li>Kultur und Sport</li>
-      <li>Justizbauten</li>
-      <li>Bahnhöfe</li>
     </ul>
-    <p>Aus unserer bisherigen Arbeit bringen wir Erfahrung mit Wohnungen, Büros, Bahnhöfen und Gebäuden mit hohen Sicherheitsanforderungen mit.</p>
+    <p>Wir haben bereits an Bahnhöfen, Bürogebäuden und Gebäuden mit hohen Sicherheitsanforderungen gearbeitet.</p>
   </section>
 
   <!-- ===== WAS UNS AUSMACHT ===== -->
@@ -91,45 +101,60 @@
     <h2>Was uns ausmacht</h2>
     <div class="spalten">
       <div>
-        <h3>Aufeinander abgestimmt</h3>
-        <p>Strom und Datennetze planen wir zusammen. Sie haben dafür einen Ansprechpartner.</p>
+        <h3>Abgestimmte Planung</h3>
+        <p>Leitungswege, Schächte und Technikräume für Strom und Daten planen wir gemeinsam. Das vermeidet Konflikte auf der Baustelle.</p>
       </div>
       <div>
-        <h3>Gut vorbereitet</h3>
-        <p>Eigene Vorlagen für Pläne, Berichte und Leistungsverzeichnisse sparen in jedem Projekt Zeit.</p>
+        <h3>Direkt mit den Ingenieuren</h3>
+        <p>Sie sprechen mit den Menschen, die Ihr Projekt planen, vom ersten Konzept bis zur Abnahme.</p>
       </div>
       <div>
         <h3>Unabhängig</h3>
-        <p>Wir setzen auf europäische und quelloffene Software, wo es für Sie keinen Nachteil hat.</p>
+        <p>Wir verkaufen keine Anlagen und sind an keinen Hersteller gebunden. Wir empfehlen, was zu Ihrem Gebäude passt.</p>
       </div>
     </div>
   </section>
 
-  <!-- ===== ABLAUF ===== -->
+  <!-- ===== ABLAUF: jeder Punkt auf der Leitung ist eine Leistungsphase ===== -->
   <section id="ablauf">
     <h2>So arbeiten wir</h2>
     <p>Wir begleiten Ihr Projekt in allen neun Leistungsphasen der HOAI.</p>
     <ol>
       <li>
+        <div class="phasen" aria-hidden="true"><b>1</b><b>2</b></div>
         <h3>Beraten <small>Leistungsphasen 1 und 2</small></h3>
         <p>Wir klären, was Ihr Gebäude braucht, und entwickeln ein erstes Konzept.</p>
       </li>
       <li>
+        <div class="phasen" aria-hidden="true"><b>3</b><b>4</b><b>5</b></div>
         <h3>Planen <small>Leistungsphasen 3 bis 5</small></h3>
         <p>Wir berechnen die Anlagen und erstellen Pläne, Schemen und Berichte, vom Entwurf bis zur Ausführung.</p>
       </li>
       <li>
+        <div class="phasen" aria-hidden="true"><b>6</b><b>7</b></div>
         <h3>Ausschreiben <small>Leistungsphasen 6 und 7</small></h3>
         <p>Wir schreiben das Leistungsverzeichnis, prüfen die Angebote und helfen bei der Vergabe.</p>
       </li>
       <li>
+        <div class="phasen" aria-hidden="true"><b>8</b><b>9</b></div>
         <h3>Begleiten <small>Leistungsphasen 8 und 9</small></h3>
         <p>Wir überwachen die Ausführung auf der Baustelle und sind auch nach der Abnahme für Sie da.</p>
       </li>
     </ol>
   </section>
 
-  <!-- ===== TEAM: für ein Foto den Kreis ersetzen durch <img class="foto" src="bilder/name.jpg" alt="Name"> ===== -->
+  <!-- ===== PROJEKT: kurzer Anreißer, die ganze Geschichte steht in projekte.html. Frei erfunden, vor dem Start ersetzen. ===== -->
+  <section class="projekt">
+    <img src="bilder/musterprojekt.svg" width="640" height="560" alt="Zeichnung eines Bürohauses mit Photovoltaik auf dem Dach und zwei Ladestationen">
+    <div>
+      <p class="muster">Musterprojekt, frei erfunden</p>
+      <h2>Neue Technik für ein altes Bürohaus</h2>
+      <p>Ein Bürohaus aus den 1970er-Jahren bekommt eine neue Stromversorgung und ein neues Datennetz. Der Umbau läuft Etage für Etage, damit im Haus weitergearbeitet werden kann.</p>
+      <a class="knopf" href="projekte.html">Projekt ansehen</a>
+    </div>
+  </section>
+
+  <!-- ===== TEAM: für ein Foto die Zeile mit "Foto" ersetzen durch <img class="foto" src="bilder/name.jpg" alt="Name"> ===== -->
   <section id="team">
     <h2>Drei Ingenieure, ein Büro</h2>
     <div class="spalten">
@@ -151,13 +176,40 @@
     </div>
   </section>
 
+  <!-- ===== FRAGEN: Antwort klappt beim Antippen auf. Für eine neue Frage alles von <details> bis </details> kopieren. ===== -->
+  <section id="fragen">
+    <h2>Häufige Fragen</h2>
+    <div>
+      <details>
+        <summary>Wann sollten wir Sie dazuholen?</summary>
+        <p>Am besten schon beim ersten Konzept. Platz für Technikräume und Leitungswege lässt sich am Anfang leicht einplanen, später oft nur mit Umbauten.</p>
+      </details>
+      <details>
+        <summary>Was ist der Unterschied zu einer Elektrofirma?</summary>
+        <p>Wir planen die Anlagen, holen Angebote ein und überwachen die Ausführung. Eingebaut werden sie von einer Elektrofirma.</p>
+      </details>
+      <details>
+        <summary>Was kostet die Planung?</summary>
+        <p>Das hängt davon ab, wie groß und aufwendig Ihr Projekt ist und welche Leistungsphasen Sie brauchen. Das Honorar vereinbaren wir mit Ihnen, bevor wir anfangen.</p>
+      </details>
+      <details>
+        <summary>Was brauchen Sie für ein erstes Gespräch?</summary>
+        <p>Die Adresse, vorhandene Pläne und eine grobe Vorstellung, was gebaut werden soll. Wenn noch etwas fehlt, klären wir das gemeinsam.</p>
+      </details>
+    </div>
+  </section>
+
   <!-- ===== KONTAKT ===== -->
   <section id="kontakt">
-    <h2>Kontakt</h2>
+    <h2>Was möchten Sie bauen?</h2>
     <p>Erzählen Sie uns von Ihrem Projekt.</p>
+    <!-- E-Mail und Telefon stehen je einmal im Link und einmal sichtbar: immer beide ändern -->
+    <p class="knoepfe">
+      <a class="knopf" href="mailto:info@example.com?subject=Projektanfrage">Projekt anfragen</a>
+      <a class="knopf telefon" href="tel:+493023125000">030&nbsp;23125&nbsp;000&nbsp;anrufen</a>
+    </p>
     <div class="spalten">
       <p><small>E-Mail</small> <a href="mailto:info@example.com">info@example.com</a></p>
-      <p><small>Telefon</small> <a href="tel:+493023125000">030&nbsp;23125&nbsp;000</a></p>
       <p><small>Adresse</small> Musterstraße 1<br>10999 Berlin</p>
     </div>
   </section>
@@ -170,13 +222,8 @@
     <p><a href="impressum.html">Impressum</a> &nbsp; <a href="datenschutz.html">Datenschutz</a></p>
   </footer>
 
-  <!-- Gruß: Zum Entfernen die nächsten sechs Zeilen löschen -->
-  <div class="gruss">
-    <p>HEY BREA ;)</p>
-    <a class="knopf" href="band/index.html">Zur Band-Seite</a>
-    <a class="knopf" href="variante-2/index.html">Zu Variante 2</a>
-    <a class="knopf" href="variante-3/index.html">Zu Variante 3</a>
-  </div>
+  <!-- ===== LINK ZUR BAND: vor dem echten Start löschen, zusammen mit der Zeile darunter ===== -->
+  <p class="band"><a class="knopf" href="band/index.html">Zur Band-Seite von Flora Falls</a></p>
 
 </body>
 </html>
