@@ -28,6 +28,8 @@ band/               Website von Flora Falls, getrennt von allem anderen
 
 Beide verlinken oben aufeinander. Variante 2 hat eine eigene `index.html` und `style.css` im Ordner `variante-2`. Wenn du einen Text änderst, ändere ihn in beiden, solange ihr noch vergleicht. Impressum und Datenschutz benutzen beide gemeinsam.
 
+In Variante 2 gibt es zusätzlich ein **Musterprojekt**. Es ist frei erfunden und so gekennzeichnet. Ersetze es vor dem Start durch ein echtes Projekt oder lösche den Abschnitt PROJEKT.
+
 ## So änderst du etwas am Handy
 
 1. Tippe oben in der Dateiliste auf die Datei, zum Beispiel `index.html`.
@@ -127,6 +129,7 @@ Häufige Ursachen:
 
 - [ ] Impressum und Datenschutz ausfüllen und prüfen lassen
 - [ ] Team und Kontakt ausfüllen
+- [ ] Musterprojekt in Variante 2 ersetzen oder löschen
 - [ ] Klären, welche früheren Projekte genannt werden dürfen
 - [ ] Hellblauen Hinweis oben und Gruß unten löschen
 - [ ] In allen drei HTML-Dateien die Zeile mit `noindex` löschen, damit Google die Website findet

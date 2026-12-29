@@ -9,7 +9,7 @@
   <meta name="description" content="Planung von Elektrotechnik und Fernmeldetechnik in Berlin">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="bilder/logo.png">
-  <link rel="stylesheet" href="style.css?v=1"> <!-- Nach jeder Änderung an style.css die Zahl um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="style.css?v=2"> <!-- Nach jeder Änderung an style.css die Zahl um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
 </head>
 
 <body>
@@ -36,7 +36,11 @@
       <p>Wir sind ein Ingenieurbüro für technische Gebäudeausrüstung in Berlin-Kreuzberg und arbeiten für Bauherren, Architekturbüros und Generalplaner.</p>
       <a class="knopf" href="#kontakt">Projekt besprechen</a>
     </div>
-    <img src="bilder/haus.svg" width="620" height="790" alt="Haus in vier Ebenen: Photovoltaik auf dem Dach, darunter Arbeitsplätze, Netzwerk und im Keller Verteilung und Ladestation, verbunden durch Leitungen für Strom und Daten">
+    <!-- Zwei gleiche Bilder liegen übereinander: unten ohne Strom, oben mit. Beim Scrollen wird das obere sichtbar. -->
+    <div class="haus">
+      <img src="bilder/haus-aus.svg" width="620" height="790" alt="">
+      <img src="bilder/haus.svg" width="620" height="790" alt="Haus in vier Ebenen: Photovoltaik auf dem Dach, darunter Arbeitsplätze, Netzwerk und im Keller Verteilung und Ladestation, verbunden durch Leitungen für Strom und Daten">
+    </div>
   </section>
 
   <!-- ===== LEISTUNGEN: strom und daten bestimmen die Farbe der Leitung ===== -->
@@ -131,6 +135,26 @@
     </ol>
   </section>
 
+  <!-- ===== PROJEKT: frei erfunden. Vor dem echten Start durch ein echtes Projekt ersetzen oder löschen. ===== -->
+  <section id="projekt">
+    <img src="bilder/musterprojekt.svg" width="640" height="560" alt="Zeichnung eines Bürohauses mit Photovoltaik auf dem Dach und zwei Ladestationen">
+    <div>
+      <p class="muster">Musterprojekt, frei erfunden</p>
+      <h2>Neue Technik für ein altes Bürohaus</h2>
+      <p>Ein Bürohaus aus den 1970er-Jahren bekommt eine neue Stromversorgung und ein neues Datennetz. Der Umbau läuft Etage für Etage, damit im Haus weitergearbeitet werden kann.</p>
+      <dl>
+        <dt>Gebäude</dt>
+        <dd>Umbau, 4 Etagen, 1.800 m²</dd>
+        <dt>Elektrotechnik</dt>
+        <dd>Hauptverteilung, Beleuchtung, Photovoltaik und Ladestationen</dd>
+        <dt>Fernmeldetechnik</dt>
+        <dd>Datennetz, Brandmeldeanlage und Sprechanlage</dd>
+        <dt>Leistungsphasen</dt>
+        <dd>1 bis 9</dd>
+      </dl>
+    </div>
+  </section>
+
   <!-- ===== TEAM: für ein Foto den Kreis ersetzen durch <img class="foto" src="bilder/name.jpg" alt="Name"> ===== -->
   <section id="team">
     <h2>Drei Ingenieure, ein Büro</h2>
@@ -155,11 +179,15 @@
 
   <!-- ===== KONTAKT ===== -->
   <section id="kontakt">
-    <h2>Kontakt</h2>
+    <h2>Was möchten Sie bauen?</h2>
     <p>Erzählen Sie uns von Ihrem Projekt.</p>
+    <!-- E-Mail und Telefon stehen je einmal im Link und einmal sichtbar: immer beide ändern -->
+    <p class="knoepfe">
+      <a class="knopf" href="mailto:info@example.com?subject=Projektanfrage">Projekt anfragen</a>
+      <a class="knopf telefon" href="tel:+493023125000">030&nbsp;23125&nbsp;000&nbsp;anrufen</a>
+    </p>
     <div class="spalten">
       <p><small>E-Mail</small> <a href="mailto:info@example.com">info@example.com</a></p>
-      <p><small>Telefon</small> <a href="tel:+493023125000">030&nbsp;23125&nbsp;000</a></p>
       <p><small>Adresse</small> Musterstraße 1<br>10999 Berlin</p>
     </div>
   </section>

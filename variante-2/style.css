@@ -176,6 +176,33 @@ nav a:hover {
   background: var(--daten);
 }
 
+/* ===== HAUS: beim Scrollen geht von unten nach oben der Strom an ===== */
+.haus {
+  position: relative;
+}
+.haus img + img {
+  position: absolute;
+  inset: 0;
+}
+/* Browser, die das nicht können, zeigen sofort das ganze Haus mit Strom */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .haus img + img {
+      animation: strom-an linear both;
+      animation-timeline: scroll();
+      animation-range: 0 360px;
+    }
+  }
+}
+@keyframes strom-an {
+  from {
+    clip-path: inset(62% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
 /* ===== LEISTUNGEN: eine Leitung mit Abzweigen ===== */
 .strom {
   --leitung: var(--strom);
@@ -297,10 +324,40 @@ nav a:hover {
   font-weight: 600;
 }
 
-/* ===== TEAM ===== */
-#team {
+/* ===== PROJEKT ===== */
+#projekt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px 72px;
+  align-items: center;
   background: var(--hell);
 }
+#projekt h2 {
+  margin-bottom: 16px;
+}
+.muster {
+  width: fit-content;
+  margin-bottom: 16px;
+  padding: 2px 12px;
+  background: var(--strom);
+  font-weight: 600;
+}
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  margin-top: 24px;
+}
+dt,
+dd {
+  padding: 9px 0;
+  border-top: 1px solid var(--linie);
+}
+dt {
+  padding-right: 28px;
+  font-weight: 600;
+}
+
+/* ===== TEAM ===== */
 .foto {
   display: grid;
   place-items: center;
@@ -318,6 +375,25 @@ nav a:hover {
 }
 #kontakt h2 {
   margin-bottom: 8px;
+}
+.knoepfe {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+#kontakt .knopf {
+  background: var(--strom);
+  color: var(--text);
+}
+#kontakt .telefon {
+  background: none;
+  box-shadow: inset 0 0 0 2px;
+  color: var(--weiss);
+}
+#kontakt .knopf:hover {
+  background: var(--weiss);
+  color: var(--text);
 }
 #kontakt .spalten {
   margin-top: 36px;
@@ -364,8 +440,14 @@ footer {
     padding-block: 24px;
   }
   #start,
-  #gebaeude {
+  #gebaeude,
+  #projekt {
     grid-template-columns: 1fr;
+  }
+  /* Am Handy steht das Haus weiter unten: Der Strom geht an, wenn es ins Bild kommt */
+  .haus img + img {
+    animation-timeline: view();
+    animation-range: cover 30% cover 62%;
   }
   #start {
     gap: 32px;
