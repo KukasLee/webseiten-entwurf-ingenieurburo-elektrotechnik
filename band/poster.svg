@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1330">
   <defs>
     <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a8c"/><stop offset="1" stop-color="#2a1747"/></linearGradient>
     <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".6"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></linearGradient>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6b24a"/><stop offset="1" stop-color="#b8481f"/></linearGradient>
   </defs>
   <!-- Vorhang -->
-  <rect width="800" height="1200" fill="url(#c)"/>
+  <rect width="800" height="1330" fill="url(#c)"/>
   <g fill="#23123d" opacity=".45">
     <path d="M60 0q24 420-6 860h34q22-440-2-860zM170 0q20 430 0 860h40q18-430-10-860zM300 0q14 430-8 860h34q22-430 0-860zM420 0q24 430 4 860h36q14-430-12-860zM550 0q16 430-6 860h38q20-430-4-860zM680 0q22 430 2 860h38q16-430-10-860z"/>
   </g>
@@ -13,7 +13,7 @@
   <path d="M170 0h60l230 860H20zM570 0h60l150 860H340z" fill="url(#l)"/>
   <path d="M150 0h100l-14 34h-72zM550 0h100l-14 34h-72z" fill="#111"/>
   <!-- Bühne -->
-  <path d="M0 850h800v350H0z" fill="#170c29"/>
+  <path d="M0 850h800v480H0z" fill="#170c29"/>
   <ellipse cx="400" cy="858" rx="380" ry="22" fill="#e8404a" opacity=".35"/>
 
   <!-- Sängerin -->

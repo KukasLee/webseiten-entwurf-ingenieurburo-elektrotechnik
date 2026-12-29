@@ -2,19 +2,19 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Your Band</title>
+  <title>Flora Falls (test version)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex"> <!-- Google soll die Seite nicht zeigen -->
+  <meta name="robots" content="noindex"> <!-- Google soll die Testseite nicht zeigen -->
   <link rel="icon" href="icon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3"> <!-- Zahl erhöhen, wenn style.css geändert wurde. Sonst zeigen Handys das alte Design. -->
 </head>
 <body>
 
-  <p class="note">Design draft. Name, dates, texts and prices are examples.</p>
+  <p class="note">Test version with sample drawings. Official site: <a href="https://www.florafallsmusic.com/">florafallsmusic.com</a></p>
 
   <!-- ===== NAME UND MENÜ ===== -->
   <header class="sand">
-    <h1 id="home"><img src="logo.svg" alt="Your Band"></h1>
+    <h1 id="home"><img src="logo.svg?v=3" alt="Flora Falls"></h1>
     <button type="button" class="open" popovertarget="menu" aria-label="Open menu"><i></i><i></i><i></i></button>
   </header>
   <!-- Am Handy klappt das Menü von rechts auf, am PC steht es als Zeile da -->
@@ -34,50 +34,77 @@
 
   <!-- ===== KONZERTE ===== -->
   <section id="gigs" class="sky two">
-    <!-- Plakat: Das Bild liegt hinten, Name und Termine stehen als Text darüber -->
+    <!-- Plakat: Städte und Daten holt es sich selbst aus der Liste darunter -->
     <div class="poster">
-      <img src="poster.svg" alt="Tour poster: a singer and a guitarist on stage">
-      <img class="name" src="logo-hell.svg" alt="">
+      <img src="poster.svg?v=3" alt="Tour poster: a singer and a guitarist on stage">
+      <img class="name" src="logo-hell.svg?v=3" alt="">
       <div class="dates" aria-hidden="true">
-        <p>On tour 2027</p>
-        <ul>
-          <li>5.3. The Little Café, <b>Berlin</b></li>
-          <li>6.3. Harbour Hall, <b>Hamburg</b></li>
-          <li>12.3. Garden Concert, <b>Leipzig</b></li>
-          <li>13.3. The Old Cinema, <b>Dresden</b></li>
-          <li>19.3. Folk Club, <b>Cologne</b></li>
-          <li>20.3. House Concert, <b>Munich</b></li>
-        </ul>
+        <p>Down Under 2027</p>
+        <ul id="plakat"></ul>
       </div>
     </div>
     <div>
-      <h2>On tour in 2027</h2>
-      <!-- Ein Konzert ist eine Zeile: Datum, Ort, Stadt -->
-      <ul>
-        <li><time>5 March</time> <span>The Little Café</span> <b>Berlin</b></li>
-        <li><time>6 March</time> <span>Harbour Hall</span> <b>Hamburg</b></li>
-        <li><time>12 March</time> <span>Garden Concert</span> <b>Leipzig</b></li>
-        <li><time>13 March</time> <span>The Old Cinema</span> <b>Dresden</b></li>
-        <li><time>19 March</time> <span>Folk Club</span> <b>Cologne</b></li>
-        <li><time>20 March</time> <span>House Concert</span> <b>Munich</b></li>
+      <h2>Down Under 2027</h2>
+      <!-- Ein Konzert ist eine Zeile: Datum, Ort, Stadt und wenn vorhanden der Ticket-Link -->
+      <ul id="konzerte">
+        <li><time>26–28 Feb</time> <span>Nannup Music Festival</span> <b>Nannup</b></li>
+        <li><time>3 March</time> <span>The Songwriters Cafe</span> <b>Perth</b></li>
+        <li><time>5 March</time> <span>Oodies Cafe</span> <b>Bundaberg</b> <a href="https://oodies.com.au/product/florafalls2027/">Tickets</a></li>
+        <li><time>6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
+        <li><time>7 March</time> <span>Morning Garden Concert</span> <b>Sunshine Coast</b></li>
+        <li><time>7 March</time> <span>The Junk Bar</span> <b>Brisbane</b> <a href="https://tickets.oztix.com.au/outlet/event/eea40292-e968-4ddd-afd6-184070398de2">Tickets</a></li>
+        <li><time>8 March</time> <span>The Presynct</span> <b>Nambour</b></li>
+        <li><time>9 March</time> <span>Tom Atkin Hall</span> <b>Tugun</b> <a href="https://events.humanitix.com/flora-falls-ella-fence-play-the-tom-atkin-hall">Tickets</a></li>
+        <li><time>10 March</time> <span>Red Hill Folk Club</span> <b>Brisbane</b></li>
+        <li><time>11 March</time> <span>Pearces Creek Hall</span> <b>Pearces Creek</b> <a href="https://events.humanitix.com/flora-falls-play-pearces-creek-hall">Tickets</a></li>
+        <li><time>12 March</time> <span>Flow Bar</span> <b>Old Bar</b></li>
+        <li><time>13 March</time> <span>FunHaus</span> <b>Gosford</b> <a href="https://events.humanitix.com/live-musice-flora-falls">Tickets</a></li>
+        <li><time>14 March</time> <span>Grand Junkyard</span> <b>Maitland</b></li>
+        <li><time>17 March</time> <span>Gasoline Pony</span> <b>Sydney</b> <a href="https://events.humanitix.com/flora-falls-ger-steph-grace">Tickets</a></li>
+        <li><time>18 March</time> <span>Smiths Alternative</span> <b>Canberra</b> <a href="https://www.smithsalternative.com/app/events/flora-falls-106761">Tickets</a></li>
+        <li><time>19 March</time> <span>Heritage Hotel</span> <b>Bulli</b> <a href="https://events.humanitix.com/flora-falls-heritage-hotel">Tickets</a></li>
+        <li><time>20 March</time> <span>Headland Theatre</span> <b>Tathra</b> <a href="https://events.humanitix.com/flora-falls">Tickets</a></li>
+        <li><time>21 March</time> <span>Stratford Courthouse</span> <b>Stratford</b> <a href="https://www.stratfordcourthouse.com.au/#/flora-falls-live-music-sunday-mar-21/">Tickets</a></li>
+        <li><time>24 March</time> <span>The Church</span> <b>Watchem</b></li>
+        <li><time>25 March</time> <span>Wesley Anne</span> <b>Melbourne</b> <a href="https://events.humanitix.com/flora-falls-at-the-weasley-anne">Tickets</a></li>
+        <li><time>26 March</time> <span>Willie Smiths</span> <b>Hobart</b></li>
+        <li><time>27 March</time> <span>House Concert</span> <b>Hobart</b></li>
+        <li><time>28 March</time> <span>MONA</span> <b>Hobart</b></li>
       </ul>
-      <a class="button" href="#contact">Ask about tickets</a>
     </div>
   </section>
 
-  <!-- ===== ALBUM ===== -->
+  <!-- ===== ZITAT UND PROFILE ===== -->
+  <section class="sky quote">
+    <blockquote>Their songs shine in a new light and remind us of Beth Gibbons (ex-Portishead) or Sufjan Stevens.</blockquote>
+    <p>Radio Eins, Germany</p>
+    <div class="social">
+      <a href="https://open.spotify.com/artist/2lgTnaXO0b6ufPyEmbZJO9"><img src="icons/spotify.svg" alt="Spotify"></a>
+      <a href="https://florafalls.bandcamp.com/"><img src="icons/bandcamp.svg" alt="Bandcamp"></a>
+      <a href="https://www.instagram.com/florafallsmusic"><img src="icons/instagram.svg" alt="Instagram"></a>
+      <a href="https://www.facebook.com/florafallsmusic"><img src="icons/facebook.svg" alt="Facebook"></a>
+      <a href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg"><img src="icons/youtube.svg" alt="YouTube"></a>
+      <a href="https://www.tiktok.com/@florafallsmusic_"><img src="icons/tiktok.svg" alt="TikTok"></a>
+      <a href="https://soundcloud.com/florafallsmusic"><img src="icons/soundcloud.svg" alt="SoundCloud"></a>
+    </div>
+  </section>
+
+  <!-- ===== MUSIK ===== -->
   <section id="music" class="lilac two">
-    <img src="album.svg" alt="Album cover with a lake and an evening sun, and a vinyl record sliding out">
+    <img src="album.svg" alt="Drawing of a record with a lake and an evening sun">
     <div>
-      <h2>The first album</h2>
-      <p class="big">Songs for two voices and one guitar, recorded in one room.</p>
-      <ol>
-        <li>Morning Train</li>
-        <li>Paper Boats</li>
-        <li>Kitchen Light</li>
-        <li>Slow River</li>
-        <li>Leave the Door Open</li>
-      </ol>
+      <h2>Everyday Love</h2>
+      <p class="big">The debut album. Out now.</p>
+      <a class="button" href="https://open.spotify.com/artist/2lgTnaXO0b6ufPyEmbZJO9">Listen on Spotify</a>
+      <a class="button light" href="https://florafallsmusic.bigcartel.com/product/everyday-love-vinyl-record">Order on vinyl</a>
+      <h3>More music</h3>
+      <div class="links">
+        <a href="https://florafalls.bandcamp.com/album/hidden-from-you">Hidden from You (EP)</a>
+        <a href="https://florafalls.bandcamp.com/album/ankle-deep">Ankle Deep (EP)</a>
+        <a href="https://save-it.cc/ar/drifting">Drifting</a>
+        <a href="https://save-it.cc/ar/burning-slow">Burning Slow</a>
+        <a href="https://save-it.cc/ar/young-75">Young 75</a>
+      </div>
     </div>
   </section>
 
@@ -85,38 +112,55 @@
   <section id="shop" class="sand">
     <h2>Shop</h2>
     <div class="three">
-      <figure><img src="album.svg" alt="Vinyl record with its cover"><figcaption>Vinyl <b>25 €</b></figcaption></figure>
-      <figure><img src="shirt.svg" alt="Purple T-shirt with a red sun"><figcaption>T-shirt <b>20 €</b></figcaption></figure>
-      <figure><img src="bag.svg" alt="Cotton bag with a red sun"><figcaption>Cotton bag <b>12 €</b></figcaption></figure>
+      <a href="https://florafallsmusic.bigcartel.com/product/vinyl-record"><img src="album.svg" alt=""><span>Vinyl</span></a>
+      <a href="https://florafallsmusic.bigcartel.com/product/everyday-love-tshirts"><img src="shirt.svg" alt=""><span>T-shirts</span></a>
+      <a href="https://florafallsmusic.bigcartel.com/product/cds"><img src="cd.svg" alt=""><span>CDs</span></a>
     </div>
-    <a class="button" href="#contact">Order by email</a>
+    <a class="button" href="https://florafallsmusic.bigcartel.com/">Visit the shop</a>
   </section>
 
   <!-- ===== VIDEOS ===== -->
   <section id="videos" class="sky">
     <h2>Videos</h2>
-    <div class="video"><img src="poster.svg" alt="The two musicians on stage"></div>
-    <p class="big">Our first live video will be here soon.</p>
+    <a class="video" href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg"><img src="poster.svg?v=3" alt=""><span>Watch on YouTube</span></a>
   </section>
 
   <!-- ===== ÜBER UNS ===== -->
   <section id="about" class="blue">
-    <h2>Two voices, one song</h2>
-    <p class="big">We met at an open stage in Berlin and wrote our first song the same week. Since then we have been playing cafés, gardens and small halls, wherever people like to listen.</p>
+    <h2>Brea and Dom</h2>
+    <p class="big">Flora Falls are Brea and Dom, an indie folk duo from Berlin. They met at an open stage in 2019 and have been writing songs together ever since. After the EPs Ankle Deep and Hidden from You, their debut album Everyday Love came out in March 2026.</p>
   </section>
 
   <!-- ===== PRESSE ===== -->
   <section id="media" class="lilac">
     <h2>Media</h2>
-    <p class="big">Writing about us or planning a show? We will send you photos, texts and songs.</p>
-    <a class="button" href="#contact">Ask for the press kit</a>
+    <p class="big">Read and hear more about Flora Falls.</p>
+    <div class="links">
+      <a href="https://www.fluxfm.de/posts/8ced6ceb-d8ef-4296-8178-c723b07652c9">FluxFM</a>
+      <a href="https://www.radioeins.de/programm/sendungen/mofr1921/interviews/flora-falls0.html">radioeins</a>
+      <a href="https://www.soundmag.de/reviews/flora-falls-everyday-love/">Soundmag</a>
+      <a href="http://museek.de/flora-falls/">Museek</a>
+      <a href="https://www.der-kultur-blog.de/brian-eno-und-beatie-wolfe-flora-falls-miu/">Der Kultur Blog</a>
+      <a href="https://bandup.de/bandup-praesentiert/flora-falls-geht-auf-tour-das-musst-du-ueber-everyday-love-wissen/">bandup</a>
+      <a href="https://www.livingartscanberra.com.au/flora-falls-music-duo/">Living Arts Canberra</a>
+      <a href="https://soundchecker.koeln/flora-falls-neue-single-drifting-debuetalbum-everyday-love-am-20-maerz-indie-folk-harmonien/">Soundchecker Köln</a>
+    </div>
   </section>
 
   <!-- ===== KONTAKT ===== -->
   <section id="contact" class="sand">
-    <h2>Say hello</h2>
-    <p class="big">For concerts, records or just a nice message.</p>
-    <a class="button" href="mailto:hello@example.com">hello@example.com</a>
+    <h2>Bookings and information</h2>
+    <a class="button" href="mailto:florafallsmusic@gmail.com">florafallsmusic@gmail.com</a>
+    <a class="button light" href="https://www.florafallsmusic.com/contact">Join the mailing list</a>
+    <div class="social">
+      <a href="https://open.spotify.com/artist/2lgTnaXO0b6ufPyEmbZJO9"><img src="icons/spotify.svg" alt="Spotify"></a>
+      <a href="https://florafalls.bandcamp.com/"><img src="icons/bandcamp.svg" alt="Bandcamp"></a>
+      <a href="https://www.instagram.com/florafallsmusic"><img src="icons/instagram.svg" alt="Instagram"></a>
+      <a href="https://www.facebook.com/florafallsmusic"><img src="icons/facebook.svg" alt="Facebook"></a>
+      <a href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg"><img src="icons/youtube.svg" alt="YouTube"></a>
+      <a href="https://www.tiktok.com/@florafallsmusic_"><img src="icons/tiktok.svg" alt="TikTok"></a>
+      <a href="https://soundcloud.com/florafallsmusic"><img src="icons/soundcloud.svg" alt="SoundCloud"></a>
+    </div>
   </section>
 
   </main>
@@ -127,8 +171,14 @@
     <a href="../datenschutz.html">Datenschutz</a>
   </footer>
 
-  <!-- Schließt das Menü, wenn man einen Punkt antippt oder das Handy dreht -->
   <script>
+    // Plakat: übernimmt Datum und Stadt aus der Konzertliste
+    for (const k of konzerte.children) {
+      const zeile = document.createElement('li')
+      zeile.append(k.querySelector('time').textContent.replace(' March', '.3.').replace(' Feb', '.2.') + ' ', k.querySelector('b').cloneNode(true))
+      plakat.append(zeile)
+    }
+    // Menü: schließt sich, wenn man einen Punkt antippt oder das Handy dreht
     const zu = () => { if (menu.hidePopover && menu.matches(':popover-open')) menu.hidePopover() }
     menu.onclick = e => { if (e.target.matches('a')) zu() }
     matchMedia('(min-width: 761px)').onchange = zu
