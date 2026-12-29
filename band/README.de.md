@@ -12,7 +12,7 @@ Alles für diese Website liegt in diesem Ordner. Sie benutzt keine Dateien von P
 ```
 index.html     Alle Texte, Termine und Links
 style.css      Aussehen: Farben, Schriften, Abstände
-images/        Logo, Plakat und Zeichnungen
+images/        Logo, Plakat und Fotos
 icons/         Zeichen für Spotify, Instagram und so weiter
 fonts/         Schriftdateien und ihre Lizenz
 README.md      Anleitung auf Englisch
@@ -38,9 +38,9 @@ In `index.html` steht über jedem Abschnitt eine Überschrift, auf Englisch, zum
 | Links zu Spotify, Instagram und so weiter | QUOTE AND PROFILES **und** CONTACT, sie stehen zweimal da |
 | Album und weitere Musik | MUSIC |
 | Produkte | SHOP |
-| Video-Link | VIDEOS |
-| Text über die Band | ABOUT |
-| Presselinks | MEDIA |
+| Video | VIDEOS |
+| Text und Fotos der Band | ABOUT |
+| Pressezitate und Presselinks | MEDIA |
 | E-Mail und Newsletter | CONTACT |
 
 Farben stehen ganz oben in `style.css` unter COLOURS.
@@ -54,18 +54,18 @@ Ein Konzert ist eine Zeile. Kopiere eine vorhandene und ändere sie.
 Mit Tickets:
 
 ```html
-<li><time>5 March</time> <span>Oodies Cafe</span> <b>Bundaberg</b> <a href="https://...">Tickets</a></li>
+<li><time datetime="2027-03-05">5 March</time> <span>Oodies Cafe</span> <b>Bundaberg</b> <a href="https://...">Tickets</a></li>
 ```
 
 Ohne Tickets:
 
 ```html
-<li><time>6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
+<li><time datetime="2027-03-06">6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
 ```
 
 - `time` ist das Datum auf Englisch, `span` der Ort, `b` die Stadt.
-- **Das Plakat ändert sich von selbst mit.** Auch den Namen der Tour übernimmt es aus der Überschrift.
-- Auf dem Plakat ist Platz für etwa 24 Termine.
+- `datetime` ist der letzte Tag als Jahr-Monat-Tag. **Am Tag danach verschwindet das Konzert von selbst.**
+- Sind alle Konzerte vorbei, steht statt Liste und Plakat ein kurzer Hinweis da.
 
 ### Einen Link ändern
 
@@ -75,26 +75,33 @@ Ohne Tickets:
 <a href="https://florafalls.bandcamp.com/">
 ```
 
-### Ein echtes Bild einsetzen
+### Ein Bild oder das Tourplakat ändern
 
-1. Öffne den Ordner `images`, tippe auf **Add file** und dann **Upload files**. Benenne das Bild ohne Leerzeichen und Umlaute, zum Beispiel `cover.jpg`.
-2. Ändere in `index.html` den Dateinamen, zum Beispiel `images/album.svg` in `images/cover.jpg`.
+1. Öffne den Ordner `images`, tippe auf **Add file** und dann **Upload files**. Benenne das Bild ohne Leerzeichen und Umlaute, zum Beispiel `poster-2028.jpg`.
+2. Ändere in `index.html` den Dateinamen, zum Beispiel `images/poster.webp` in `images/poster-2028.jpg`.
 
-Das Albumbild kommt zweimal vor: bei MUSIC und bei SHOP.
+Die Termine auf dem Plakat gehören zum Bild. Ändere bei einer neuen Tour deshalb beides, Plakat und Konzertliste.
 
-### Das echte Tourplakat einsetzen
+Große Fotos machen die Seite langsam. Etwa 1000 Pixel Breite reichen.
 
-Auf dem echten Plakat stehen Name und Termine schon drauf. Ändere deshalb im Abschnitt GIGS nur diese zwei Zeilen:
+### Das Video oder das Album ändern
 
-- Bei `images/poster.svg` den Dateinamen ändern, zum Beispiel in `images/plakat.jpg`.
-- Bei `<div class="poster">` das Wort `image-only` ergänzen: `<div class="poster image-only">`. Dann verschwindet der Text über dem Bild.
+Beide haben zwei Adressen in derselben Zeile:
+
+- `href` ist der normale Link.
+- `data-embed` ist der Player. Tausche darin nur die Kennung aus.
+
+```html
+https://www.youtube.com/watch?v=_kQjck82Me0
+                                ^^^^^^^^^^^ das ist die Kennung
+```
 
 ### Eine Farbe ändern
 
 Ändere oben in `style.css` den Wert, zum Beispiel `--sky: #d9eefa;`. Erhöhe danach in `index.html` die Zahl hier um 1, sonst zeigen Handys noch das alte Aussehen:
 
 ```html
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 ```
 
 ## Wenn etwas kaputt ist
@@ -105,8 +112,9 @@ Auf dem echten Plakat stehen Name und Termine schon drauf. Ändere deshalb im Ab
 
 1. Den **Inhalt** dieses Ordners in ein eigenes GitHub-Projekt legen.
 2. In `index.html` ganz unten die drei Links unter FOOTER ersetzen. Sie führen noch zu PlanKubik. Die Website braucht ein **eigenes Impressum** und einen eigenen Datenschutztext.
-3. Oben die Zeile mit `class="note"` und die Zeile mit `noindex` löschen.
-4. Im Titel `(test version)` löschen.
-5. Erst wenn alles fertig ist, die Domain umstellen. Bis dahin bei Wix nichts kündigen.
+3. Oben in `index.html` die zwei Adressen bei `og:url` und `og:image` ändern. Sie sind für die Vorschau bei WhatsApp.
+4. Oben die Zeile mit `class="note"` und die Zeile mit `noindex` löschen.
+5. Im Titel `(test version)` löschen.
+6. Erst wenn alles fertig ist, die Domain umstellen. Bis dahin bei Wix nichts kündigen.
 
-**Vorher klären:** Beide Bandmitglieder sind einverstanden, und alle Fotos dürfen benutzt werden.
+**Vorher klären:** Beide Bandmitglieder sind einverstanden, und alle Fotos dürfen benutzt werden. Die Fotos sind von Viktoria Byt und Jeremy Knowles, ihre Namen müssen auf der Seite stehen bleiben.

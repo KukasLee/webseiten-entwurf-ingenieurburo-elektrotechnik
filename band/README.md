@@ -12,7 +12,7 @@ Everything for this website is in this folder. It uses no files from PlanKubik, 
 ```
 index.html     All texts, gigs and links
 style.css      The look: colours, fonts, spacing
-images/        Logo, poster and drawings
+images/        Logo, poster and photos
 icons/         Icons for Spotify, Instagram and so on
 fonts/         Font files and their license
 README.md      This guide
@@ -43,9 +43,9 @@ In `index.html`, every section starts with a heading such as `===== GIGS =====`.
 | Links to Spotify, Instagram and so on | QUOTE AND PROFILES **and** CONTACT, they appear twice |
 | Album and more music | MUSIC |
 | Products | SHOP |
-| Video link | VIDEOS |
-| Text about the band | ABOUT |
-| Press links | MEDIA |
+| Video | VIDEOS |
+| Text and photos of the band | ABOUT |
+| Press quotes and links | MEDIA |
 | Email and mailing list | CONTACT |
 
 Colours are at the top of `style.css` under COLOURS.
@@ -59,18 +59,18 @@ One gig is one line. Copy an existing one and change it.
 With tickets:
 
 ```html
-<li><time>5 March</time> <span>Oodies Cafe</span> <b>Bundaberg</b> <a href="https://...">Tickets</a></li>
+<li><time datetime="2027-03-05">5 March</time> <span>Oodies Cafe</span> <b>Bundaberg</b> <a href="https://...">Tickets</a></li>
 ```
 
 Without tickets:
 
 ```html
-<li><time>6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
+<li><time datetime="2027-03-06">6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
 ```
 
 - `time` is the date, `span` the venue and `b` the city.
-- **The poster updates by itself.** It also takes the tour name from the heading.
-- The poster has room for about 24 gigs.
+- `datetime` is the last day of the gig as year-month-day. **The gig disappears by itself the day after.**
+- When all gigs are over, the page shows a short note instead of the list and the poster.
 
 ### Change a link
 
@@ -80,26 +80,33 @@ Only change the address between the quotation marks after `href=`:
 <a href="https://florafalls.bandcamp.com/">
 ```
 
-### Use a real picture
+### Change a picture or the tour poster
 
-1. Open the `images` folder, tap **Add file**, then **Upload files**. Use a file name without spaces or special characters, for example `cover.jpg`.
-2. In `index.html`, change the file name, for example `images/album.svg` to `images/cover.jpg`.
+1. Open the `images` folder, tap **Add file**, then **Upload files**. Use a file name without spaces or special characters, for example `poster-2028.jpg`.
+2. In `index.html`, change the file name, for example `images/poster.webp` to `images/poster-2028.jpg`.
 
-The album picture appears twice: in MUSIC and in SHOP.
+The dates on the poster are part of the picture. So for a new tour, change both the poster and the gig list.
 
-### Use the real tour poster
+Large photos make the page slow. About 1000 pixels wide is enough.
 
-The real poster already shows the band name and the dates. So change only these two lines in the GIGS section:
+### Change the video or the album
 
-- Change the file name `images/poster.svg`, for example to `images/poster.jpg`.
-- Add `image-only` to `<div class="poster">`, so it reads `<div class="poster image-only">`. This hides the text on top of the picture.
+Each one has two addresses in the same line:
+
+- `href` is the normal link.
+- `data-embed` is the player. Only replace the ID in it.
+
+```html
+https://www.youtube.com/watch?v=_kQjck82Me0
+                                ^^^^^^^^^^^ this is the ID
+```
 
 ### Change a colour
 
 At the top of `style.css`, change the value, for example `--sky: #d9eefa;`. Then raise this number in `index.html` by 1. Otherwise phones keep showing the old look:
 
 ```html
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 ```
 
 ## If something breaks
@@ -110,8 +117,9 @@ Open the file and tap **History**. You will find every old version there and can
 
 1. Put the **contents** of this folder into a separate GitHub project.
 2. In `index.html`, replace the three links under FOOTER. They still lead to PlanKubik. The website needs its **own Impressum** (legal notice) and its own privacy policy.
-3. Delete the line with `class="note"` and the line with `noindex` near the top.
-4. Remove `(test version)` from the title.
-5. Switch the domain only when everything is ready. Do not cancel anything at Wix until then.
+3. At the top of `index.html`, change the two addresses at `og:url` and `og:image`. They are for the preview on WhatsApp.
+4. Delete the line with `class="note"` and the line with `noindex` near the top.
+5. Remove `(test version)` from the title.
+6. Switch the domain only when everything is ready. Do not cancel anything at Wix until then.
 
-**Check first:** both band members agree, and you are allowed to use all the photos.
+**Check first:** both band members agree, and you are allowed to use all the photos. The photographers are Viktoria Byt and Jeremy Knowles, their names must stay on the page.

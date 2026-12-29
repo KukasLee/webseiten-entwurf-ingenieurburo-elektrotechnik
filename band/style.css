@@ -1,6 +1,5 @@
 /* ===== FONTS: all free to use (SIL Open Font License) =====
    Text   = Inter Tight, similar to the font on florafallsmusic.com
-   Poster = Rye, only for the tour name on the poster
    The name "Flora Falls" is an image: images/logo.webp */
 @font-face {
   font-family: Text;
@@ -13,11 +12,6 @@
   src: url(fonts/inter-tight-italic.woff2) format("woff2");
   font-weight: 100 900;
   font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: Poster;
-  src: url(fonts/rye.woff2) format("woff2");
   font-display: swap;
 }
 
@@ -35,6 +29,9 @@
 }
 
 /* ===== BASICS ===== */
+[hidden] {
+  display: none !important;
+}
 * {
   box-sizing: border-box;
   margin: 0;
@@ -89,8 +86,15 @@ a:focus-visible {
 }
 
 /* ===== NAME AND MENU ===== */
+/* contents = the bar below can stay at the top of the whole page, not only of the header */
 header {
+  display: contents;
+}
+h1 {
   padding: clamp(24px, 4vw, 48px) 20px;
+}
+.bar {
+  display: none;
 }
 h1 img {
   width: min(100%, 860px);
@@ -104,10 +108,10 @@ h1 img {
   cursor: pointer;
 }
 .open {
-  display: none;
+  display: block;
   width: 52px;
   height: 52px;
-  margin: 12px 0 0 auto;
+  margin-left: auto;
   padding: 13px 12px;
 }
 .open i {
@@ -157,11 +161,16 @@ button:focus-visible {
 /* Phone: menu slides in from the right */
 @supports selector(:popover-open) {
   @media (max-width: 760px) {
-    header {
-      padding-bottom: 8px;
+    h1 {
+      padding-bottom: 12px;
     }
-    .open {
+    .bar {
       display: block;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      padding: 0 20px;
+      background: var(--sand);
     }
     nav {
       position: fixed;
@@ -306,49 +315,6 @@ ul {
   font-weight: 600;
 }
 
-/* ===== POSTER ===== */
-/* cqw = percent of the poster width, so the text grows and shrinks with the image */
-.poster {
-  position: relative;
-  container-type: inline-size;
-}
-.poster .name {
-  position: absolute;
-  top: 4%;
-  left: 9%;
-  width: 82%;
-}
-.dates {
-  position: absolute;
-  inset: auto 4% 3%;
-  color: #f6eee2;
-  font-size: 3.2cqw;
-  line-height: 1.25;
-}
-.dates p {
-  margin-bottom: 3cqw;
-  font:
-    9cqw/1.1 Poster,
-    Georgia,
-    serif;
-  text-align: center;
-}
-.dates ul {
-  columns: 3;
-  column-gap: 2cqw;
-}
-.dates li {
-  padding: 0.5cqw 0;
-  white-space: nowrap;
-  break-inside: avoid;
-}
-
-/* For a real poster that already has text on it: class="poster image-only" */
-.poster.image-only .name,
-.poster.image-only .dates {
-  display: none;
-}
-
 /* ===== SHOP AND VIDEO ===== */
 .three {
   display: grid;
@@ -361,10 +327,6 @@ ul {
   font-weight: 600;
 }
 .three img {
-  background: var(--lilac);
-  aspect-ratio: 1;
-  object-fit: contain;
-  padding: 24px;
   margin-bottom: 12px;
 }
 .three a:hover span {
@@ -377,7 +339,6 @@ ul {
 .video img {
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: 50% 34%;
 }
 .video span {
   position: absolute;
@@ -389,6 +350,43 @@ ul {
   background: #fff;
   font-weight: 600;
   white-space: nowrap;
+}
+
+.small {
+  margin-top: 10px;
+  font-size: 15px;
+}
+iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+.video-player {
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.music-player {
+  height: 352px;
+  margin-top: 24px;
+}
+
+/* ===== PHOTOS AND PRESS ===== */
+.photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.press {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 32px clamp(28px, 5vw, 72px);
+}
+.press blockquote {
+  margin: 0 0 8px;
+  font-size: clamp(20px, 2vw, 24px);
+}
+figcaption {
+  font-weight: 700;
 }
 
 /* ===== QUOTE, PROFILES AND LINKS ===== */
@@ -440,7 +438,6 @@ h3 {
   padding: 9px 0;
 }
 #media .links {
-  margin-top: 16px;
   font-size: 20px;
 }
 
