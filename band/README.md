@@ -43,7 +43,8 @@ In `index.html`, every section starts with a heading such as `===== GIGS =====`.
 | Links to Spotify, Instagram and so on | QUOTE AND PROFILES **and** CONTACT, they appear twice |
 | Album and more music | MUSIC |
 | Products | SHOP |
-| Video | VIDEOS |
+| Radio Fritz video | LIVE VIDEO |
+| Music video | VIDEOS |
 | Text and photos of the band | ABOUT |
 | Press quotes and links | MEDIA |
 | Email and mailing list | CONTACT |
@@ -106,7 +107,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 At the top of `style.css`, change the value, for example `--sky: #d9eefa;`. Then raise this number in `index.html` by 1. Otherwise phones keep showing the old look:
 
 ```html
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 ```
 
 ## If something breaks

@@ -359,16 +359,31 @@ ul {
 }
 .video span {
   position: absolute;
-  left: 50%;
-  bottom: 8%;
-  transform: translateX(-50%);
-  padding: 14px 26px;
+  left: 16px;
+  bottom: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 24px 12px 20px;
   border-radius: 99px;
   background: #fff;
   font-weight: 600;
   white-space: nowrap;
 }
-
+/* Small play triangle */
+.video span::before {
+  content: "";
+  border: solid transparent;
+  border-width: 9px 0 9px 15px;
+  border-left-color: var(--red);
+}
+.video:hover span {
+  background: var(--dark-red);
+  color: #fff;
+}
+.video:hover span::before {
+  border-left-color: #fff;
+}
 .small {
   margin-top: 10px;
   font-size: 15px;
@@ -470,6 +485,99 @@ footer {
   font-size: 16px;
 }
 
+/* ===== COMPUTER ===== */
+/* Everything important at a glance: smaller spacing, one line per gig */
+@media (min-width: 900px) {
+  h1 {
+    padding: 24px 20px;
+  }
+  h1 img {
+    width: 720px;
+  }
+  section {
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
+  #gigs {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: stretch;
+    padding-top: 28px;
+    padding-bottom: 32px;
+  }
+  #poster {
+    align-self: start;
+  }
+  /* The list is as tall as the poster, the gigs share the space evenly */
+  #gigs div {
+    display: flex;
+    flex-direction: column;
+  }
+  #gigs h2 {
+    margin-bottom: 8px;
+    font-size: 34px;
+  }
+  #gig-list {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    font-size: clamp(14px, 1.45vw, 17px);
+  }
+  #gig-list li {
+    display: flex;
+    flex: 1;
+    gap: 0.45em;
+    min-height: 23px;
+    max-height: 44px;
+    padding: 0;
+    border-color: rgb(0 0 0 / 0.18);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  #gig-list li:hover {
+    background: rgb(255 255 255 / 0.5);
+  }
+  #gig-list time {
+    width: 5em;
+  }
+  #gig-list a {
+    margin-left: auto;
+    padding: 1px 10px;
+    border-radius: 99px;
+    background: var(--black);
+    color: #fff;
+    font-size: 0.8em;
+    text-decoration: none;
+  }
+  #gig-list a:hover {
+    background: var(--dark-red);
+  }
+  .quote {
+    padding-top: 0;
+    padding-bottom: 36px;
+  }
+  .quote blockquote {
+    max-width: none;
+    font-size: clamp(19px, 2vw, 24px);
+  }
+  .quote .social {
+    margin-top: 12px;
+  }
+  #music {
+    grid-template-columns: 2fr 3fr;
+  }
+  #live {
+    grid-template-columns: 5fr 3fr;
+    gap: 44px;
+  }
+}
+
+@media (min-width: 1100px) {
+  #gigs {
+    grid-template-columns: 9fr 10fr;
+  }
+}
+
 /* ===== PHONE ===== */
 @media (max-width: 760px) {
   .two {
@@ -477,6 +585,12 @@ footer {
   }
   #gig-list li {
     grid-template-columns: 5.2em 1fr auto;
+  }
+  .video span {
+    left: 8px;
+    bottom: 8px;
+    padding: 6px 16px 6px 14px;
+    font-size: 16px;
   }
 }
 /* No animations for people who turned off motion on their device */

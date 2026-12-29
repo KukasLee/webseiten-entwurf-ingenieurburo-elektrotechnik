@@ -38,7 +38,8 @@ In `index.html` steht über jedem Abschnitt eine Überschrift, auf Englisch, zum
 | Links zu Spotify, Instagram und so weiter | QUOTE AND PROFILES **und** CONTACT, sie stehen zweimal da |
 | Album und weitere Musik | MUSIC |
 | Produkte | SHOP |
-| Video | VIDEOS |
+| Video von Radio Fritz | LIVE VIDEO |
+| Musikvideo | VIDEOS |
 | Text und Fotos der Band | ABOUT |
 | Pressezitate und Presselinks | MEDIA |
 | E-Mail und Newsletter | CONTACT |
@@ -101,7 +102,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 Ändere oben in `style.css` den Wert, zum Beispiel `--sky: #d9eefa;`. Erhöhe danach in `index.html` die Zahl hier um 1, sonst zeigen Handys noch das alte Aussehen:
 
 ```html
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 ```
 
 ## Wenn etwas kaputt ist
