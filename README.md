@@ -43,7 +43,7 @@ In `index.html` steht über jedem Abschnitt eine Überschrift, zum Beispiel `===
 | Große Überschrift und Einleitung | `index.html` | START |
 | Leistungen | `index.html` | LEISTUNGEN |
 | Gebäudearten und bisherige Erfahrung | `index.html` | GEBÄUDE |
-| Gründe für uns | `index.html` | WARUM WIR |
+| Unsere Stärken | `index.html` | WAS UNS AUSMACHT |
 | Leistungsphasen | `index.html` | ABLAUF |
 | Namen und Fotos | `index.html` | TEAM |
 | E-Mail, Telefon, Adresse | `index.html` | KONTAKT |
