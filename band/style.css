@@ -1,13 +1,23 @@
-/* Schriften: Abril Fatface und Hanken Grotesk, beide frei nutzbar (SIL Open Font License) */
+/* ===== SCHRIFTEN: alle frei nutzbar (SIL Open Font License) =====
+   Text   = Inter Tight, ähnlich wie die Schrift auf florafallsmusic.com
+   Plakat = Rye, nur für die Zeile "Down Under 2027" auf dem Plakat
+   Der Schriftzug "Flora Falls" ist ein Bild: logo.webp */
 @font-face {
-  font-family: Titel;
-  src: url(titel.woff2) format("woff2");
+  font-family: Text;
+  src: url(inter-tight.woff2) format("woff2");
+  font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
   font-family: Text;
-  src: url(text.woff2) format("woff2");
+  src: url(inter-tight-kursiv.woff2) format("woff2");
   font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Plakat;
+  src: url(rye.woff2) format("woff2");
   font-display: swap;
 }
 
@@ -20,6 +30,7 @@
   --blau: #7b90c6;
   --rot: #e8404a;
   --schwarz: #111111;
+  --grau: #555555; /* Überschriften */
   --dunkelrot: #b81f2b; /* beim Darüberfahren mit der Maus */
 }
 
@@ -94,17 +105,18 @@ h1 img {
 }
 .open {
   display: none;
-  width: 56px;
-  height: 56px;
+  width: 52px;
+  height: 52px;
   margin: 12px 0 0 auto;
-  padding: 12px 8px;
+  padding: 13px 12px;
 }
 .open i {
   display: block;
-  height: 4px;
-  margin: 5px 0;
-  border-radius: 4px;
+  height: 2px;
   background: var(--schwarz);
+}
+.open i + i {
+  margin-top: 10px;
 }
 nav {
   inset: auto;
@@ -230,12 +242,16 @@ section {
   align-items: start;
 }
 h2 {
-  font:
-    400 clamp(38px, 5.4vw, 64px)/1.05 Titel,
-    Georgia,
-    serif;
   margin-bottom: 20px;
+  color: var(--grau);
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.05em;
   text-wrap: balance;
+}
+.blue h2 {
+  color: var(--schwarz);
 }
 .big {
   font-size: clamp(20px, 2.2vw, 26px);
@@ -310,12 +326,12 @@ ul {
   line-height: 1.25;
 }
 .dates p {
+  margin-bottom: 3cqw;
   font:
-    400 10cqw/1.1 Titel,
+    9cqw/1.1 Plakat,
     Georgia,
     serif;
   text-align: center;
-  margin-bottom: 2.5cqw;
 }
 .dates ul {
   columns: 3;
