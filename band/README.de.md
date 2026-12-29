@@ -110,7 +110,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 Ändere oben in `style.css` den Wert, zum Beispiel `--sky: #d9eefa;`. Erhöhe danach in beiden `index.html` die Zahl hier um 1, sonst zeigen Handys noch das alte Aussehen:
 
 ```html
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 ```
 
 ## Wenn etwas kaputt ist

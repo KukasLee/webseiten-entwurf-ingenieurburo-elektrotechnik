@@ -93,8 +93,13 @@ header {
 h1 {
   padding: clamp(24px, 4vw, 48px) 20px;
 }
-.bar {
-  display: none;
+.language {
+  padding: 12px 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+.language:hover {
+  color: var(--dark-red);
 }
 h1 img {
   width: min(100%, 860px);
@@ -112,7 +117,6 @@ h1 img {
   display: block;
   width: 52px;
   height: 52px;
-  margin-left: auto;
   padding: 13px 12px;
 }
 .open i,
@@ -156,8 +160,20 @@ button:focus-visible {
     padding: 12px 0;
     font-weight: 600;
   }
+  .open,
   .close {
     display: none;
+  }
+  /* No height of its own, so the language sits on the right in the menu row */
+  .bar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    height: 0;
+  }
+  .language {
+    position: absolute;
+    right: 20px;
   }
 }
 
@@ -168,7 +184,10 @@ button:focus-visible {
       padding-bottom: 12px;
     }
     .bar {
-      display: block;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;
       position: sticky;
       top: 0;
       z-index: 1;

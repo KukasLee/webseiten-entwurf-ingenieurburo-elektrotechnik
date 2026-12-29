@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 At the top of `style.css`, change the value, for example `--sky: #d9eefa;`. Then raise this number by 1 in both `index.html` files. Otherwise phones keep showing the old look:
 
 ```html
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 ```
 
 ## If something breaks
