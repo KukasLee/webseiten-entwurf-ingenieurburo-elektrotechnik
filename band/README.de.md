@@ -33,7 +33,7 @@ README.de.md   Diese Anleitung
 
 Beide Seiten sind gleich aufgebaut und haben dieselben Abschnitte. **Ändere Termine, Links und Texte immer in beiden Dateien.** In der deutschen Datei steht vor Bildern `../`, zum Beispiel `../images/poster.webp`. Das bedeutet: einen Ordner höher.
 
-Die Pressezitate auf der deutschen Seite sind noch englisch. Ersetze sie durch die deutschen Originale und lösche dann `lang="en"` und den Hinweis darunter.
+Die Pressezitate auf der deutschen Seite sind noch englisch. Ersetze sie durch die deutschen Originale und lösche dann `lang="en"`.
 
 ## Was ändere ich wo?
 

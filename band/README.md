@@ -38,7 +38,7 @@ README.de.md   This guide in German
 
 Both pages are built the same way and have the same sections. **Always change gigs, links and texts in both files.** In the German file, pictures start with `../`, for example `../images/poster.webp`. That means: one folder up.
 
-The press quotes on the German page are still in English. Replace them with the German originals and delete `lang="en"` and the note below them.
+The press quotes on the German page are still in English. Replace them with the German originals and delete `lang="en"`.
 
 ## What do I change where?
 
