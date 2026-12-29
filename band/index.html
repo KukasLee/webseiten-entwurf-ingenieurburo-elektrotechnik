@@ -18,7 +18,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="images/icon.svg">
-  <link rel="stylesheet" href="style.css?v=9"> <!-- After every change to style.css, raise this number by 1. Otherwise phones keep showing the old design. -->
+  <link rel="stylesheet" href="style.css?v=10"> <!-- After every change to style.css, raise this number by 1. Otherwise phones keep showing the old design. -->
 </head>
 <body>
 
@@ -34,7 +34,7 @@
   </header>
   <!-- On phones the menu slides in from the right, on computers it is a row -->
   <nav id="menu" popover>
-    <button type="button" class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+    <button type="button" class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"><i></i><i></i><i></i></button>
     <a href="#home">home</a>
     <a href="#about">about</a>
     <a href="#music">music</a>
@@ -222,6 +222,12 @@
     function closeMenu() {
       if (menu.hidePopover && menu.matches(':popover-open')) menu.hidePopover()
     }
+
+    // Puts the X exactly where the three lines are, so the lines seem to turn into it
+    menu.addEventListener('beforetoggle', event => {
+      if (event.newState !== 'open') return
+      menu.style.setProperty('--button-top', document.querySelector('.open').getBoundingClientRect().top + 'px')
+    })
 
     for (const link of menu.querySelectorAll('a')) link.addEventListener('click', closeMenu)
     matchMedia('(min-width: 761px)').addEventListener('change', closeMenu)

@@ -107,19 +107,22 @@ h1 img {
   color: inherit;
   cursor: pointer;
 }
-.open {
+.open,
+.close {
   display: block;
   width: 52px;
   height: 52px;
   margin-left: auto;
   padding: 13px 12px;
 }
-.open i {
+.open i,
+.close i {
   display: block;
   height: 2px;
   background: var(--black);
 }
-.open i + i {
+.open i + i,
+.close i + i {
   margin-top: 10px;
 }
 nav {
@@ -178,23 +181,42 @@ button:focus-visible {
       width: 80%;
       height: 100%;
       max-height: none;
-      padding: 72px 32px 32px;
+      padding: calc(var(--button-top, 0px) + 64px) 32px 32px;
       background: #fff;
       color: var(--black);
       overflow-y: auto;
-      transform: translateX(100%);
+      clip-path: inset(0 0 0 100%);
       transition:
-        transform 0.25s,
-        display 0.25s allow-discrete,
-        overlay 0.25s allow-discrete;
+        clip-path 0.35s ease,
+        display 0.35s allow-discrete,
+        overlay 0.35s allow-discrete;
     }
     nav:popover-open {
-      transform: none;
+      clip-path: inset(0);
     }
-    /* Where the movement starts: just off the right edge of the screen */
+    /* The three lines turn into an X, and back again when the menu closes */
+    .close i {
+      transition:
+        transform 0.35s ease,
+        opacity 0.2s;
+    }
+    nav:popover-open .close i:nth-child(1) {
+      transform: translateY(12px) rotate(45deg);
+    }
+    nav:popover-open .close i:nth-child(2) {
+      opacity: 0;
+    }
+    nav:popover-open .close i:nth-child(3) {
+      transform: translateY(-12px) rotate(-45deg);
+    }
+    /* Where the movement starts: menu still hidden on the right, X still three lines */
     @starting-style {
       nav:popover-open {
-        transform: translateX(100%);
+        clip-path: inset(0 0 0 100%);
+      }
+      nav:popover-open .close i:nth-child(n) {
+        transform: none;
+        opacity: 1;
       }
     }
     nav::backdrop {
@@ -208,13 +230,8 @@ button:focus-visible {
     }
     .close {
       position: absolute;
-      top: 16px;
+      top: var(--button-top, 0px);
       right: 20px;
-      width: 56px;
-      height: 56px;
-      font-size: 48px;
-      font-weight: 300;
-      line-height: 1;
     }
   }
 }
@@ -467,7 +484,8 @@ footer {
   html {
     scroll-behavior: auto;
   }
-  nav {
+  nav,
+  .close i {
     transition: none !important;
   }
 }
