@@ -475,6 +475,17 @@ footer {
   #ablauf li p {
     padding-right: 0;
   }
+  /* Musterprojekt: Bezeichnung steht über dem Text */
+  dl {
+    grid-template-columns: 1fr;
+  }
+  dt {
+    padding-bottom: 0;
+  }
+  dd {
+    padding-top: 0;
+    border-top: 0;
+  }
   /* Team: Foto links, Name rechts */
   #team .spalten {
     gap: 20px;
