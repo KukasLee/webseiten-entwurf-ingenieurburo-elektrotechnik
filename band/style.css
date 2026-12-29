@@ -46,6 +46,7 @@ button:focus-visible { outline: 3px solid var(--rot); }
 }
 
 /* Handy: Menü klappt von rechts auf */
+@supports selector(:popover-open) {
 @media (max-width: 760px) {
   header { padding-bottom: 8px; }
   .open { display: block; }
@@ -55,6 +56,13 @@ button:focus-visible { outline: 3px solid var(--rot); }
   nav::backdrop { background: rgb(0 0 0 / .55); }
   nav a { display: block; padding: 13px 0; font-size: 24px; font-weight: 300; }
   .close { position: absolute; top: 16px; right: 20px; width: 56px; height: 56px; font-size: 48px; font-weight: 300; line-height: 1; }
+}
+}
+/* Ältere Handys ohne Klappmenü: Punkte stehen einfach nebeneinander */
+@supports not selector(:popover-open) {
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; background: var(--himmel); }
+  nav a { padding: 10px 0; }
+  .close { display: none; }
 }
 
 /* ===== ABSCHNITTE ===== */
