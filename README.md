@@ -28,7 +28,9 @@ band/               Website von Flora Falls, getrennt von allem anderen
 
 Beide verlinken oben aufeinander. Variante 2 hat eine eigene `index.html` und `style.css` im Ordner `variante-2`. Wenn du einen Text änderst, ändere ihn in beiden, solange ihr noch vergleicht. Impressum und Datenschutz benutzen beide gemeinsam.
 
-In Variante 2 gibt es zusätzlich ein **Musterprojekt**. Es ist frei erfunden und so gekennzeichnet. Ersetze es vor dem Start durch ein echtes Projekt oder lösche den Abschnitt PROJEKT.
+In Variante 2 gibt es zusätzlich eine eigene Seite für Projekte: `projekte.html`. Dort steht ein **Musterprojekt**. Es ist frei erfunden und so gekennzeichnet. Ersetze es vor dem Start durch ein echtes Projekt oder lösche es. Ein weiteres Projekt fügst du ein, indem du dort alles von `<article>` bis `</article>` kopierst.
+
+Das Menü steht in `index.html` und `projekte.html`, ändere immer beide.
 
 ## So änderst du etwas am Handy
 

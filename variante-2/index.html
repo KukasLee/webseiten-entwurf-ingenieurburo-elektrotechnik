@@ -9,19 +9,23 @@
   <meta name="description" content="Planung von Elektrotechnik und Fernmeldetechnik in Berlin">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="bilder/logo.png">
-  <link rel="stylesheet" href="style.css?v=3"> <!-- Nach jeder Änderung an style.css die Zahl um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="style.css?v=4"> <!-- Nach jeder Änderung an style.css die Zahl in index.html und projekte.html um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <script src="menue.js" defer></script>
 </head>
 
 <body>
 
   <p class="hinweis">Variante 2, nur eine Idee: Das Büro ist noch nicht gegründet, Team und Kontakt sind Platzhalter. <a href="../index.html">Variante 1 ansehen</a></p>
 
-  <!-- ===== MENÜ ===== -->
+  <!-- ===== MENÜ: am Computer eine Zeile, am Handy drei Striche. Steht genauso in projekte.html, immer beide ändern. ===== -->
   <header>
     <a class="logo" href="#start"><img src="bilder/logo.png" alt=""> PlanKubik</a>
-    <nav>
+    <button type="button" class="auf" popovertarget="menue" aria-label="Menü öffnen"><i></i><i></i><i></i></button>
+    <nav id="menue" popover>
+      <button type="button" class="zu" popovertarget="menue" popovertargetaction="hide" aria-label="Menü schließen"><i></i><i></i><i></i></button>
       <a href="#leistungen">Leistungen</a>
       <a href="#ablauf">Ablauf</a>
+      <a href="projekte.html">Projekte</a>
       <a href="#team">Team</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
@@ -135,23 +139,14 @@
     </ol>
   </section>
 
-  <!-- ===== PROJEKT: frei erfunden. Vor dem echten Start durch ein echtes Projekt ersetzen oder löschen. ===== -->
-  <section id="projekt">
+  <!-- ===== PROJEKT: kurzer Anreißer, die ganze Geschichte steht in projekte.html. Frei erfunden, vor dem Start ersetzen. ===== -->
+  <section class="projekt">
     <img src="bilder/musterprojekt.svg" width="640" height="560" alt="Zeichnung eines Bürohauses mit Photovoltaik auf dem Dach und zwei Ladestationen">
     <div>
       <p class="muster">Musterprojekt, frei erfunden</p>
       <h2>Neue Technik für ein altes Bürohaus</h2>
       <p>Ein Bürohaus aus den 1970er-Jahren bekommt eine neue Stromversorgung und ein neues Datennetz. Der Umbau läuft Etage für Etage, damit im Haus weitergearbeitet werden kann.</p>
-      <dl>
-        <dt>Gebäude</dt>
-        <dd>Umbau, 4 Etagen, 1.800 m²</dd>
-        <dt>Elektrotechnik</dt>
-        <dd>Hauptverteilung, Beleuchtung, Photovoltaik und Ladestationen</dd>
-        <dt>Fernmeldetechnik</dt>
-        <dd>Datennetz, Brandmeldeanlage und Sprechanlage</dd>
-        <dt>Leistungsphasen</dt>
-        <dd>1 bis 9</dd>
-      </dl>
+      <a class="knopf" href="projekte.html">Projekt ansehen</a>
     </div>
   </section>
 

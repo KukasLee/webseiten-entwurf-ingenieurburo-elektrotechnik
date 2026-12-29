@@ -134,15 +134,48 @@ header {
   border-radius: 50%;
 }
 nav {
+  position: static;
   display: flex;
   gap: 28px;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
 }
 nav a {
   padding: 10px 0;
   text-decoration: none;
 }
-nav a:hover {
+nav a:hover,
+nav a[aria-current] {
   text-decoration: underline;
+}
+/* Knöpfe zum Öffnen und Schließen, nur am Handy sichtbar */
+.auf,
+.zu {
+  display: none;
+  width: 52px;
+  height: 52px;
+  padding: 13px 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.auf i,
+.zu i {
+  display: block;
+  height: 2px;
+  background: var(--text);
+}
+.auf i + i,
+.zu i + i {
+  margin-top: 10px;
+}
+button:focus-visible {
+  outline: 3px solid var(--daten);
 }
 
 /* ===== START ===== */
@@ -325,15 +358,18 @@ nav a:hover {
 }
 
 /* ===== PROJEKT ===== */
-#projekt {
+.projekt {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 36px 72px;
   align-items: center;
   background: var(--hell);
 }
-#projekt h2 {
+.projekt h2 {
   margin-bottom: 16px;
+}
+.projekt .knopf {
+  margin-top: 28px;
 }
 .muster {
   width: fit-content;
@@ -355,6 +391,30 @@ dd {
 dt {
   padding-right: 28px;
   font-weight: 600;
+}
+
+/* ===== SEITE "PROJEKTE" ===== */
+.seitenkopf {
+  padding-block: 40px 0;
+  background: var(--hell);
+}
+.seitenkopf p {
+  max-width: 34em;
+  margin-top: 16px;
+}
+.geschichte h3 {
+  margin-bottom: 8px;
+}
+.weiter {
+  background: var(--text);
+  color: var(--weiss);
+}
+.weiter .knopf {
+  background: var(--strom);
+  color: var(--text);
+}
+.weiter .knopf:hover {
+  background: var(--weiss);
 }
 
 /* ===== TEAM ===== */
@@ -422,7 +482,7 @@ footer {
     padding-block: 56px;
   }
   html {
-    scroll-padding-top: 88px;
+    scroll-padding-top: 64px;
   }
   header {
     padding-block: 6px 0;
@@ -433,15 +493,12 @@ footer {
   .logo img {
     width: 34px;
   }
-  nav {
-    gap: 20px;
-  }
   footer {
     padding-block: 24px;
   }
   #start,
   #gebaeude,
-  #projekt {
+  .projekt {
     grid-template-columns: 1fr;
   }
   /* Am Handy steht das Haus weiter unten: Der Strom geht an, wenn es ins Bild kommt */
@@ -504,9 +561,93 @@ footer {
     align-self: end;
   }
 }
+/* Handy: Drei Striche öffnen das Menü von rechts und werden zu einem X */
+@supports selector(:popover-open) {
+  @media (max-width: 760px) {
+    header {
+      padding-block: 4px;
+    }
+    .auf,
+    .zu {
+      display: block;
+    }
+    nav {
+      position: fixed;
+      inset: 0 0 0 auto;
+      display: none;
+      width: 80%;
+      height: 100%;
+      max-height: none;
+      padding: calc(var(--oben, 0px) + 68px) 32px 32px;
+      background: var(--weiss);
+      color: var(--text);
+      overflow-y: auto;
+      clip-path: inset(0 0 0 100%);
+      transition:
+        clip-path 0.35s ease,
+        display 0.35s allow-discrete,
+        overlay 0.35s allow-discrete;
+    }
+    nav:popover-open {
+      display: block;
+      clip-path: inset(0);
+    }
+    nav::backdrop {
+      background: rgb(0 0 0 / 0.55);
+    }
+    nav a {
+      display: block;
+      padding: 12px 0;
+      font-size: 26px;
+    }
+    .zu {
+      position: absolute;
+      top: var(--oben, 0px);
+      right: 20px;
+    }
+    .zu i {
+      transition:
+        transform 0.35s ease,
+        opacity 0.2s;
+    }
+    nav:popover-open .zu i:nth-child(1) {
+      transform: translateY(12px) rotate(45deg);
+    }
+    nav:popover-open .zu i:nth-child(2) {
+      opacity: 0;
+    }
+    nav:popover-open .zu i:nth-child(3) {
+      transform: translateY(-12px) rotate(-45deg);
+    }
+    /* Anfang der Bewegung: Menü noch verdeckt, X noch drei Striche */
+    @starting-style {
+      nav:popover-open {
+        clip-path: inset(0 0 0 100%);
+      }
+      nav:popover-open .zu i:nth-child(n) {
+        transform: none;
+        opacity: 1;
+      }
+    }
+  }
+}
+/* Ältere Handys ohne Klappmenü: Punkte stehen einfach in Zeilen */
+@supports not selector(:popover-open) {
+  @media (max-width: 760px) {
+    nav {
+      flex-wrap: wrap;
+      gap: 0 20px;
+    }
+  }
+}
+
 /* Wer am Gerät Bewegungen abgeschaltet hat, bekommt keine Animationen */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  nav,
+  .zu i {
+    transition: none !important;
   }
 }
