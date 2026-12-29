@@ -10,7 +10,7 @@
 
 /* ===== GRUNDLAGEN ===== */
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; } /* Platz für das feste Menü */
 body {
   margin: 0;
   background: var(--weiss);
@@ -36,7 +36,8 @@ header, section, footer { padding: 72px max(20px, calc((100% - 1160px) / 2)); }
 .gruss { background: var(--dunkelblau); color: var(--weiss); padding: 20px; text-align: center; font-size: clamp(44px, 12vw, 96px); font-weight: 800; line-height: 1.1; }
 .gruss .knopf { display: block; width: fit-content; margin: 16px auto 0; font-size: 18px; line-height: 1.4; }
 .hinweis { background: var(--hellblau); padding: 6px 20px; text-align: center; font-size: 14px; }
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-block: 12px; }
+/* Das Menü bleibt beim Scrollen oben stehen (position: sticky) */
+header { position: sticky; top: 0; z-index: 1; background: var(--weiss); box-shadow: 0 1px 0 #ccd3e4; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-block: 12px; }
 .logo { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 700; text-decoration: none; }
 .logo img { width: 46px; border-radius: 50%; }
 nav { display: flex; gap: 20px; }
@@ -97,7 +98,10 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
 /* ===== HANDY UND SCHMALE FENSTER ===== */
 @media (max-width: 760px) {
   header, section, footer { padding-block: 52px; }
-  header { padding-block: 10px 4px; }
+  html { scroll-padding-top: 86px; }
+  header { padding-block: 6px 0; gap: 0 24px; }
+  .logo { font-size: 20px; }
+  .logo img { width: 34px; }
   footer { padding-block: 28px; }
   #ablauf li { grid-template-columns: 56px 1fr; }
   #ablauf li p { grid-column: 2; }
