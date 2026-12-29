@@ -81,6 +81,9 @@ h2 {
 h3 {
   font-size: 24px;
 }
+p {
+  text-wrap: pretty; /* vermeidet einzelne Wörter in der letzten Zeile */
+}
 small {
   font-size: 16px;
   font-weight: 400;
@@ -526,6 +529,35 @@ footer {
   text-align: center;
 }
 
+/* ===== TABLET UND HANDY: Leistungsphasen untereinander statt in einer langen Zeile ===== */
+@media (max-width: 1000px) {
+  #ablauf ol {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 36px;
+  }
+  /* Die Punkte stehen links, die Leitung endet nach dem letzten Punkt */
+  .phasen,
+  #ablauf li:last-child .phasen {
+    gap: 28px;
+    width: fit-content;
+    margin-bottom: 14px;
+    background-size: 100% 5px;
+  }
+  #ablauf li p {
+    padding-right: 0;
+  }
+}
+/* Nur Tablet: drei Punkte passen nebeneinander */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .spalten {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    column-gap: 28px;
+  }
+  .projekt {
+    column-gap: 36px;
+  }
+}
+
 /* ===== HANDY UND SCHMALE FENSTER ===== */
 @media (max-width: 760px) {
   header,
@@ -565,21 +597,6 @@ footer {
     grid-row: auto;
     margin-bottom: 0;
   }
-  #ablauf ol {
-    grid-template-columns: 1fr;
-    gap: 36px;
-  }
-  /* Die Punkte stehen links, die Leitung endet nach dem letzten Punkt */
-  .phasen,
-  #ablauf li:last-child .phasen {
-    gap: 28px;
-    width: fit-content;
-    margin-bottom: 14px;
-    background-size: 100% 5px;
-  }
-  #ablauf li p {
-    padding-right: 0;
-  }
   /* Musterprojekt: Bezeichnung steht über dem Text */
   dl {
     grid-template-columns: 1fr;
@@ -590,6 +607,10 @@ footer {
   dd {
     padding-top: 0;
     border-top: 0;
+  }
+  /* etwas kleiner, damit "Fernmeldetechnik" auf jedes Handy passt */
+  #leistungen h3 {
+    font-size: 26px;
   }
   /* Team: Foto links, Name rechts */
   #team .spalten {

@@ -101,11 +101,12 @@ Kopiere in `projekte.html` alles von `<article>` bis `</article>` und füge es d
 
 ### E-Mail oder Telefon ändern
 
-Beides steht **zweimal** in der Zeile: einmal für den Link und einmal sichtbar. Ändere beide Stellen.
+Im Abschnitt KONTAKT steht die E-Mail **dreimal**: im Knopf „Projekt anfragen“, im Link und sichtbar. Das Telefon steht **zweimal**: im Link und sichtbar. Ändere alle Stellen.
 
 ```html
+<a class="knopf" href="mailto:info@example.com?subject=Projektanfrage">Projekt anfragen</a>
+<a class="knopf telefon" href="tel:+493023125000">030&nbsp;23125&nbsp;000&nbsp;anrufen</a>
 <a href="mailto:info@example.com">info@example.com</a>
-<a href="tel:+493023125000">030&nbsp;23125&nbsp;000</a>
 ```
 
 - Hinter `tel:` steht die Nummer ohne Leerzeichen, mit `+49` statt der ersten Null.
