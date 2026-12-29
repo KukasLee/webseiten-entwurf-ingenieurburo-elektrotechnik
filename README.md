@@ -72,7 +72,7 @@ README.md                   Diese Anleitung
 Zwischen `<b>` und `</b>` steht der Name, dahinter die Erklärung. Kopiere eine ganze Zeile und ändere beides. Die Punkte stehen in der Reihenfolge der DIN 276:
 
 ```html
-<li><b>Beleuchtung</b> Innen, außen und als Sicherheitsbeleuchtung</li>
+<li><b>Beleuchtung</b> Innen, außen und für den Notfall</li>
 ```
 
 ### Eine Frage ergänzen
