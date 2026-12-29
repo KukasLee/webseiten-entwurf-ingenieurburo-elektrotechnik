@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex"> <!-- Google soll die Testseite nicht zeigen -->
   <link rel="icon" href="icon.svg">
-  <link rel="stylesheet" href="style.css?v=3"> <!-- Zahl erhöhen, wenn style.css geändert wurde. Sonst zeigen Handys das alte Design. -->
+  <link rel="stylesheet" href="style.css?v=4"> <!-- Nach jeder Änderung an style.css die Zahl um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
 </head>
 <body>
 
@@ -45,7 +45,8 @@
     </div>
     <div>
       <h2>Down Under 2027</h2>
-      <!-- Ein Konzert ist eine Zeile: Datum, Ort, Stadt und wenn vorhanden der Ticket-Link -->
+      <!-- Ein Konzert ist eine Zeile: <time> Datum, <span> Ort, <b> Stadt, <a> Ticket-Link (nur wenn es einen gibt).
+           Das Plakat ändert sich automatisch mit. -->
       <ul id="konzerte">
         <li><time>26–28 Feb</time> <span>Nannup Music Festival</span> <b>Nannup</b></li>
         <li><time>3 March</time> <span>The Songwriters Cafe</span> <b>Perth</b></li>
@@ -172,16 +173,34 @@
   </footer>
 
   <script>
-    // Plakat: übernimmt Datum und Stadt aus der Konzertliste
-    for (const k of konzerte.children) {
+    // ===== MENÜ AM HANDY =====
+    // Schließt sich, wenn man einen Punkt antippt oder das Handy quer dreht
+    const menue = document.getElementById('menu')
+
+    function menueSchliessen() {
+      if (menue.hidePopover && menue.matches(':popover-open')) menue.hidePopover()
+    }
+
+    for (const link of menue.querySelectorAll('a')) link.addEventListener('click', menueSchliessen)
+    matchMedia('(min-width: 761px)').addEventListener('change', menueSchliessen)
+
+    // ===== PLAKAT =====
+    // Holt Datum und Stadt aus der Konzertliste, aus "3 March" wird dabei "3.3."
+    const monate = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+    const plakat = document.getElementById('plakat')
+
+    for (const konzert of document.querySelectorAll('#konzerte li')) {
+      const datum = konzert.querySelector('time')
+      const stadt = konzert.querySelector('b')
+      if (!datum || !stadt) continue // unvollständige Zeile überspringen
+
+      const kurz = datum.textContent.replace(/ ([A-Z][a-z]{2})[a-z]*/g, (wort, monat) =>
+        monate.includes(monat) ? '.' + (monate.indexOf(monat) + 1) + '.' : wort)
+
       const zeile = document.createElement('li')
-      zeile.append(k.querySelector('time').textContent.replace(' March', '.3.').replace(' Feb', '.2.') + ' ', k.querySelector('b').cloneNode(true))
+      zeile.append(kurz + ' ', stadt.cloneNode(true))
       plakat.append(zeile)
     }
-    // Menü: schließt sich, wenn man einen Punkt antippt oder das Handy dreht
-    const zu = () => { if (menu.hidePopover && menu.matches(':popover-open')) menu.hidePopover() }
-    menu.onclick = e => { if (e.target.matches('a')) zu() }
-    matchMedia('(min-width: 761px)').onchange = zu
   </script>
 
 </body>
