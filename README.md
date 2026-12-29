@@ -16,8 +16,17 @@ bilder/             Logo und Zeichnung vom Gebäude
 CNAME               Verbindung zur Domain, nicht ändern
 README.md           Diese Anleitung
 
+variante-2/         Zweite Fassung der Website zum Vergleichen
+
 band/               Website von Flora Falls, getrennt von allem anderen
 ```
+
+## Zwei Varianten
+
+- **Variante 1** ist die Hauptseite: https://ibpk-berlin.de
+- **Variante 2** hat dieselben Texte, sieht aber anders aus: https://ibpk-berlin.de/variante-2/
+
+Beide verlinken oben aufeinander. Variante 2 hat eine eigene `index.html` und `style.css` im Ordner `variante-2`. Wenn du einen Text änderst, ändere ihn in beiden, solange ihr noch vergleicht. Impressum und Datenschutz benutzen beide gemeinsam.
 
 ## So änderst du etwas am Handy
 
