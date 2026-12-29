@@ -14,7 +14,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 56px; }
+html { scroll-behavior: smooth; scroll-padding-top: 50px; }
 body { background: var(--sand); color: var(--schwarz); font: 18px/1.5 Text, Arial, sans-serif; }
 img { display: block; width: 100%; height: auto; }
 a { color: inherit; }
@@ -30,9 +30,32 @@ a:focus-visible { outline: 3px solid var(--rot); outline-offset: 3px; }
 /* ===== NAME UND MENÜ ===== */
 header { padding: clamp(24px, 4vw, 48px) 20px; }
 h1 img { width: min(100%, 860px); margin: auto; }
-nav { position: sticky; top: 0; z-index: 1; display: flex; justify-content: center; gap: clamp(18px, 5vw, 48px); background: var(--himmel); }
-nav a { padding: 12px 0; text-decoration: none; font-weight: 600; }
+.open, .close { background: none; border: 0; color: inherit; cursor: pointer; }
+.open { display: none; width: 56px; height: 56px; margin: 12px 0 0 auto; padding: 12px 8px; }
+.open i { display: block; height: 4px; margin: 5px 0; border-radius: 4px; background: var(--schwarz); }
+nav { inset: auto; border: 0; }
+nav a { text-decoration: none; }
 nav a:hover { color: #b81f2b; }
+button:focus-visible { outline: 3px solid var(--rot); }
+
+/* PC: Menü als Zeile */
+@media (min-width: 761px) {
+  nav { display: flex; justify-content: center; gap: clamp(18px, 3.4vw, 44px); position: sticky; top: 0; z-index: 1; width: 100%; padding: 0; background: var(--himmel); }
+  nav a { padding: 12px 0; font-weight: 600; }
+  .close { display: none; }
+}
+
+/* Handy: Menü klappt von rechts auf */
+@media (max-width: 760px) {
+  header { padding-bottom: 8px; }
+  .open { display: block; }
+  nav { position: fixed; inset: 0 0 0 auto; width: 80%; height: 100%; max-height: none; padding: 72px 32px 32px; background: #fff; color: var(--schwarz); overflow-y: auto; transform: translateX(100%); transition: transform .25s, display .25s allow-discrete, overlay .25s allow-discrete; }
+  nav:popover-open { transform: none; }
+  @starting-style { nav:popover-open { transform: translateX(100%); } }
+  nav::backdrop { background: rgb(0 0 0 / .55); }
+  nav a { display: block; padding: 13px 0; font-size: 24px; font-weight: 300; }
+  .close { position: absolute; top: 16px; right: 20px; width: 56px; height: 56px; font-size: 48px; font-weight: 300; line-height: 1; }
+}
 
 /* ===== ABSCHNITTE ===== */
 section { padding: clamp(40px, 6vw, 88px) max(20px, calc((100vw - 1100px) / 2)); }
@@ -47,6 +70,21 @@ ul li { display: grid; grid-template-columns: 6em 1fr auto; gap: 12px; padding: 
 ol { margin-top: 20px; padding-left: 1.3em; font-size: 20px; line-height: 1.8; }
 ol li::marker { color: #b81f2b; font-weight: 700; }
 
+/* ===== PLAKAT ===== */
+.poster { position: relative; container-type: inline-size; }
+.poster .name { position: absolute; top: 4%; left: 9%; width: 82%; }
+.dates { position: absolute; inset: auto 5% 3%; color: #f6eee2; font-size: 3.1cqw; line-height: 1.35; }
+.dates p { font: 400 10cqw/1.1 Titel, Georgia, serif; text-align: center; margin-bottom: 2.5cqw; }
+.dates ul { columns: 2; column-gap: 3cqw; }
+.dates ul li { display: block; padding: .5cqw 0; border: 0; font-size: inherit; break-inside: avoid; }
+
+/* ===== SHOP UND VIDEO ===== */
+.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 32px; }
+figure img { background: var(--flieder); aspect-ratio: 1; object-fit: contain; padding: 24px; }
+figcaption { display: flex; justify-content: space-between; padding-top: 12px; font-size: 20px; }
+.video { margin-bottom: 20px; }
+.video img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 36%; }
+
 footer { display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: center; padding: 24px 20px; background: var(--schwarz); color: #fff; font-size: 16px; }
 
 /* ===== HANDY ===== */
@@ -54,4 +92,4 @@ footer { display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: center;
   .two { grid-template-columns: 1fr; }
   ul li { grid-template-columns: 5.4em 1fr auto; gap: 8px; font-size: 16px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } nav { transition: none !important; } }

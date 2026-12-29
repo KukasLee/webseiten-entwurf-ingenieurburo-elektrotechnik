@@ -9,22 +9,44 @@
 </head>
 <body>
 
-  <p class="note">Design draft. The name, dates and texts are examples.</p>
+  <p class="note">Design draft. Name, dates, texts and prices are examples.</p>
 
   <!-- ===== NAME UND MENÜ ===== -->
   <header class="sand">
-    <h1><img src="logo.svg" alt="Your Band"></h1>
+    <h1 id="home"><img src="logo.svg" alt="Your Band"></h1>
+    <button class="open" popovertarget="menu" aria-label="Open menu"><i></i><i></i><i></i></button>
   </header>
-  <nav>
-    <a href="#gigs">Gigs</a>
-    <a href="#music">Music</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
+  <!-- Am Handy klappt das Menü von rechts auf, am PC steht es als Zeile da -->
+  <nav id="menu" popover>
+    <button class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+    <a href="#home">home</a>
+    <a href="#about">about</a>
+    <a href="#music">music</a>
+    <a href="#shop">shop</a>
+    <a href="#videos">videos</a>
+    <a href="#media">media</a>
+    <a href="#gigs">gigs</a>
+    <a href="#contact">contact</a>
   </nav>
 
   <!-- ===== KONZERTE ===== -->
   <section id="gigs" class="sky two">
-    <img src="poster.svg" alt="Tour poster: two musicians singing on stage, one of them playing guitar">
+    <!-- Plakat: Das Bild liegt hinten, Name und Termine stehen als Text darüber -->
+    <div class="poster">
+      <img src="poster.svg" alt="Tour poster: a singer and a guitarist on stage">
+      <img class="name" src="logo-hell.svg" alt="">
+      <div class="dates" aria-hidden="true">
+        <p>On tour 2027</p>
+        <ul>
+          <li>5.3. The Little Café, <b>Berlin</b></li>
+          <li>6.3. Harbour Hall, <b>Hamburg</b></li>
+          <li>12.3. Garden Concert, <b>Leipzig</b></li>
+          <li>13.3. The Old Cinema, <b>Dresden</b></li>
+          <li>19.3. Folk Club, <b>Cologne</b></li>
+          <li>20.3. House Concert, <b>Munich</b></li>
+        </ul>
+      </div>
+    </div>
     <div>
       <h2>On tour in 2027</h2>
       <!-- Ein Konzert ist eine Zeile: Datum, Ort, Stadt -->
@@ -56,10 +78,35 @@
     </div>
   </section>
 
+  <!-- ===== SHOP ===== -->
+  <section id="shop" class="sand">
+    <h2>Shop</h2>
+    <div class="three">
+      <figure><img src="album.svg" alt="Vinyl record with its cover"><figcaption>Vinyl <b>25 €</b></figcaption></figure>
+      <figure><img src="shirt.svg" alt="Purple T-shirt with a red sun"><figcaption>T-shirt <b>20 €</b></figcaption></figure>
+      <figure><img src="bag.svg" alt="Cotton bag with a red sun"><figcaption>Cotton bag <b>12 €</b></figcaption></figure>
+    </div>
+    <a class="button" href="#contact">Order by email</a>
+  </section>
+
+  <!-- ===== VIDEOS ===== -->
+  <section id="videos" class="sky">
+    <h2>Videos</h2>
+    <div class="video"><img src="poster.svg" alt="The two musicians on stage"></div>
+    <p class="big">Our first live video will be here soon.</p>
+  </section>
+
   <!-- ===== ÜBER UNS ===== -->
   <section id="about" class="blue">
     <h2>Two voices, one song</h2>
     <p class="big">We met at an open stage in Berlin and wrote our first song the same week. Since then we have been playing cafés, gardens and small halls, wherever people like to listen.</p>
+  </section>
+
+  <!-- ===== PRESSE ===== -->
+  <section id="media" class="lilac">
+    <h2>Media</h2>
+    <p class="big">Writing about us or planning a show? We will send you photos, texts and songs.</p>
+    <a class="button" href="#contact">Ask for the press kit</a>
   </section>
 
   <!-- ===== KONTAKT ===== -->
@@ -74,6 +121,11 @@
     <a href="../impressum.html">Impressum</a>
     <a href="../datenschutz.html">Datenschutz</a>
   </footer>
+
+  <!-- Schließt das Menü, wenn man einen Punkt antippt -->
+  <script>
+    menu.onclick = e => { if (e.target.matches('a') && menu.matches(':popover-open')) menu.hidePopover() }
+  </script>
 
 </body>
 </html>
