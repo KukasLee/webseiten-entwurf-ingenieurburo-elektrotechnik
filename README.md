@@ -17,18 +17,20 @@ CNAME               Verbindung zur Domain, nicht ändern
 README.md           Diese Anleitung
 
 variante-2/         Zweite Fassung der Website zum Vergleichen
+variante-3/         Dritte Fassung, wie Variante 2, aber mit Klappmenü
 
 band/               Website von Flora Falls, getrennt von allem anderen
 ```
 
-## Zwei Varianten
+## Drei Varianten
 
 - **Variante 1** ist die Hauptseite: https://ibpk-berlin.de
 - **Variante 2** hat dieselben Texte, sieht aber anders aus: https://ibpk-berlin.de/variante-2/
+- **Variante 3** sieht aus wie Variante 2, das Menü steckt aber auch am Computer hinter drei Strichen: https://ibpk-berlin.de/variante-3/
 
-Beide verlinken oben aufeinander. Variante 2 hat eine eigene `index.html` und `style.css` im Ordner `variante-2`. Wenn du einen Text änderst, ändere ihn in beiden, solange ihr noch vergleicht. Impressum und Datenschutz benutzen beide gemeinsam.
+Alle verlinken oben aufeinander. Varianten 2 und 3 haben eigene Dateien in den Ordnern `variante-2` und `variante-3`. Wenn du einen Text änderst, ändere ihn in allen dreien, solange ihr noch vergleicht. Impressum und Datenschutz benutzen alle gemeinsam.
 
-In Variante 2 gibt es zusätzlich eine eigene Seite für Projekte: `projekte.html`. Dort steht ein **Musterprojekt**. Es ist frei erfunden und so gekennzeichnet. Ersetze es vor dem Start durch ein echtes Projekt oder lösche es. Ein weiteres Projekt fügst du ein, indem du dort alles von `<article>` bis `</article>` kopierst.
+In den Varianten 2 und 3 gibt es zusätzlich eine eigene Seite für Projekte: `projekte.html`. Dort steht ein **Musterprojekt**. Es ist frei erfunden und so gekennzeichnet. Ersetze es vor dem Start durch ein echtes Projekt oder lösche es. Ein weiteres Projekt fügst du ein, indem du dort alles von `<article>` bis `</article>` kopierst.
 
 Das Menü steht in `index.html` und `projekte.html`, ändere immer beide.
 
@@ -131,7 +133,7 @@ Häufige Ursachen:
 
 - [ ] Impressum und Datenschutz ausfüllen und prüfen lassen
 - [ ] Team und Kontakt ausfüllen
-- [ ] Musterprojekt in Variante 2 ersetzen oder löschen
+- [ ] Musterprojekt in den Varianten 2 und 3 ersetzen oder löschen
 - [ ] Klären, welche früheren Projekte genannt werden dürfen
 - [ ] Hellblauen Hinweis oben und Gruß unten löschen
 - [ ] In allen drei HTML-Dateien die Zeile mit `noindex` löschen, damit Google die Website findet
