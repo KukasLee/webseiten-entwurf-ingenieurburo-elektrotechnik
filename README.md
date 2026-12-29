@@ -1,6 +1,7 @@
 # PlanKubik: Anleitung für meine Website
 
 - **Website:** https://ibpk-berlin.de
+- **Auf Englisch:** https://ibpk-berlin.de/en/
 - **Flora Falls** ist eine eigene Website im Ordner `band` und hat eine eigene Anleitung: [Deutsch](band/README.de.md) oder [Englisch](band/README.md).
 
 Jede Änderung, die du hier speicherst, ist nach wenigen Minuten online.
@@ -10,15 +11,18 @@ Jede Änderung, die du hier speicherst, ist nach wenigen Minuten online.
 ```
 index.html                  Startseite: fast alle Texte
 projekte.html               Seite mit den Projekten
+en/index.html               Startseite auf Englisch
+en/projects.html            Seite mit den Projekten auf Englisch
 impressum.html              Impressum
 datenschutz.html            Datenschutz
 404.html                    Erscheint, wenn es eine Adresse nicht gibt
-style.css                   Aussehen: Farben, Schriftgrößen, Abstände
-menue.js                    Klappmenü am Handy
+style.css                   Aussehen beider Sprachen: Farben, Schriftgrößen, Abstände
+menue.js                    Klappmenü am Handy, für beide Sprachen
 
 bilder/haus.svg             Zeichnung mit dem fließenden Strom
 bilder/musterprojekt.svg    Zeichnung vom Musterprojekt
 bilder/vorschau.jpg         Bild, das beim Verschicken des Links erscheint
+bilder/vorschau-en.jpg      Dasselbe auf Englisch
 bilder/logo.png             Logo
 
 schriften/                  Schrift Barlow, frei nutzbar
@@ -41,6 +45,19 @@ README.md                   Diese Anleitung
 <h2>Wofür wir planen</h2>
     ^^^^^^^^^^^^^^^^ nur das hier ändern
 ```
+
+## Zwei Sprachen
+
+Jede Sprache hat eigene Texte. **Änderst du etwas auf Deutsch, ändere es auch auf Englisch.**
+
+| Deutsch | Englisch |
+|---|---|
+| `index.html` | `en/index.html` |
+| `projekte.html` | `en/projects.html` |
+
+- Beide Dateien sind gleich aufgebaut, die Abschnitte haben dieselben Überschriften.
+- In den englischen Dateien steht vor Bildern `../`, zum Beispiel `../bilder/max.jpg`. Das bedeutet: einen Ordner höher.
+- Impressum und Datenschutz gibt es nur auf Deutsch.
 
 ## Was ändere ich wo?
 
@@ -116,11 +133,11 @@ Im Abschnitt KONTAKT steht die E-Mail **dreimal**: im Knopf „Projekt anfragen�
 
 Ganz oben in `style.css` steht zum Beispiel `--strom: #f0a020;`. Ändere nur den Wert hinter dem Doppelpunkt. Die Farbe ändert sich dann überall, nur im Haus nicht: Dessen Farben stehen in `bilder/haus.svg`. Farbwerte findest du, wenn du nach „Color Picker“ suchst.
 
-**Danach wichtig:** Erhöhe in allen fünf HTML-Dateien die Zahl hinter `style.css?v=` um 1. Bei `bilder/haus.svg` machst du dasselbe hinter `haus.svg?v=` in `index.html`. Sonst zeigen Handys noch die alte Fassung.
+**Danach wichtig:** Erhöhe in allen sieben HTML-Dateien, auch in den beiden im Ordner `en`, die Zahl hinter `style.css?v=` um 1. Bei `bilder/haus.svg` machst du dasselbe hinter `haus.svg?v=` in beiden `index.html`. Sonst zeigen Handys noch die alte Fassung.
 
 ### Das Vorschaubild ändern
 
-Ersetze `bilder/vorschau.jpg` durch ein Bild mit 1200 × 630 Pixeln. WhatsApp und andere merken sich die alte Vorschau oft eine Weile.
+Ersetze `bilder/vorschau.jpg` und `bilder/vorschau-en.jpg` durch je ein Bild mit 1200 × 630 Pixeln. WhatsApp und andere merken sich die alte Vorschau oft eine Weile.
 
 ## Wenn etwas kaputt ist
 
@@ -142,12 +159,14 @@ Zum Vergleichen gab es drei Varianten. Variante 2 ist jetzt die Website. Die bei
 
 ## Bevor es richtig losgeht
 
+Alles immer in beiden Sprachen:
+
 - [ ] Impressum und Datenschutz ausfüllen und prüfen lassen
 - [ ] Team und Kontakt ausfüllen
 - [ ] Musterprojekt ersetzen oder löschen, in `index.html` und `projekte.html`
 - [ ] Klären, welche früheren Projekte genannt werden dürfen
-- [ ] Leistungen, Stärken und Antworten auf die Fragen fachlich prüfen
-- [ ] Hinweis ganz oben und „(Entwurf)“ in den `og:`-Zeilen löschen
+- [ ] Leistungen, Stärken und Antworten auf die Fragen fachlich prüfen, auch das Englisch
+- [ ] Hinweis ganz oben und „(Entwurf)“ oder „(draft)“ in den `og:`-Zeilen löschen
 - [ ] Link zu Flora Falls löschen
 - [ ] In allen HTML-Dateien außer `404.html` die Zeile mit `noindex` löschen, damit Google die Website findet
 

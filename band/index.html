@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- English page. The German page is de/index.html. Always change gigs and links in both. -->
 <head>
   <meta charset="UTF-8">
   <title>Flora Falls (test version)</title>
@@ -18,7 +19,11 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="images/icon.svg">
-  <link rel="stylesheet" href="style.css?v=11"> <!-- After every change to style.css, raise this number by 1. Otherwise phones keep showing the old design. -->
+  <link rel="stylesheet" href="style.css?v=11"> <!-- After every change to style.css, raise this number by 1, here and in de/index.html. Otherwise phones keep showing the old design. -->
+  <script src="script.js" defer></script>
+  <!-- Tells Google that both languages belong together. Change these addresses when the site moves. -->
+  <link rel="alternate" hreflang="en" href="https://ibpk-berlin.de/band/">
+  <link rel="alternate" hreflang="de" href="https://ibpk-berlin.de/band/de/">
 </head>
 <body>
 
@@ -43,6 +48,7 @@
     <a href="#media">media</a>
     <a href="#gigs">gigs</a>
     <a href="#contact">contact</a>
+    <a href="de/index.html" lang="de" hreflang="de">Deutsch</a>
   </nav>
 
   <main>
@@ -220,59 +226,10 @@
   <!-- ===== FOOTER ===== -->
   <!-- These three links lead to PlanKubik. Replace them when the site moves to its own domain. -->
   <footer>
-    <a href="../index.html">Back to PlanKubik</a>
-    <a href="../impressum.html">Impressum</a>
-    <a href="../datenschutz.html">Datenschutz</a>
+    <a href="../en/index.html">Back to PlanKubik</a>
+    <a href="../impressum.html">Legal notice (German)</a>
+    <a href="../datenschutz.html">Privacy policy (German)</a>
   </footer>
-
-  <script>
-    // ===== PHONE MENU =====
-    // Closes when you tap an item or turn the phone sideways
-    const menu = document.getElementById('menu')
-
-    function closeMenu() {
-      if (menu.hidePopover && menu.matches(':popover-open')) menu.hidePopover()
-    }
-
-    // Puts the X exactly where the three lines are, so the lines seem to turn into it
-    menu.addEventListener('beforetoggle', event => {
-      if (event.newState !== 'open') return
-      menu.style.setProperty('--button-top', document.querySelector('.open').getBoundingClientRect().top + 'px')
-    })
-
-    for (const link of menu.querySelectorAll('a')) link.addEventListener('click', closeMenu)
-    matchMedia('(min-width: 761px)').addEventListener('change', closeMenu)
-
-    // ===== PAST GIGS =====
-    // Hides gigs that are over. When none are left, a short note replaces list and poster.
-    const now = new Date()
-    const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(n => String(n).padStart(2, '0')).join('-')
-    const gigs = [...document.querySelectorAll('#gig-list li')]
-
-    for (const gig of gigs) {
-      const lastDay = gig.querySelector('time')?.getAttribute('datetime')
-      gig.hidden = Boolean(lastDay) && lastDay < today
-    }
-    if (gigs.every(gig => gig.hidden)) {
-      document.getElementById('poster').hidden = true
-      document.getElementById('no-gigs').hidden = false
-    }
-
-    // ===== PLAYERS =====
-    // Replaces the button or picture with the real player, but only after a tap
-    for (const link of document.querySelectorAll('[data-embed]')) {
-      link.addEventListener('click', event => {
-        event.preventDefault()
-        const player = document.createElement('iframe')
-        player.src = link.dataset.embed
-        player.title = link.dataset.title
-        player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'
-        player.className = link.classList.contains('video') ? 'video-player' : 'music-player'
-        link.replaceWith(player)
-        player.focus({ preventScroll: true })
-      })
-    }
-  </script>
 
 </body>
 </html>

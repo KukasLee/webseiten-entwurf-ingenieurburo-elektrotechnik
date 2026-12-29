@@ -2,7 +2,7 @@
 
 [Deutsche Version](README.de.md)
 
-- **Test site:** https://ibpk-berlin.de/band/
+- **Test site:** https://ibpk-berlin.de/band/ and in German https://ibpk-berlin.de/band/de/
 - **Official website:** https://www.florafallsmusic.com
 
 Everything for this website is in this folder. It uses no files from PlanKubik, so it can move at any time.
@@ -10,8 +10,10 @@ Everything for this website is in this folder. It uses no files from PlanKubik, 
 ## What is where?
 
 ```
-index.html     All texts, gigs and links
-style.css      The look: colours, fonts, spacing
+index.html     English page: all texts, gigs and links
+de/index.html  German page: all texts, gigs and links
+style.css      The look of both pages: colours, fonts, spacing
+script.js      Menu, past gigs and players for both pages
 images/        Logo, poster and photos
 icons/         Icons for Spotify, Instagram and so on
 fonts/         Font files and their license
@@ -31,6 +33,12 @@ README.de.md   This guide in German
 <h2>Brea and Dom</h2>
     ^^^^^^^^^^^^ only change this
 ```
+
+## Two languages
+
+Both pages are built the same way and have the same sections. **Always change gigs, links and texts in both files.** In the German file, pictures start with `../`, for example `../images/poster.webp`. That means: one folder up.
+
+The press quotes on the German page are still in English. Replace them with the German originals and delete `lang="en"` and the note below them.
 
 ## What do I change where?
 
@@ -69,6 +77,7 @@ Without tickets:
 <li><time datetime="2027-03-06">6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
 ```
 
+- On the German page the date is written like this: `5. März`.
 - `time` is the date, `span` the venue and `b` the city.
 - `datetime` is the last day of the gig as year-month-day. **The gig disappears by itself the day after.**
 - When all gigs are over, the page shows a short note instead of the list and the poster.
@@ -104,7 +113,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 
 ### Change a colour
 
-At the top of `style.css`, change the value, for example `--sky: #d9eefa;`. Then raise this number in `index.html` by 1. Otherwise phones keep showing the old look:
+At the top of `style.css`, change the value, for example `--sky: #d9eefa;`. Then raise this number by 1 in both `index.html` files. Otherwise phones keep showing the old look:
 
 ```html
 <link rel="stylesheet" href="style.css?v=11">
@@ -117,10 +126,10 @@ Open the file and tap **History**. You will find every old version there and can
 ## Moving to your own domain
 
 1. Put the **contents** of this folder into a separate GitHub project.
-2. In `index.html`, replace the three links under FOOTER. They still lead to PlanKubik. The website needs its **own Impressum** (legal notice) and its own privacy policy.
-3. At the top of `index.html`, change the two addresses at `og:url` and `og:image`. They are for the preview on WhatsApp.
+2. In both `index.html` files, replace the three links under FOOTER. They still lead to PlanKubik. The website needs its **own Impressum** (legal notice) and its own privacy policy.
+3. At the top of both files, change the addresses at `og:url` and `og:image` (preview on WhatsApp) and at `hreflang` (both languages belong together).
 4. Delete the line with `class="note"` and the line with `noindex` near the top.
-5. Remove `(test version)` from the title.
+5. Remove `(test version)` and `(Testversion)` from the titles.
 6. Switch the domain only when everything is ready. Do not cancel anything at Wix until then.
 
 **Check first:** both band members agree, and you are allowed to use all the photos. The photographers are Viktoria Byt and Jeremy Knowles, their names must stay on the page.

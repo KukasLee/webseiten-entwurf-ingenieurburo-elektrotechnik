@@ -128,6 +128,7 @@ header {
   display: flex;
   align-items: center;
   gap: 12px;
+  margin-right: auto;
   font-size: 24px;
   font-weight: 600;
   text-decoration: none;
@@ -153,6 +154,15 @@ nav a {
 }
 nav a:hover,
 nav a[aria-current] {
+  text-decoration: underline;
+}
+/* Wechsel zwischen Deutsch und Englisch */
+.sprache {
+  padding: 10px 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+.sprache:hover {
   text-decoration: underline;
 }
 /* Knöpfe zum Öffnen und Schließen, nur am Handy sichtbar */
@@ -633,12 +643,16 @@ footer {
 /* Handy: Drei Striche öffnen das Menü von rechts und werden zu einem X */
 @supports selector(:popover-open) {
   @media (max-width: 760px) {
-    header {
-      padding-block: 4px;
-    }
     .auf,
     .zu {
       display: block;
+    }
+    .auf {
+      order: 1; /* die drei Striche stehen ganz rechts, nach der Sprache */
+    }
+    header {
+      gap: 8px;
+      padding-block: 4px;
     }
     nav {
       position: fixed;

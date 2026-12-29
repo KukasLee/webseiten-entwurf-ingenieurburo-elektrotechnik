@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-- **Testseite:** https://ibpk-berlin.de/band/
+- **Testseite:** https://ibpk-berlin.de/band/ und auf Deutsch https://ibpk-berlin.de/band/de/
 - **Offizielle Website:** https://www.florafallsmusic.com
 
 Alles für diese Website liegt in diesem Ordner. Sie benutzt keine Dateien von PlanKubik und kann deshalb jederzeit umziehen.
@@ -10,8 +10,10 @@ Alles für diese Website liegt in diesem Ordner. Sie benutzt keine Dateien von P
 ## Was liegt wo?
 
 ```
-index.html     Alle Texte, Termine und Links
-style.css      Aussehen: Farben, Schriften, Abstände
+index.html     Englische Seite: alle Texte, Termine und Links
+de/index.html  Deutsche Seite: alle Texte, Termine und Links
+style.css      Aussehen beider Seiten: Farben, Schriften, Abstände
+script.js      Menü, vergangene Termine und Player für beide Seiten
 images/        Logo, Plakat und Fotos
 icons/         Zeichen für Spotify, Instagram und so weiter
 fonts/         Schriftdateien und ihre Lizenz
@@ -26,6 +28,12 @@ README.de.md   Diese Anleitung
 3. Ändere den Text **zwischen** den spitzen Klammern.
 4. Tippe auf **Commit changes** und bestätige.
 5. Warte ein paar Minuten und lade die Website neu.
+
+## Zwei Sprachen
+
+Beide Seiten sind gleich aufgebaut und haben dieselben Abschnitte. **Ändere Termine, Links und Texte immer in beiden Dateien.** In der deutschen Datei steht vor Bildern `../`, zum Beispiel `../images/poster.webp`. Das bedeutet: einen Ordner höher.
+
+Die Pressezitate auf der deutschen Seite sind noch englisch. Ersetze sie durch die deutschen Originale und lösche dann `lang="en"` und den Hinweis darunter.
 
 ## Was ändere ich wo?
 
@@ -64,7 +72,7 @@ Ohne Tickets:
 <li><time datetime="2027-03-06">6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
 ```
 
-- `time` ist das Datum auf Englisch, `span` der Ort, `b` die Stadt.
+- `time` ist das Datum, auf Englisch `5 March`, auf Deutsch `5. März`. `span` ist der Ort, `b` die Stadt.
 - `datetime` ist der letzte Tag als Jahr-Monat-Tag. **Am Tag danach verschwindet das Konzert von selbst.**
 - Sind alle Konzerte vorbei, steht statt Liste und Plakat ein kurzer Hinweis da.
 
@@ -99,7 +107,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 
 ### Eine Farbe ändern
 
-Ändere oben in `style.css` den Wert, zum Beispiel `--sky: #d9eefa;`. Erhöhe danach in `index.html` die Zahl hier um 1, sonst zeigen Handys noch das alte Aussehen:
+Ändere oben in `style.css` den Wert, zum Beispiel `--sky: #d9eefa;`. Erhöhe danach in beiden `index.html` die Zahl hier um 1, sonst zeigen Handys noch das alte Aussehen:
 
 ```html
 <link rel="stylesheet" href="style.css?v=11">
@@ -112,10 +120,10 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 ## Umzug zur eigenen Domain
 
 1. Den **Inhalt** dieses Ordners in ein eigenes GitHub-Projekt legen.
-2. In `index.html` ganz unten die drei Links unter FOOTER ersetzen. Sie führen noch zu PlanKubik. Die Website braucht ein **eigenes Impressum** und einen eigenen Datenschutztext.
-3. Oben in `index.html` die zwei Adressen bei `og:url` und `og:image` ändern. Sie sind für die Vorschau bei WhatsApp.
+2. In beiden `index.html` ganz unten die drei Links unter FOOTER ersetzen. Sie führen noch zu PlanKubik. Die Website braucht ein **eigenes Impressum** und einen eigenen Datenschutztext.
+3. Oben in beiden Dateien die Adressen bei `og:url` und `og:image` (Vorschau bei WhatsApp) und bei `hreflang` (beide Sprachen gehören zusammen) ändern.
 4. Oben die Zeile mit `class="note"` und die Zeile mit `noindex` löschen.
-5. Im Titel `(test version)` löschen.
+5. In den Titeln `(test version)` und `(Testversion)` löschen.
 6. Erst wenn alles fertig ist, die Domain umstellen. Bis dahin bei Wix nichts kündigen.
 
 **Vorher klären:** Beide Bandmitglieder sind einverstanden, und alle Fotos dürfen benutzt werden. Die Fotos sind von Viktoria Byt und Jeremy Knowles, ihre Namen müssen auf der Seite stehen bleiben.

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<!-- German page. The English page is ../index.html. Always change gigs and links in both. -->
+<head>
+  <meta charset="UTF-8">
+  <title>Flora Falls (Testversion)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex"> <!-- Keeps this test site out of Google. Delete this line when you go live. -->
+  <meta name="description" content="Flora Falls sind Brea und Dom, ein Indie-Folk-Duo aus Berlin. Das Debütalbum Everyday Love ist jetzt erhältlich.">
+
+  <!-- Preview when someone shares the link, for example on WhatsApp. These two addresses must be complete. Change them when the site moves. -->
+  <meta property="og:title" content="Flora Falls">
+  <meta property="og:description" content="Indie-Folk-Duo aus Berlin. Das Debütalbum Everyday Love ist jetzt erhältlich.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ibpk-berlin.de/band/de/">
+  <meta property="og:image" content="https://ibpk-berlin.de/band/images/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../images/icon.svg">
+  <link rel="stylesheet" href="../style.css?v=11"> <!-- After every change to style.css, raise this number by 1, here and in ../index.html. Otherwise phones keep showing the old design. -->
+  <script src="../script.js" defer></script>
+  <!-- Tells Google that both languages belong together. Change these addresses when the site moves. -->
+  <link rel="alternate" hreflang="en" href="https://ibpk-berlin.de/band/">
+  <link rel="alternate" hreflang="de" href="https://ibpk-berlin.de/band/de/">
+</head>
+<body>
+
+  <p class="note">Testversion. Offizielle Website: <a href="https://www.florafallsmusic.com/">florafallsmusic.com</a></p>
+
+  <!-- ===== NAME AND MENU ===== -->
+  <header>
+    <h1 id="home"><img src="../images/logo.webp" alt="Flora Falls" width="1600" height="270"></h1>
+    <!-- Phones only: this bar stays at the top while scrolling -->
+    <div class="bar">
+      <button type="button" class="open" popovertarget="menu" aria-label="Menü öffnen"><i></i><i></i><i></i></button>
+    </div>
+  </header>
+  <!-- On phones the menu slides in from the right, on computers it is a row -->
+  <nav id="menu" popover>
+    <button type="button" class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Menü schließen"><i></i><i></i><i></i></button>
+    <a href="#home">start</a>
+    <a href="#about">über uns</a>
+    <a href="#music">musik</a>
+    <a href="#shop">shop</a>
+    <a href="#videos">videos</a>
+    <a href="#media">presse</a>
+    <a href="#gigs">termine</a>
+    <a href="#contact">kontakt</a>
+    <a href="../index.html" lang="en" hreflang="en">English</a>
+  </nav>
+
+  <main>
+
+  <!-- ===== GIGS ===== -->
+  <section id="gigs" class="sky two">
+    <img id="poster" src="../images/poster.webp" alt="Tourplakat Down Under 2027 mit allen Terminen, sie stehen auch auf dieser Seite" width="1000" height="1250">
+    <div>
+      <h2>Down Under 2027</h2>
+      <!-- One gig is one line: <time> date, <span> venue, <b> city, <a> ticket link (only if there is one).
+           datetime is the last day as year-month-day. The gig disappears by itself the day after. -->
+      <ul id="gig-list">
+        <li><time datetime="2027-02-28">26.–28. Feb.</time> <span>Nannup Music Festival</span> <b>Nannup</b></li>
+        <li><time datetime="2027-03-03">3. März</time> <span>The Songwriters Cafe</span> <b>Perth</b></li>
+        <li><time datetime="2027-03-05">5. März</time> <span>Oodies Cafe</span> <b>Bundaberg</b> <a href="https://oodies.com.au/product/florafalls2027/">Tickets</a></li>
+        <li><time datetime="2027-03-06">6. März</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
+        <li><time datetime="2027-03-07">7. März</time> <span>Morning Garden Concert</span> <b>Sunshine Coast</b></li>
+        <li><time datetime="2027-03-07">7. März</time> <span>The Junk Bar</span> <b>Brisbane</b> <a href="https://tickets.oztix.com.au/outlet/event/eea40292-e968-4ddd-afd6-184070398de2">Tickets</a></li>
+        <li><time datetime="2027-03-08">8. März</time> <span>The Presynct</span> <b>Nambour</b></li>
+        <li><time datetime="2027-03-09">9. März</time> <span>Tom Atkin Hall</span> <b>Tugun</b> <a href="https://events.humanitix.com/flora-falls-ella-fence-play-the-tom-atkin-hall">Tickets</a></li>
+        <li><time datetime="2027-03-10">10. März</time> <span>Red Hill Folk Club</span> <b>Brisbane</b></li>
+        <li><time datetime="2027-03-11">11. März</time> <span>Pearces Creek Hall</span> <b>Pearces Creek</b> <a href="https://events.humanitix.com/flora-falls-play-pearces-creek-hall">Tickets</a></li>
+        <li><time datetime="2027-03-12">12. März</time> <span>Flow Bar</span> <b>Old Bar</b></li>
+        <li><time datetime="2027-03-13">13. März</time> <span>FunHaus</span> <b>Gosford</b> <a href="https://events.humanitix.com/live-musice-flora-falls">Tickets</a></li>
+        <li><time datetime="2027-03-14">14. März</time> <span>Grand Junkyard</span> <b>Maitland</b></li>
+        <li><time datetime="2027-03-17">17. März</time> <span>Gasoline Pony</span> <b>Sydney</b> <a href="https://events.humanitix.com/flora-falls-ger-steph-grace">Tickets</a></li>
+        <li><time datetime="2027-03-18">18. März</time> <span>Smiths Alternative</span> <b>Canberra</b> <a href="https://www.smithsalternative.com/app/events/flora-falls-106761">Tickets</a></li>
+        <li><time datetime="2027-03-19">19. März</time> <span>Heritage Hotel</span> <b>Bulli</b> <a href="https://events.humanitix.com/flora-falls-heritage-hotel">Tickets</a></li>
+        <li><time datetime="2027-03-20">20. März</time> <span>Headland Theatre</span> <b>Tathra</b> <a href="https://events.humanitix.com/flora-falls">Tickets</a></li>
+        <li><time datetime="2027-03-21">21. März</time> <span>Stratford Courthouse</span> <b>Stratford</b> <a href="https://www.stratfordcourthouse.com.au/#/flora-falls-live-music-sunday-mar-21/">Tickets</a></li>
+        <li><time datetime="2027-03-24">24. März</time> <span>The Church</span> <b>Watchem</b></li>
+        <li><time datetime="2027-03-25">25. März</time> <span>Wesley Anne</span> <b>Melbourne</b> <a href="https://events.humanitix.com/flora-falls-at-the-weasley-anne">Tickets</a></li>
+        <li><time datetime="2027-03-26">26. März</time> <span>Willie Smiths</span> <b>Hobart</b></li>
+        <li><time datetime="2027-03-27">27. März</time> <span>House Concert</span> <b>Hobart</b></li>
+        <li><time datetime="2027-03-28">28. März</time> <span>MONA</span> <b>Hobart</b></li>
+      </ul>
+      <p id="no-gigs" class="big" hidden>Gerade stehen keine Konzerte an. Neuigkeiten gibt es auf <a href="https://www.instagram.com/florafallsmusic">Instagram</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE AND PROFILES ===== -->
+  <section class="sky quote">
+    <blockquote lang="en">Their songs shine in a new light and remind us of Beth Gibbons (ex-Portishead) or Sufjan Stevens.</blockquote>
+    <p>radioeins</p>
+    <div class="social">
+      <a href="https://open.spotify.com/artist/2lgTnaXO0b6ufPyEmbZJO9"><img src="../icons/spotify.svg" alt="Spotify"></a>
+      <a href="https://florafalls.bandcamp.com/"><img src="../icons/bandcamp-bc.svg" alt="Bandcamp"></a>
+      <a href="https://www.instagram.com/florafallsmusic"><img src="../icons/instagram.svg" alt="Instagram"></a>
+      <a href="https://www.facebook.com/florafallsmusic"><img src="../icons/facebook.svg" alt="Facebook"></a>
+      <a href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg"><img src="../icons/youtube.svg" alt="YouTube"></a>
+      <a href="https://www.tiktok.com/@florafallsmusic_"><img src="../icons/tiktok.svg" alt="TikTok"></a>
+      <a href="https://soundcloud.com/florafallsmusic"><img src="../icons/soundcloud.svg" alt="SoundCloud"></a>
+    </div>
+  </section>
+
+  <!-- ===== MUSIC ===== -->
+  <section id="music" class="lilac two">
+    <img src="../images/cover.webp" alt="Albumcover: Everyday Love" width="1000" height="1000" loading="lazy">
+    <div>
+      <h2>EVERYDAY LOVE</h2>
+      <p class="big">Das Debütalbum! <b>JETZT ERHÄLTLICH</b></p>
+      <!-- data-embed is the player that opens when you tap. Until then nothing loads from Spotify. -->
+      <a class="button" href="https://open.spotify.com/album/2gmcHqJf7cd3ohzToY9Ffv" data-embed="https://open.spotify.com/embed/album/2gmcHqJf7cd3ohzToY9Ffv" data-title="Everyday Love auf Spotify">Album abspielen</a>
+      <a class="button light" href="https://florafallsmusic.bigcartel.com/product/everyday-love-vinyl-record">Auf Vinyl bestellen</a>
+      <p class="small">Wenn du auf „Album abspielen“ tippst, wird der Player von Spotify geladen.</p>
+      <h3>Mehr Musik</h3>
+      <div class="links">
+        <a href="https://florafalls.bandcamp.com/album/hidden-from-you">Hidden from You (EP)</a>
+        <a href="https://florafalls.bandcamp.com/album/ankle-deep">Ankle Deep (EP)</a>
+        <a href="https://save-it.cc/ar/drifting">Drifting</a>
+        <a href="https://save-it.cc/ar/burning-slow">Burning Slow</a>
+        <a href="https://save-it.cc/ar/young-75">Young 75</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIVE VIDEO ===== -->
+  <section id="live" class="sky two">
+    <!-- data-embed is the video that opens when you tap. Until then nothing loads from YouTube. -->
+    <a class="video" href="https://www.youtube.com/watch?v=bpCbzwWKQE4" data-embed="https://www.youtube-nocookie.com/embed/bpCbzwWKQE4?autoplay=1" data-title="Everyday Love, live bei Radio Fritz"><img src="../images/fritz.webp" alt="" width="1280" height="720" loading="lazy"><span>Live ansehen</span></a>
+    <div>
+      <h2>Live bei Radio Fritz</h2>
+      <p class="big">„Everyday Love“ live im Studio: zwei Stimmen, Gitarre und Geige.</p>
+      <p class="small">Beim Antippen wird das Video von YouTube geladen.</p>
+    </div>
+  </section>
+
+  <!-- ===== SHOP ===== -->
+  <section id="shop" class="sand">
+    <h2>Shop</h2>
+    <div class="three">
+      <a href="https://florafallsmusic.bigcartel.com/product/vinyl-record"><img src="../images/vinyl.webp" alt="" width="700" height="700" loading="lazy"><span>Vinyl</span></a>
+      <a href="https://florafallsmusic.bigcartel.com/product/everyday-love-tshirts"><img src="../images/shirt.webp" alt="" width="700" height="700" loading="lazy"><span>T-Shirts</span></a>
+      <a href="https://florafallsmusic.bigcartel.com/product/cds"><img src="../images/cd.webp" alt="" width="700" height="700" loading="lazy"><span>CDs</span></a>
+    </div>
+    <a class="button" href="https://florafallsmusic.bigcartel.com/">Zum Shop</a>
+  </section>
+
+  <!-- ===== VIDEOS ===== -->
+  <section id="videos" class="sky">
+    <h2>Videos</h2>
+    <!-- data-embed is the video that opens when you tap. Until then nothing loads from YouTube. -->
+    <a class="video" href="https://www.youtube.com/watch?v=_kQjck82Me0" data-embed="https://www.youtube-nocookie.com/embed/_kQjck82Me0?autoplay=1" data-title="Everyday Love, offizielles Musikvideo"><img src="../images/band.webp" alt="" width="1400" height="786" loading="lazy"><span>„Everyday Love“ ansehen</span></a>
+    <p class="small">Beim Antippen wird das Video von YouTube geladen. Foto: Viktoria Byt</p>
+    <a class="button" href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg">Mehr Videos</a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="blue two">
+    <div>
+      <h2>Brea und Dom</h2>
+      <p class="big">Flora Falls sind Brea und Dom, ein Indie-Folk-Duo aus Berlin. 2019 haben sie sich auf einer offenen Bühne kennengelernt, seitdem schreiben sie gemeinsam Songs. Nach den EPs Ankle Deep und Hidden from You erschien im März 2026 ihr Debütalbum Everyday Love.</p>
+    </div>
+    <div>
+      <div class="photos">
+        <img src="../images/brea.webp" alt="Brea singt auf der Bühne" width="700" height="980" loading="lazy">
+        <img src="../images/dom.webp" alt="Dom singt und spielt Gitarre auf der Bühne" width="700" height="980" loading="lazy">
+      </div>
+      <p class="small">Fotos: Jeremy Knowles</p>
+    </div>
+  </section>
+
+  <!-- ===== MEDIA ===== -->
+  <section id="media" class="lilac">
+    <h2>Presse</h2>
+    <div class="press">
+      <figure>
+        <blockquote lang="en">They balance with dreamlike confidence between profound thoughtfulness and inspiring lightness&nbsp;…</blockquote>
+        <figcaption>Ullrich Maurer, Musikreviews.de</figcaption>
+      </figure>
+      <figure>
+        <blockquote lang="en">Flora Falls’ magic arises from the way Brea and Dominique perfectly complement and enhance each other&nbsp;…</blockquote>
+        <figcaption>WESTZEIT</figcaption>
+      </figure>
+      <figure>
+        <blockquote lang="en">With their debut album Everyday Love, Flora Falls create a tender world full of warmth.</blockquote>
+        <figcaption>MARIASTACKS</figcaption>
+      </figure>
+      <figure>
+        <blockquote lang="en">Flora Falls manage to write intimate songs without sounding small.</blockquote>
+        <figcaption>Chris, MUSEEK</figcaption>
+      </figure>
+    </div>
+    <!-- The quotes are the English versions from florafallsmusic.com. Replace them with the German originals, then delete this note and lang="en". -->
+    <p class="small">Zitate in der englischen Fassung der Band.</p>
+    <h3>Mehr zum Lesen und Hören</h3>
+    <div class="links">
+      <a href="https://www.fluxfm.de/posts/8ced6ceb-d8ef-4296-8178-c723b07652c9">FluxFM</a>
+      <a href="https://www.radioeins.de/programm/sendungen/mofr1921/interviews/flora-falls0.html">radioeins</a>
+      <a href="https://www.soundmag.de/reviews/flora-falls-everyday-love/">Soundmag</a>
+      <a href="http://museek.de/flora-falls/">Museek</a>
+      <a href="https://www.der-kultur-blog.de/brian-eno-und-beatie-wolfe-flora-falls-miu/">Der Kultur Blog</a>
+      <a href="https://bandup.de/bandup-praesentiert/flora-falls-geht-auf-tour-das-musst-du-ueber-everyday-love-wissen/">bandup</a>
+      <a href="https://www.livingartscanberra.com.au/flora-falls-music-duo/">Living Arts Canberra</a>
+      <a href="https://soundchecker.koeln/flora-falls-neue-single-drifting-debuetalbum-everyday-love-am-20-maerz-indie-folk-harmonien/">Soundchecker Köln</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="sand">
+    <h2>Booking und Informationen</h2>
+    <a class="button" href="mailto:florafallsmusic@gmail.com">florafallsmusic@gmail.com</a>
+    <a class="button light" href="https://www.florafallsmusic.com/contact">Newsletter abonnieren</a>
+    <div class="social">
+      <a href="https://open.spotify.com/artist/2lgTnaXO0b6ufPyEmbZJO9"><img src="../icons/spotify.svg" alt="Spotify"></a>
+      <a href="https://florafalls.bandcamp.com/"><img src="../icons/bandcamp-bc.svg" alt="Bandcamp"></a>
+      <a href="https://www.instagram.com/florafallsmusic"><img src="../icons/instagram.svg" alt="Instagram"></a>
+      <a href="https://www.facebook.com/florafallsmusic"><img src="../icons/facebook.svg" alt="Facebook"></a>
+      <a href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg"><img src="../icons/youtube.svg" alt="YouTube"></a>
+      <a href="https://www.tiktok.com/@florafallsmusic_"><img src="../icons/tiktok.svg" alt="TikTok"></a>
+      <a href="https://soundcloud.com/florafallsmusic"><img src="../icons/soundcloud.svg" alt="SoundCloud"></a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <!-- These three links lead to PlanKubik. Replace them when the site moves to its own domain. -->
+  <footer>
+    <a href="../../index.html">Zurück zu PlanKubik</a>
+    <a href="../../impressum.html">Impressum</a>
+    <a href="../../datenschutz.html">Datenschutz</a>
+  </footer>
+
+</body>
+</html>

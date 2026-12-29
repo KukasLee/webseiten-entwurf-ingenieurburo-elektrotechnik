@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Englische Seite. Die deutsche ist ../index.html: Änderungen immer in beiden machen. -->
+
+<!-- ===== KOPF: Infos für den Browser, auf der Seite nicht sichtbar ===== -->
+<head>
+  <meta charset="UTF-8">
+  <title>PlanKubik engineering office</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Planning of electrical and communication systems in Berlin">
+  <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
+  <link rel="icon" href="../bilder/logo.png">
+  <link rel="stylesheet" href="../style.css?v=12"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <script src="../menue.js" defer></script>
+  <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
+  <meta property="og:title" content="PlanKubik, engineering office in Berlin (draft)">
+  <meta property="og:description" content="We plan power and data networks for your building.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ibpk-berlin.de/en/">
+  <meta property="og:image" content="https://ibpk-berlin.de/bilder/vorschau-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <!-- Sagt Google, dass beide Sprachen zusammengehören -->
+  <link rel="alternate" hreflang="de" href="https://ibpk-berlin.de/">
+  <link rel="alternate" hreflang="en" href="https://ibpk-berlin.de/en/">
+</head>
+
+<body>
+
+  <p class="hinweis">Just an idea: the office has not been founded yet, team and contact details are placeholders.</p>
+
+  <!-- ===== MENÜ: am Computer eine Zeile, am Handy drei Striche. Steht genauso in projects.html, immer beide ändern. ===== -->
+  <header>
+    <a class="logo" href="#start"><img src="../bilder/logo.png" alt=""> PlanKubik</a>
+    <button type="button" class="auf" popovertarget="menue" aria-label="Open menu"><i></i><i></i><i></i></button>
+    <nav id="menue" popover>
+      <button type="button" class="zu" popovertarget="menue" popovertargetaction="hide" aria-label="Close menu"><i></i><i></i><i></i></button>
+      <a href="#leistungen">Services</a>
+      <a href="#ablauf">Process</a>
+      <a href="projects.html">Projects</a>
+      <a href="#team">Team</a>
+      <a href="#kontakt">Contact</a>
+    </nav>
+    <a class="sprache" href="../index.html" lang="de" hreflang="de" title="Deutsch">DE</a>
+  </header>
+
+  <main>
+
+  <!-- ===== START ===== -->
+  <section id="start">
+    <div>
+      <h1>We plan power and data networks for your building</h1>
+      <p>We are a building services engineering office in Berlin-Kreuzberg. We work for building owners, architects and general planners.</p>
+      <a class="knopf" href="#kontakt">Discuss your project</a>
+    </div>
+    <!-- Als object statt img, damit die Animation in der Zeichnung laufen kann. Nach einer Änderung an haus.svg die Zahl um 1 erhöhen. -->
+    <object id="haus" tabindex="-1" type="image/svg+xml" data="../bilder/haus.svg?v=3#en" role="img" aria-label="Building on four levels: solar panels on the roof, then workplaces, network, and a switchboard and charging station in the basement, connected by power and data lines"></object>
+  </section>
+
+  <!-- ===== LEISTUNGEN: Reihenfolge wie in der DIN 276. strom und daten bestimmen die Farbe der Leitung. ===== -->
+  <section id="leistungen">
+    <h2>Services</h2>
+    <div class="spalten">
+
+      <article class="strom">
+        <h3>Electrical systems <small>German cost group 440, complete</small></h3>
+        <ul>
+          <li><b>Power supply</b> From the transformer to the charging station</li>
+          <li><b>On-site power</b> Solar panels, battery storage and backup power</li>
+          <li><b>Lighting</b> Indoors, outdoors and for emergencies</li>
+          <li><b>Lightning protection and earthing</b> Protection for buildings and equipment</li>
+        </ul>
+      </article>
+
+      <article class="daten">
+        <h3>Communication systems <small>German cost group 450, complete</small></h3>
+        <ul>
+          <li><b>Telephones and intercoms</b> In touch at your desk and at the door</li>
+          <li><b>Public address</b> Loudspeakers for information and alarms</li>
+          <li><b>Security systems</b> Fire, intrusion, video and access</li>
+          <li><b>Data networks</b> From the server room to the Wi-Fi</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== GEBÄUDE ===== -->
+  <section id="gebaeude">
+    <h2>What we plan for</h2>
+    <p>We focus on buildings where power and data have to run reliably, both new and existing.</p>
+    <ul>
+      <li>Railway stations</li>
+      <li>Judicial buildings</li>
+      <li>Offices</li>
+      <li>Schools and daycare centres</li>
+      <li>Commerce</li>
+      <li>Industry</li>
+      <li>Culture and sports</li>
+    </ul>
+    <p>We have already worked on railway stations, office buildings and buildings with high security requirements.</p>
+  </section>
+
+  <!-- ===== WAS UNS AUSMACHT ===== -->
+  <section id="warum">
+    <h2>What sets us apart</h2>
+    <div class="spalten">
+      <div>
+        <h3>Coordinated planning</h3>
+        <p>We plan cable routes, shafts and plant rooms for power and data together. This avoids conflicts on site.</p>
+      </div>
+      <div>
+        <h3>Direct contact</h3>
+        <p>You talk to the engineers who plan your project, from the first concept to final acceptance.</p>
+      </div>
+      <div>
+        <h3>Independent</h3>
+        <p>We do not sell equipment and are not tied to any manufacturer. We recommend what suits your building.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABLAUF: jeder Punkt auf der Leitung ist eine Leistungsphase ===== -->
+  <section id="ablauf">
+    <h2>How we work</h2>
+    <p>We support your project through all nine work phases of the HOAI, the German fee schedule for engineers.</p>
+    <ol>
+      <li>
+        <div class="phasen" aria-hidden="true"><b>1</b><b>2</b></div>
+        <h3>Advise <small>Work phases 1 and 2</small></h3>
+        <p>We find out what your building needs and develop a first concept.</p>
+      </li>
+      <li>
+        <div class="phasen" aria-hidden="true"><b>3</b><b>4</b><b>5</b></div>
+        <h3>Plan <small>Work phases 3 to 5</small></h3>
+        <p>We calculate the systems and produce plans, diagrams and reports, from the first design to the final drawings.</p>
+      </li>
+      <li>
+        <div class="phasen" aria-hidden="true"><b>6</b><b>7</b></div>
+        <h3>Tender <small>Work phases 6 and 7</small></h3>
+        <p>We write the specifications, check the bids and help you award the contract.</p>
+      </li>
+      <li>
+        <div class="phasen" aria-hidden="true"><b>8</b><b>9</b></div>
+        <h3>Supervise <small>Work phases 8 and 9</small></h3>
+        <p>We supervise the work on site and are still there for you after final acceptance.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===== PROJEKT: kurzer Anreißer, die ganze Geschichte steht in projects.html. Frei erfunden, vor dem Start ersetzen. ===== -->
+  <section class="projekt">
+    <img src="../bilder/musterprojekt.svg" width="640" height="560" alt="Drawing of an office building with solar panels on the roof and two charging stations">
+    <div>
+      <p class="muster">Sample project, entirely fictional</p>
+      <h2>New systems for an old office building</h2>
+      <p>An office building from the 1970s gets a new power supply and a new data network. The work moves floor by floor so that people can keep working in the building.</p>
+      <a class="knopf" href="projects.html">View project</a>
+    </div>
+  </section>
+
+  <!-- ===== TEAM: für ein Foto die Zeile mit "Foto" ersetzen durch <img class="foto" src="../bilder/name.jpg" alt="Name"> ===== -->
+  <section id="team">
+    <h2>Three engineers, one office</h2>
+    <div class="spalten">
+      <article>
+        <div class="foto">Photo</div>
+        <h3>First name Last name</h3>
+        <p>Area of expertise</p>
+      </article>
+      <article>
+        <div class="foto">Photo</div>
+        <h3>First name Last name</h3>
+        <p>Area of expertise</p>
+      </article>
+      <article>
+        <div class="foto">Photo</div>
+        <h3>First name Last name</h3>
+        <p>Area of expertise</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== FRAGEN: Antwort klappt beim Antippen auf. Für eine neue Frage alles von <details> bis </details> kopieren. ===== -->
+  <section id="fragen">
+    <h2>Common questions</h2>
+    <div>
+      <details>
+        <summary>When should we bring you in?</summary>
+        <p>Ideally at the first concept. Space for plant rooms and cable routes is easy to include early on. Later, it often means rebuilding.</p>
+      </details>
+      <details>
+        <summary>How are you different from an electrical contractor?</summary>
+        <p>We plan the systems, obtain bids and supervise the work. An electrical contractor installs them.</p>
+      </details>
+      <details>
+        <summary>What does planning cost?</summary>
+        <p>That depends on the size and complexity of your project and on the work phases you need. We agree the fee with you before we start.</p>
+      </details>
+      <details>
+        <summary>What do you need for a first meeting?</summary>
+        <p>The address, any existing plans and a rough idea of what you want to build. If something is missing, we will work it out together.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== KONTAKT ===== -->
+  <section id="kontakt">
+    <h2>What would you like to build?</h2>
+    <p>Tell us about your project.</p>
+    <!-- Die E-Mail steht hier dreimal, das Telefon zweimal: immer alle Stellen ändern -->
+    <p class="knoepfe">
+      <a class="knopf" href="mailto:info@example.com?subject=Project%20enquiry">Send an enquiry</a>
+      <a class="knopf telefon" href="tel:+493023125000">Call&nbsp;+49&nbsp;30&nbsp;23125&nbsp;000</a>
+    </p>
+    <div class="spalten">
+      <p><small>Email</small> <a href="mailto:info@example.com">info@example.com</a></p>
+      <p><small>Address</small> Musterstraße 1<br>10999 Berlin, Germany</p>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===== FUSSZEILE ===== -->
+  <footer>
+    <p>PlanKubik engineering office, Berlin</p>
+    <p><a href="../impressum.html">Legal notice (German)</a> &nbsp; <a href="../datenschutz.html">Privacy policy (German)</a></p>
+  </footer>
+
+  <!-- ===== LINK ZUR BAND: vor dem echten Start löschen, zusammen mit der Zeile darunter ===== -->
+  <p class="band"><a class="knopf" href="../band/index.html">Visit the band Flora Falls</a></p>
+
+</body>
+</html>
