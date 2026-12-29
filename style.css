@@ -33,6 +33,7 @@ header, section, footer { padding: 72px max(20px, calc((100% - 1160px) / 2)); }
 .spalten { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px; }
 
 /* ===== HINWEIS UND MENÜ ===== */
+.gruss { background: var(--dunkelblau); color: var(--weiss); padding: 20px; text-align: center; font-size: clamp(44px, 12vw, 96px); font-weight: 800; line-height: 1.1; }
 .hinweis { background: var(--hellblau); padding: 6px 20px; text-align: center; font-size: 14px; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-block: 12px; }
 .logo { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 700; text-decoration: none; }
