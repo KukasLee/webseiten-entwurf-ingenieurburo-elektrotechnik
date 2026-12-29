@@ -193,9 +193,12 @@ button:focus-visible {
   margin: 24px 0 32px;
   font-size: 21px;
 }
-#start img {
+/* Zeichnung vom Haus: Die Animation steckt in bilder/haus.svg */
+#haus {
+  display: block;
   width: 100%;
-  max-height: 640px;
+  aspect-ratio: 620 / 790;
+  max-height: min(640px, 85vh); /* passt immer ganz auf den Bildschirm */
 }
 .knopf {
   display: inline-block;
@@ -208,24 +211,6 @@ button:focus-visible {
 }
 .knopf:hover {
   background: var(--daten);
-}
-
-/* ===== HAUS: von unten nach oben geht der Strom an, am Computer von selbst, am Handy beim Scrollen ===== */
-.haus {
-  position: relative;
-}
-.haus img + img {
-  position: absolute;
-  inset: 0;
-  animation: strom-an 3s 0.6s linear both; /* 3s = Dauer, 0.6s = Pause vor dem Start */
-}
-@keyframes strom-an {
-  from {
-    clip-path: inset(62% 0 0);
-  }
-  to {
-    clip-path: inset(0);
-  }
 }
 
 /* ===== LEISTUNGEN: eine Leitung mit Abzweigen ===== */
@@ -566,13 +551,6 @@ footer {
   .projekt {
     grid-template-columns: 1fr;
   }
-  /* Am Handy steht das Haus weiter unten: Der Strom geht an, wenn es ins Bild kommt */
-  .haus img + img {
-    animation-delay: 0s;
-    animation-duration: auto;
-    animation-timeline: view();
-    animation-range: cover 30% cover 62%;
-  }
   #start {
     gap: 32px;
     padding-block: 32px 48px;
@@ -632,9 +610,6 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .haus img + img {
-    animation: none;
   }
   nav,
   .zu i {

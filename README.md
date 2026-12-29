@@ -34,6 +34,8 @@ In den Varianten 2 und 3 gibt es zusätzlich eine eigene Seite für Projekte: `p
 
 Das Menü steht in `index.html` und `projekte.html`, ändere immer beide.
 
+Die Zeichnung mit dem fließenden Strom ist `bilder/haus.svg`. Farben und Animation stehen dort ganz oben und sind erklärt.
+
 ## So änderst du etwas am Handy
 
 1. Tippe oben in der Dateiliste auf die Datei, zum Beispiel `index.html`.
