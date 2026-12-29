@@ -210,23 +210,14 @@ button:focus-visible {
   background: var(--daten);
 }
 
-/* ===== HAUS: beim Scrollen geht von unten nach oben der Strom an ===== */
+/* ===== HAUS: von unten nach oben geht der Strom an, am Computer von selbst, am Handy beim Scrollen ===== */
 .haus {
   position: relative;
 }
 .haus img + img {
   position: absolute;
   inset: 0;
-}
-/* Browser, die das nicht können, zeigen sofort das ganze Haus mit Strom */
-@supports (animation-timeline: scroll()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .haus img + img {
-      animation: strom-an linear both;
-      animation-timeline: scroll();
-      animation-range: 0 360px;
-    }
-  }
+  animation: strom-an 3s 0.6s linear both; /* 3s = Dauer, 0.6s = Pause vor dem Start */
 }
 @keyframes strom-an {
   from {
@@ -577,6 +568,8 @@ footer {
   }
   /* Am Handy steht das Haus weiter unten: Der Strom geht an, wenn es ins Bild kommt */
   .haus img + img {
+    animation-delay: 0s;
+    animation-duration: auto;
     animation-timeline: view();
     animation-range: cover 30% cover 62%;
   }
@@ -639,6 +632,9 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .haus img + img {
+    animation: none;
   }
   nav,
   .zu i {
