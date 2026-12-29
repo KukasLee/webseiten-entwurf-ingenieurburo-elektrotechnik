@@ -230,10 +230,13 @@ button:focus-visible {
   border-top: 5px solid var(--leitung);
   font-size: 30px;
 }
-#leistungen ul {
+#leistungen li b {
+  display: block;
   font-size: 21px;
+  font-weight: 600;
 }
 #leistungen li {
+  --mitte: 25px; /* Höhe des Abzweigs, passend zur ersten Zeile */
   position: relative;
   padding: 9px 0 9px 52px;
 }
@@ -248,14 +251,15 @@ button:focus-visible {
   border-left: 5px solid var(--leitung);
 }
 #leistungen li:last-child::before {
-  bottom: calc(50% - 2px);
+  bottom: auto;
+  height: calc(var(--mitte) + 2px);
 }
 /* Abzweig mit Endpunkt */
 #leistungen li::after {
   content: "";
   position: absolute;
   left: 0;
-  top: calc(50% - 2.5px);
+  top: calc(var(--mitte) - 2.5px);
   width: 32px;
   height: 5px;
   background: var(--leitung);
@@ -404,6 +408,52 @@ dt {
   background: var(--linie);
 }
 
+/* ===== FRAGEN: das Plus wird zum Minus, wenn die Antwort offen ist ===== */
+#fragen {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px 56px;
+  background: var(--hell);
+}
+#fragen h2 {
+  margin-bottom: 0;
+}
+details {
+  border-top: 1px solid var(--linie);
+}
+summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+  font-size: 21px;
+  font-weight: 600;
+  list-style: none; /* blendet das kleine Dreieck aus */
+  cursor: pointer;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: "+";
+  color: var(--daten);
+  font-size: 30px;
+  line-height: 1;
+}
+details[open] summary::after {
+  content: "\2212";
+}
+summary:hover {
+  color: var(--daten);
+}
+summary:focus-visible {
+  outline: 3px solid var(--daten);
+}
+details p {
+  max-width: 34em;
+  padding-bottom: 20px;
+}
+
 /* ===== KONTAKT UND FUSSZEILE ===== */
 #kontakt {
   background: var(--text);
@@ -450,6 +500,13 @@ footer {
   font-size: 16px;
 }
 
+/* Link zur Band ganz unten */
+.band {
+  padding: 20px;
+  background: var(--hell);
+  text-align: center;
+}
+
 /* ===== HANDY UND SCHMALE FENSTER ===== */
 @media (max-width: 760px) {
   header,
@@ -474,6 +531,7 @@ footer {
   }
   #start,
   #gebaeude,
+  #fragen,
   .projekt {
     grid-template-columns: 1fr;
   }

@@ -16,7 +16,7 @@ bilder/             Logo und Zeichnung vom Gebäude
 CNAME               Verbindung zur Domain, nicht ändern
 README.md           Diese Anleitung
 
-variante-2/         Zweite Fassung der Website zum Vergleichen
+variante-2/         Zweite Fassung der Website, mit eigener Anleitung
 variante-3/         Dritte Fassung, wie Variante 2, aber mit Klappmenü
 
 band/               Website von Flora Falls, getrennt von allem anderen
@@ -25,16 +25,10 @@ band/               Website von Flora Falls, getrennt von allem anderen
 ## Drei Varianten
 
 - **Variante 1** ist die Hauptseite: https://ibpk-berlin.de
-- **Variante 2** hat dieselben Texte, sieht aber anders aus: https://ibpk-berlin.de/variante-2/
-- **Variante 3** sieht aus wie Variante 2, das Menü steckt aber auch am Computer hinter drei Strichen: https://ibpk-berlin.de/variante-3/
+- **Variante 2** wird weiter ausgebaut: https://ibpk-berlin.de/variante-2/ Sie hat eine [eigene Anleitung](variante-2/README.md).
+- **Variante 3** ist ein älterer Stand von Variante 2 mit drei Strichen als Menü, auch am Computer: https://ibpk-berlin.de/variante-3/
 
-Alle verlinken oben aufeinander. Varianten 2 und 3 haben eigene Dateien in den Ordnern `variante-2` und `variante-3`. Wenn du einen Text änderst, ändere ihn in allen dreien, solange ihr noch vergleicht. Impressum und Datenschutz benutzen alle gemeinsam.
-
-In den Varianten 2 und 3 gibt es zusätzlich eine eigene Seite für Projekte: `projekte.html`. Dort steht ein **Musterprojekt**. Es ist frei erfunden und so gekennzeichnet. Ersetze es vor dem Start durch ein echtes Projekt oder lösche es. Ein weiteres Projekt fügst du ein, indem du dort alles von `<article>` bis `</article>` kopierst.
-
-Das Menü steht in `index.html` und `projekte.html`, ändere immer beide.
-
-Die Zeichnung mit dem fließenden Strom ist `bilder/haus.svg`. Farben und Animation stehen dort ganz oben und sind erklärt.
+Alle verlinken oben aufeinander. Jede Variante hat eigene Texte und Dateien. Eine Änderung in einer Variante ändert die anderen nicht. Nur Impressum und Datenschutz benutzen alle gemeinsam.
 
 ## So änderst du etwas am Handy
 
@@ -52,6 +46,8 @@ Die Zeichnung mit dem fließenden Strom ist `bilder/haus.svg`. Farben und Animat
 ```
 
 ## Was ändere ich wo?
+
+Das hier gilt für Variante 1, also die Hauptseite.
 
 In `index.html` steht über jedem Abschnitt eine Überschrift, zum Beispiel `===== LEISTUNGEN =====`.
 
@@ -135,7 +131,7 @@ Häufige Ursachen:
 
 - [ ] Impressum und Datenschutz ausfüllen und prüfen lassen
 - [ ] Team und Kontakt ausfüllen
-- [ ] Musterprojekt in den Varianten 2 und 3 ersetzen oder löschen
+- [ ] Bei Variante 2 zusätzlich die Liste in ihrer eigenen Anleitung abhaken
 - [ ] Klären, welche früheren Projekte genannt werden dürfen
 - [ ] Hellblauen Hinweis oben und Gruß unten löschen
 - [ ] In allen drei HTML-Dateien die Zeile mit `noindex` löschen, damit Google die Website findet

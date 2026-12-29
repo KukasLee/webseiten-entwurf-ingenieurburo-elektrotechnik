@@ -9,8 +9,16 @@
   <meta name="description" content="Planung von Elektrotechnik und Fernmeldetechnik in Berlin">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="bilder/logo.png">
-  <link rel="stylesheet" href="style.css?v=6"> <!-- Nach jeder Änderung an style.css die Zahl in index.html und projekte.html um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="style.css?v=7"> <!-- Nach jeder Änderung an style.css die Zahl in index.html und projekte.html um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
   <script src="menue.js" defer></script>
+  <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
+  <meta property="og:title" content="PlanKubik, Ingenieurbüro in Berlin (Entwurf)">
+  <meta property="og:description" content="Wir planen Strom und Datennetze für Ihr Gebäude.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ibpk-berlin.de/variante-2/">
+  <meta property="og:image" content="https://ibpk-berlin.de/variante-2/bilder/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 </head>
 
 <body>
@@ -52,20 +60,20 @@
       <article class="strom">
         <h3>Elektrotechnik <small>Kostengruppe 440</small></h3>
         <ul>
-          <li>Stromversorgung und Verteilung</li>
-          <li>Beleuchtung</li>
-          <li>Blitzschutz und Erdung</li>
-          <li>Photovoltaik</li>
+          <li><b>Stromversorgung und Verteilung</b> Vom Hausanschluss bis zur Steckdose</li>
+          <li><b>Beleuchtung</b> Licht für innen und außen, auch für den Notfall</li>
+          <li><b>Blitzschutz und Erdung</b> Schutz für Gebäude und Geräte bei Blitz und Überspannung</li>
+          <li><b>Photovoltaik</b> Strom vom eigenen Dach, auf Wunsch mit Speicher</li>
         </ul>
       </article>
 
       <article class="daten">
         <h3>Fernmeldetechnik <small>Kostengruppe 450</small></h3>
         <ul>
-          <li>Datennetze</li>
-          <li>Telefonie</li>
-          <li>Brand- und Einbruchmeldeanlagen</li>
-          <li>Sprech- und Videoanlagen</li>
+          <li><b>Datennetze</b> Leitungen, Verteiler und WLAN für alle Räume</li>
+          <li><b>Telefonie</b> Telefonanlagen und ihre Anschlüsse</li>
+          <li><b>Brand- und Einbruchmeldeanlagen</b> Erkennen Gefahren früh und schlagen Alarm</li>
+          <li><b>Sprech- und Videoanlagen</b> Klingel, Türöffner und Kameras am Eingang</li>
         </ul>
       </article>
 
@@ -147,7 +155,7 @@
     </div>
   </section>
 
-  <!-- ===== TEAM: für ein Foto den Kreis ersetzen durch <img class="foto" src="bilder/name.jpg" alt="Name"> ===== -->
+  <!-- ===== TEAM: für ein Foto die Zeile mit "Foto" ersetzen durch <img class="foto" src="bilder/name.jpg" alt="Name"> ===== -->
   <section id="team">
     <h2>Drei Ingenieure, ein Büro</h2>
     <div class="spalten">
@@ -166,6 +174,29 @@
         <h3>Vorname Nachname</h3>
         <p>Schwerpunkt</p>
       </article>
+    </div>
+  </section>
+
+  <!-- ===== FRAGEN: Antwort klappt beim Antippen auf. Für eine neue Frage alles von <details> bis </details> kopieren. ===== -->
+  <section id="fragen">
+    <h2>Häufige Fragen</h2>
+    <div>
+      <details>
+        <summary>Wann sollten wir Sie dazuholen?</summary>
+        <p>Am besten schon beim ersten Konzept. Platz für Technikräume und Leitungswege lässt sich am Anfang leicht einplanen, später oft nur mit Umbauten.</p>
+      </details>
+      <details>
+        <summary>Was ist der Unterschied zu einer Elektrofirma?</summary>
+        <p>Wir planen die Anlagen, holen Angebote ein und überwachen die Ausführung. Eingebaut werden sie von einer Elektrofirma.</p>
+      </details>
+      <details>
+        <summary>Was kostet die Planung?</summary>
+        <p>Das hängt davon ab, wie groß und aufwendig Ihr Projekt ist und welche Leistungsphasen Sie brauchen. Das Honorar vereinbaren wir mit Ihnen, bevor wir anfangen.</p>
+      </details>
+      <details>
+        <summary>Was brauchen Sie für ein erstes Gespräch?</summary>
+        <p>Die Adresse, vorhandene Pläne und eine grobe Vorstellung, was gebaut werden soll. Wenn noch etwas fehlt, klären wir das gemeinsam.</p>
+      </details>
     </div>
   </section>
 
@@ -191,6 +222,9 @@
     <p>Ingenieurbüro PlanKubik, Berlin</p>
     <p><a href="../impressum.html">Impressum</a> &nbsp; <a href="../datenschutz.html">Datenschutz</a></p>
   </footer>
+
+  <!-- ===== LINK ZUR BAND: vor dem echten Start löschen, zusammen mit der Zeile darunter ===== -->
+  <p class="band"><a class="knopf" href="../band/index.html">Zur Band-Seite von Flora Falls</a></p>
 
 </body>
 </html>
