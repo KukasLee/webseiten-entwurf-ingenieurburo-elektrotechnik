@@ -69,10 +69,10 @@ README.md                   Diese Anleitung
 
 ### Eine Leistung ergänzen
 
-Zwischen `<b>` und `</b>` steht der Name, dahinter die Erklärung. Kopiere eine ganze Zeile und ändere beides:
+Zwischen `<b>` und `</b>` steht der Name, dahinter die Erklärung. Kopiere eine ganze Zeile und ändere beides. Die Punkte stehen in der Reihenfolge der DIN 276:
 
 ```html
-<li><b>Beleuchtung</b> Licht für innen und außen, auch für den Notfall</li>
+<li><b>Beleuchtung</b> Innen, außen und als Sicherheitsbeleuchtung</li>
 ```
 
 ### Eine Frage ergänzen

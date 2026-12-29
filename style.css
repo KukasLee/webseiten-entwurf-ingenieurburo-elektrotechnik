@@ -266,6 +266,10 @@ button:focus-visible {
   border-radius: 0 3px 3px 0;
 }
 
+#leistungen > p {
+  margin-top: 36px;
+}
+
 /* ===== GEBÄUDE ===== */
 #gebaeude {
   display: grid;
