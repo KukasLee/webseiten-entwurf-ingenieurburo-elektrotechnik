@@ -4,20 +4,20 @@
   <meta charset="UTF-8">
   <title>Flora Falls (test version)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex"> <!-- Google soll die Testseite nicht zeigen -->
-  <link rel="icon" href="icon.svg">
-  <link rel="stylesheet" href="style.css?v=6"> <!-- Nach jeder Änderung an style.css die Zahl um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <meta name="robots" content="noindex"> <!-- Keeps this test site out of Google. Delete this line when you go live. -->
+  <link rel="icon" href="images/icon.svg">
+  <link rel="stylesheet" href="style.css?v=8"> <!-- After every change to style.css, raise this number by 1. Otherwise phones keep showing the old design. -->
 </head>
 <body>
 
   <p class="note">Test version with sample drawings. Official site: <a href="https://www.florafallsmusic.com/">florafallsmusic.com</a></p>
 
-  <!-- ===== NAME UND MENÜ ===== -->
+  <!-- ===== NAME AND MENU ===== -->
   <header class="sand">
-    <h1 id="home"><img src="logo.webp" alt="Flora Falls"></h1>
+    <h1 id="home"><img src="images/logo.webp" alt="Flora Falls"></h1>
     <button type="button" class="open" popovertarget="menu" aria-label="Open menu"><i></i><i></i><i></i></button>
   </header>
-  <!-- Am Handy klappt das Menü von rechts auf, am PC steht es als Zeile da -->
+  <!-- On phones the menu slides in from the right, on computers it is a row -->
   <nav id="menu" popover>
     <button type="button" class="close" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu">&times;</button>
     <a href="#home">home</a>
@@ -32,22 +32,22 @@
 
   <main>
 
-  <!-- ===== KONZERTE ===== -->
+  <!-- ===== GIGS ===== -->
   <section id="gigs" class="sky two">
-    <!-- Plakat: Städte und Daten holt es sich selbst aus der Liste darunter -->
+    <!-- Poster: it copies the tour name, dates and cities from the list below -->
     <div class="poster">
-      <img src="poster.svg?v=3" alt="Tour poster: a singer and a guitarist on stage">
-      <img class="name" src="logo-hell.webp" alt="">
+      <img src="images/poster.svg" alt="Tour poster: a singer and a guitarist on stage">
+      <img class="name" src="images/logo-light.webp" alt="">
       <div class="dates" aria-hidden="true">
-        <p>Down Under 2027</p>
-        <ul id="plakat"></ul>
+        <p id="poster-title"></p>
+        <ul id="poster-list"></ul>
       </div>
     </div>
     <div>
-      <h2>Down Under 2027</h2>
-      <!-- Ein Konzert ist eine Zeile: <time> Datum, <span> Ort, <b> Stadt, <a> Ticket-Link (nur wenn es einen gibt).
-           Das Plakat ändert sich automatisch mit. -->
-      <ul id="konzerte">
+      <h2 id="tour">Down Under 2027</h2>
+      <!-- One gig is one line: <time> date, <span> venue, <b> city, <a> ticket link (only if there is one).
+           The poster updates by itself. -->
+      <ul id="gig-list">
         <li><time>26–28 Feb</time> <span>Nannup Music Festival</span> <b>Nannup</b></li>
         <li><time>3 March</time> <span>The Songwriters Cafe</span> <b>Perth</b></li>
         <li><time>5 March</time> <span>Oodies Cafe</span> <b>Bundaberg</b> <a href="https://oodies.com.au/product/florafalls2027/">Tickets</a></li>
@@ -75,7 +75,7 @@
     </div>
   </section>
 
-  <!-- ===== ZITAT UND PROFILE ===== -->
+  <!-- ===== QUOTE AND PROFILES ===== -->
   <section class="sky quote">
     <blockquote>Their songs shine in a new light and remind us of Beth Gibbons (ex-Portishead) or Sufjan Stevens.</blockquote>
     <p>Radio Eins, Germany</p>
@@ -90,9 +90,9 @@
     </div>
   </section>
 
-  <!-- ===== MUSIK ===== -->
+  <!-- ===== MUSIC ===== -->
   <section id="music" class="lilac two">
-    <img src="album.svg" alt="Drawing of a record with a lake and an evening sun">
+    <img src="images/album.svg" alt="Drawing of a record with a lake and an evening sun">
     <div>
       <h2>EVERYDAY LOVE</h2>
       <p class="big">The debut album! <b>OUT NOW</b></p>
@@ -113,9 +113,9 @@
   <section id="shop" class="sand">
     <h2>Shop</h2>
     <div class="three">
-      <a href="https://florafallsmusic.bigcartel.com/product/vinyl-record"><img src="album.svg" alt=""><span>Vinyl</span></a>
-      <a href="https://florafallsmusic.bigcartel.com/product/everyday-love-tshirts"><img src="shirt.svg" alt=""><span>T-shirts</span></a>
-      <a href="https://florafallsmusic.bigcartel.com/product/cds"><img src="cd.svg" alt=""><span>CDs</span></a>
+      <a href="https://florafallsmusic.bigcartel.com/product/vinyl-record"><img src="images/album.svg" alt=""><span>Vinyl</span></a>
+      <a href="https://florafallsmusic.bigcartel.com/product/everyday-love-tshirts"><img src="images/shirt.svg" alt=""><span>T-shirts</span></a>
+      <a href="https://florafallsmusic.bigcartel.com/product/cds"><img src="images/cd.svg" alt=""><span>CDs</span></a>
     </div>
     <a class="button" href="https://florafallsmusic.bigcartel.com/">Visit the shop</a>
   </section>
@@ -123,16 +123,16 @@
   <!-- ===== VIDEOS ===== -->
   <section id="videos" class="sky">
     <h2>Videos</h2>
-    <a class="video" href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg"><img src="poster.svg?v=3" alt=""><span>Watch on YouTube</span></a>
+    <a class="video" href="https://www.youtube.com/channel/UCKVju5hdby8a75a4llGl0yg"><img src="images/poster.svg" alt=""><span>Watch on YouTube</span></a>
   </section>
 
-  <!-- ===== ÜBER UNS ===== -->
+  <!-- ===== ABOUT ===== -->
   <section id="about" class="blue">
     <h2>Brea and Dom</h2>
     <p class="big">Flora Falls are Brea and Dom, an indie folk duo from Berlin. They met at an open stage in 2019 and have been writing songs together ever since. After the EPs Ankle Deep and Hidden from You, their debut album Everyday Love came out in March 2026.</p>
   </section>
 
-  <!-- ===== PRESSE ===== -->
+  <!-- ===== MEDIA ===== -->
   <section id="media" class="lilac">
     <h2>Media</h2>
     <p class="big">Read and hear more about Flora Falls.</p>
@@ -148,7 +148,7 @@
     </div>
   </section>
 
-  <!-- ===== KONTAKT ===== -->
+  <!-- ===== CONTACT ===== -->
   <section id="contact" class="sand">
     <h2>Bookings and information</h2>
     <a class="button" href="mailto:florafallsmusic@gmail.com">florafallsmusic@gmail.com</a>
@@ -166,6 +166,8 @@
 
   </main>
 
+  <!-- ===== FOOTER ===== -->
+  <!-- These three links lead to PlanKubik. Replace them when the site moves to its own domain. -->
   <footer>
     <a href="../index.html">Back to PlanKubik</a>
     <a href="../impressum.html">Impressum</a>
@@ -173,33 +175,36 @@
   </footer>
 
   <script>
-    // ===== MENÜ AM HANDY =====
-    // Schließt sich, wenn man einen Punkt antippt oder das Handy quer dreht
-    const menue = document.getElementById('menu')
+    // ===== PHONE MENU =====
+    // Closes when you tap an item or turn the phone sideways
+    const menu = document.getElementById('menu')
 
-    function menueSchliessen() {
-      if (menue.hidePopover && menue.matches(':popover-open')) menue.hidePopover()
+    function closeMenu() {
+      if (menu.hidePopover && menu.matches(':popover-open')) menu.hidePopover()
     }
 
-    for (const link of menue.querySelectorAll('a')) link.addEventListener('click', menueSchliessen)
-    matchMedia('(min-width: 761px)').addEventListener('change', menueSchliessen)
+    for (const link of menu.querySelectorAll('a')) link.addEventListener('click', closeMenu)
+    matchMedia('(min-width: 761px)').addEventListener('change', closeMenu)
 
-    // ===== PLAKAT =====
-    // Holt Datum und Stadt aus der Konzertliste, aus "3 March" wird dabei "3.3."
-    const monate = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
-    const plakat = document.getElementById('plakat')
+    // ===== POSTER =====
+    // Takes the tour name from the heading, and the date and city from the gig list.
+    // "3 March" becomes "3.3."
+    document.getElementById('poster-title').textContent = document.getElementById('tour').textContent
 
-    for (const konzert of document.querySelectorAll('#konzerte li')) {
-      const datum = konzert.querySelector('time')
-      const stadt = konzert.querySelector('b')
-      if (!datum || !stadt) continue // unvollständige Zeile überspringen
+    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+    const posterList = document.getElementById('poster-list')
 
-      const kurz = datum.textContent.replace(/ ([A-Z][a-z]{2})[a-z]*/g, (wort, monat) =>
-        monate.includes(monat) ? '.' + (monate.indexOf(monat) + 1) + '.' : wort)
+    for (const gig of document.querySelectorAll('#gig-list li')) {
+      const date = gig.querySelector('time')
+      const city = gig.querySelector('b')
+      if (!date || !city) continue // skip incomplete lines
 
-      const zeile = document.createElement('li')
-      zeile.append(kurz + ' ', stadt.cloneNode(true))
-      plakat.append(zeile)
+      const shortDate = date.textContent.replace(/ ([A-Z][a-z]{2})[a-z]*/g, (word, month) =>
+        months.includes(month) ? '.' + (months.indexOf(month) + 1) + '.' : word)
+
+      const line = document.createElement('li')
+      line.append(shortDate + ' ', city.cloneNode(true))
+      posterList.append(line)
     }
   </script>
 

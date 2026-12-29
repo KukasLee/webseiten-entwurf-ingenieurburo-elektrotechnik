@@ -15,8 +15,8 @@
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 70px;
-} /* Platz für das feste Menü */
+  scroll-padding-top: 70px; /* Platz für das feste Menü */
+}
 body {
   margin: 0;
   background: var(--weiss);
