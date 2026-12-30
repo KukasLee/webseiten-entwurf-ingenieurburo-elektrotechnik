@@ -37,7 +37,7 @@ Die Pressezitate sind auf beiden Seiten englisch, genau wie auf florafallsmusic.
 
 ## Was ändere ich wo?
 
-In `index.html` steht über jedem Abschnitt eine Überschrift, auf Englisch, zum Beispiel `===== GIGS =====`.
+In beiden `index.html` steht über jedem Abschnitt eine Überschrift, auf Englisch, zum Beispiel `===== GIGS =====`.
 
 | Ich möchte ändern | Abschnitt in `index.html` |
 |---|---|
@@ -87,7 +87,7 @@ Ohne Tickets:
 ### Ein Bild oder das Tourplakat ändern
 
 1. Öffne den Ordner `images`, tippe auf **Add file** und dann **Upload files**. Benenne das Bild ohne Leerzeichen und Umlaute, zum Beispiel `poster-2028.jpg`.
-2. Ändere in `index.html` den Dateinamen, zum Beispiel `images/poster.webp` in `images/poster-2028.jpg`.
+2. Ändere in beiden `index.html` den Dateinamen, zum Beispiel `poster.webp` in `poster-2028.jpg`. Der Teil davor bleibt, wie er ist.
 
 Die Termine auf dem Plakat gehören zum Bild. Ändere bei einer neuen Tour deshalb beides, Plakat und Konzertliste.
 
@@ -95,7 +95,7 @@ Große Fotos machen die Seite langsam. Etwa 1000 Pixel Breite reichen.
 
 ### Das Video oder das Album ändern
 
-Beide haben zwei Adressen in derselben Zeile:
+Beide haben zwei Adressen in derselben Zeile. Ändere beide, auf beiden Seiten:
 
 - `href` ist der normale Link.
 - `data-embed` ist der Player. Tausche darin nur die Kennung aus.
@@ -110,7 +110,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 Ändere oben in `style.css` den Wert, zum Beispiel `--sky: #d9eefa;`. Erhöhe danach in beiden `index.html` die Zahl hier um 1, sonst zeigen Handys noch das alte Aussehen:
 
 ```html
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 ```
 
 ## Wenn etwas kaputt ist

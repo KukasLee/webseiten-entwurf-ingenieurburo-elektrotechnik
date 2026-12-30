@@ -107,17 +107,14 @@ h1 img {
 }
 .open,
 .close {
-  background: none;
-  border: 0;
-  color: inherit;
-  cursor: pointer;
-}
-.open,
-.close {
   display: block;
   width: 52px;
   height: 52px;
   padding: 13px 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
 }
 .open i,
 .close i {
@@ -267,7 +264,12 @@ button:focus-visible {
     nav a {
       padding: 10px 0;
     }
+    .bar {
+      padding: 0 20px 12px;
+      text-align: right;
+    }
   }
+  .open,
   .close {
     display: none;
   }

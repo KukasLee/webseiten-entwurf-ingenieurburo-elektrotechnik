@@ -42,7 +42,7 @@ The press quotes are in English on both pages, just like on florafallsmusic.com.
 
 ## What do I change where?
 
-In `index.html`, every section starts with a heading such as `===== GIGS =====`.
+In both `index.html` files, every section starts with a heading such as `===== GIGS =====`.
 
 | I want to change | Section in `index.html` |
 |---|---|
@@ -77,8 +77,7 @@ Without tickets:
 <li><time datetime="2027-03-06">6 March</time> <span>Coondoo Folk Club</span> <b>Gympie</b></li>
 ```
 
-- On the German page the date is written like this: `5. März`.
-- `time` is the date, `span` the venue and `b` the city.
+- `time` is the date, `span` the venue and `b` the city. On the German page, the date is written like this: `5. März`.
 - `datetime` is the last day of the gig as year-month-day. **The gig disappears by itself the day after.**
 - When all gigs are over, the page shows a short note instead of the list and the poster.
 
@@ -93,7 +92,7 @@ Only change the address between the quotation marks after `href=`:
 ### Change a picture or the tour poster
 
 1. Open the `images` folder, tap **Add file**, then **Upload files**. Use a file name without spaces or special characters, for example `poster-2028.jpg`.
-2. In `index.html`, change the file name, for example `images/poster.webp` to `images/poster-2028.jpg`.
+2. In both `index.html` files, change the file name, for example `poster.webp` to `poster-2028.jpg`. Leave the part before it as it is.
 
 The dates on the poster are part of the picture. So for a new tour, change both the poster and the gig list.
 
@@ -101,7 +100,7 @@ Large photos make the page slow. About 1000 pixels wide is enough.
 
 ### Change the video or the album
 
-Each one has two addresses in the same line:
+Each one has two addresses in the same line. Change both, on both pages:
 
 - `href` is the normal link.
 - `data-embed` is the player. Only replace the ID in it.
@@ -116,7 +115,7 @@ https://www.youtube.com/watch?v=_kQjck82Me0
 At the top of `style.css`, change the value, for example `--sky: #d9eefa;`. Then raise this number by 1 in both `index.html` files. Otherwise phones keep showing the old look:
 
 ```html
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 ```
 
 ## If something breaks

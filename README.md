@@ -61,7 +61,7 @@ Jede Sprache hat eigene Texte. **Änderst du etwas auf Deutsch, ändere es auch 
 
 ## Was ändere ich wo?
 
-Über jedem Abschnitt steht eine Überschrift, zum Beispiel `===== LEISTUNGEN =====`.
+Über jedem Abschnitt steht eine Überschrift, zum Beispiel `===== LEISTUNGEN`. Die Tabelle nennt die deutschen Dateien. Auf Englisch findest du dieselben Abschnitte in `en/index.html` und `en/projects.html`.
 
 | Ich möchte ändern | Datei | Abschnitt |
 |---|---|---|
@@ -133,6 +133,8 @@ Im Abschnitt KONTAKT steht die E-Mail **dreimal**: im Knopf „Projekt anfragen�
 
 Ganz oben in `style.css` steht zum Beispiel `--strom: #f0a020;`. Ändere nur den Wert hinter dem Doppelpunkt. Die Farbe ändert sich dann überall, nur im Haus nicht: Dessen Farben stehen in `bilder/haus.svg`. Farbwerte findest du, wenn du nach „Color Picker“ suchst.
 
+Die Wörter im Haus, zum Beispiel „Netzwerk“, sind gezeichnet und lassen sich nicht einfach umschreiben.
+
 **Danach wichtig:** Erhöhe in allen sieben HTML-Dateien, auch in den beiden im Ordner `en`, die Zahl hinter `style.css?v=` um 1. Bei `bilder/haus.svg` machst du dasselbe hinter `haus.svg?v=` in beiden `index.html`. Sonst zeigen Handys noch die alte Fassung.
 
 ### Das Vorschaubild ändern
@@ -161,13 +163,13 @@ Zum Vergleichen gab es drei Varianten. Variante 2 ist jetzt die Website. Die bei
 
 Alles immer in beiden Sprachen:
 
-- [ ] Impressum und Datenschutz ausfüllen und prüfen lassen
+- [ ] Impressum und Datenschutz ausfüllen und prüfen lassen. Im Impressum den Abschnitt „Hinweis“ löschen, dort steht noch, dass es nur eine Idee ist
 - [ ] Team und Kontakt ausfüllen
-- [ ] Musterprojekt ersetzen oder löschen, in `index.html` und `projekte.html`
+- [ ] Musterprojekt ersetzen oder löschen, auf der Startseite und der Projektseite
 - [ ] Klären, welche früheren Projekte genannt werden dürfen
 - [ ] Leistungen, Stärken und Antworten auf die Fragen fachlich prüfen, auch das Englisch
 - [ ] Hinweis ganz oben und „(Entwurf)“ oder „(draft)“ in den `og:`-Zeilen löschen
 - [ ] Link zu Flora Falls löschen
-- [ ] In allen HTML-Dateien außer `404.html` die Zeile mit `noindex` löschen, damit Google die Website findet
+- [ ] In allen HTML-Dateien außer `404.html` und dem Ordner `band` die Zeile mit `noindex` löschen, damit Google die Website findet
 
 **Achtung:** Dieses Projekt ist öffentlich. Auch gelöschte Texte bleiben in alten Versionen sichtbar. Schreib nie Passwörter oder private Daten hinein.

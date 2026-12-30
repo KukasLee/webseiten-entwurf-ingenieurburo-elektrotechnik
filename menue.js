@@ -1,5 +1,5 @@
 // ===== MENÜ AM HANDY =====
-// Wird von index.html und projekte.html benutzt
+// Wird von der Startseite und der Projektseite benutzt, auf Deutsch und Englisch
 const menue = document.getElementById('menue')
 
 function menueSchliessen() {

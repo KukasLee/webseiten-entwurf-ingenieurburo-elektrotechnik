@@ -479,8 +479,11 @@ details p {
   max-width: 40em;
   overflow-wrap: anywhere;
 }
+.text h1 {
+  margin-bottom: 16px;
+}
 .text .knopf {
-  margin-top: 28px;
+  margin-block: 28px;
 }
 mark {
   background: #ffe08a; /* gelb: muss noch ausgefüllt werden */
