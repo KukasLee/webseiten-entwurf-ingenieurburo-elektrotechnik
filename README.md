@@ -73,6 +73,7 @@ Jede Sprache hat eigene Texte. **Änderst du etwas auf Deutsch, ändere es auch 
 | Kurzer Text zum Projekt | `index.html` | PROJEKT |
 | Ganze Projektgeschichte | `projekte.html` | EIN PROJEKT |
 | Namen und Fotos | `index.html` | TEAM |
+| Abschnitt für neue Mitarbeiter | `index.html` | MITARBEITEN |
 | Häufige Fragen | `index.html` | FRAGEN |
 | E-Mail, Telefon, Adresse | `index.html` | KONTAKT |
 | Link zu Flora Falls ganz unten | `index.html` | LINK ZUR BAND |
@@ -118,7 +119,7 @@ Kopiere in `projekte.html` alles von `<article>` bis `</article>` und füge es d
 
 ### E-Mail oder Telefon ändern
 
-Im Abschnitt KONTAKT steht die E-Mail **dreimal**: im Knopf „Projekt anfragen“, im Link und sichtbar. Das Telefon steht **zweimal**: im Link und sichtbar. Ändere alle Stellen.
+Im Abschnitt KONTAKT steht die E-Mail **dreimal**: im Knopf „Projekt anfragen“, im Link und sichtbar. Ein viertes Mal steht sie im Abschnitt MITARBEITEN im Knopf. Das Telefon steht **zweimal**: im Link und sichtbar. Ändere alle Stellen.
 
 ```html
 <a class="knopf" href="mailto:info@example.com?subject=Projektanfrage">Projekt anfragen</a>
@@ -166,6 +167,7 @@ Alles immer in beiden Sprachen:
 - [ ] Impressum und Datenschutz ausfüllen und prüfen lassen. Im Impressum den Abschnitt „Hinweis“ löschen, dort steht noch, dass es nur eine Idee ist
 - [ ] Team und Kontakt ausfüllen
 - [ ] Musterprojekt ersetzen oder löschen, auf der Startseite und der Projektseite
+- [ ] Abschnitt MITARBEITEN: echte Stellen eintragen oder den Abschnitt löschen
 - [ ] Klären, welche früheren Projekte genannt werden dürfen
 - [ ] Leistungen, Stärken und Antworten auf die Fragen fachlich prüfen, auch das Englisch
 - [ ] Hinweis ganz oben und „(Entwurf)“ oder „(draft)“ in den `og:`-Zeilen löschen

@@ -421,6 +421,24 @@ dt {
   background: var(--linie);
 }
 
+/* ===== MITARBEITEN: Überschrift links, Text rechts ===== */
+#mitarbeiten {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px 56px;
+  padding-top: 0;
+}
+#mitarbeiten h2 {
+  margin-bottom: 0;
+}
+#mitarbeiten p {
+  max-width: 34em;
+  margin-bottom: 16px;
+}
+#mitarbeiten .knopf {
+  margin-top: 12px;
+}
+
 /* ===== FRAGEN: das Plus wird zum Minus, wenn die Antwort offen ist ===== */
 #fragen {
   display: grid;
@@ -595,6 +613,7 @@ footer {
   }
   #start,
   #gebaeude,
+  #mitarbeiten,
   #fragen,
   .projekt {
     grid-template-columns: 1fr;
