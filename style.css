@@ -147,8 +147,11 @@ header {
   text-decoration: none;
 }
 .logo img {
-  width: 42px;
-  border-radius: 50%;
+  width: auto;
+  height: 44px;
+}
+.dunkel .logo img {
+  content: url(bilder/logo-dunkel.svg); /* helleres Blau auf dunklem Grund */
 }
 nav {
   position: static;
@@ -697,7 +700,7 @@ footer {
     font-size: 21px;
   }
   .logo img {
-    width: 34px;
+    height: 38px;
   }
   footer {
     padding-block: 24px;

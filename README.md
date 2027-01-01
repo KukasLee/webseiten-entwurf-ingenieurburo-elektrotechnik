@@ -24,7 +24,10 @@ bilder/haus.svg             Zeichnung mit dem fließenden Strom
 bilder/projekte/            Zeichnungen der früheren Projekte, für beide Sprachen
 bilder/vorschau.jpg         Bild, das beim Verschicken des Links erscheint
 bilder/vorschau-en.jpg      Dasselbe auf Englisch
-bilder/logo.png             Logo
+bilder/logo.svg             Logo für helle Flächen
+bilder/logo-dunkel.svg      Logo für den Dunkelmodus, mit hellerem Blau
+bilder/logo-symbol.svg      Logo im Browser-Tab
+bilder/logo-handy.png       Logo auf dem Startbildschirm am Handy
 
 schriften/                  Schrift Barlow, frei nutzbar
 band/                       Website von Flora Falls, getrennt von allem anderen
