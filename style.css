@@ -288,11 +288,8 @@ button:focus-visible {
   --leitung: var(--daten);
 }
 #leistungen article h3 {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 16px;
-  justify-content: space-between;
-  align-items: baseline;
+  display: grid; /* der kleine Zusatz steht überall unter dem Namen */
+  gap: 4px;
   position: relative;
   padding: 16px 0 12px 52px;
   border-top: 5px solid var(--leitung);
@@ -346,7 +343,7 @@ button:focus-visible {
     gap: 20px;
   }
   #leistungen .pakete li:nth-child(n)::before {
-    --titel: 61px; /* Höhe der Überschrift, die Linien beginnen darüber */
+    --titel: 83px; /* Höhe der Überschrift, die Linien beginnen darüber */
     top: calc(-1 * var(--titel));
     bottom: auto;
     height: calc(var(--titel) + var(--mitte) + 2px);
