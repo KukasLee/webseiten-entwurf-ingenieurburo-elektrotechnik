@@ -7,15 +7,16 @@
   <meta charset="UTF-8">
   <title>Ingenieurbüro PlanKubik</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Planung von Elektrotechnik und Fernmeldetechnik in Berlin">
+  <meta name="description" content="Ingenieurbüro für Elektro- und Fernmeldetechnik in Berlin. Planung in allen Leistungsphasen, dazu Studien für Ladestationen und Photovoltaik.">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="bilder/logo.png">
-  <link rel="stylesheet" href="style.css?v=15"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="style.css?v=17"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
   <script src="hell-dunkel.js"></script>
+  <script src="einstellungen.js"></script>
   <script src="menue.js" defer></script>
   <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
   <meta property="og:title" content="PlanKubik, Ingenieurbüro in Berlin (Entwurf)">
-  <meta property="og:description" content="Wir planen Strom und Datennetze für Ihr Gebäude.">
+  <meta property="og:description" content="Ingenieurbüro für Elektro- und Fernmeldetechnik in Berlin. Planung in allen Leistungsphasen, dazu Studien für Ladestationen und Photovoltaik.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ibpk-berlin.de/">
   <meta property="og:image" content="https://ibpk-berlin.de/bilder/vorschau.jpg">
@@ -52,7 +53,7 @@
   <section id="start">
     <div>
       <h1>Wir planen Strom und Datennetze für Ihr Gebäude</h1>
-      <p>Wir sind ein Ingenieurbüro für technische Gebäudeausrüstung in Berlin-Kreuzberg und arbeiten für Bauherren, Architekturbüros und Generalplaner.</p>
+      <p>Wir sind ein Ingenieurbüro für Elektro- und Fernmeldetechnik in Berlin und arbeiten für Bauherren, Architekturbüros, Generalplaner und andere Ingenieurbüros.</p>
       <a class="knopf" href="#kontakt">Projekt besprechen</a>
     </div>
     <!-- Als object statt img, damit die Animation in der Zeichnung laufen kann. Nach einer Änderung an haus.svg die Zahl in beiden Sprachen um 1 erhöhen. -->
@@ -68,7 +69,7 @@
         <h3>Elektrotechnik <small>Kostengruppe 440 komplett</small></h3>
         <ul>
           <li><b>Stromversorgung</b> Vom Trafo bis zur Ladestation</li>
-          <li><b>Eigener Strom</b> Photovoltaik, Speicher und Notstrom</li>
+          <li><b>Eigener Strom</b> Photovoltaik, Speicher, Notstrom und USV</li>
           <li><b>Beleuchtung</b> Innen, außen und für den Notfall</li>
           <li><b>Blitzschutz und Erdung</b> Schutz für Gebäude und Technik</li>
         </ul>
@@ -85,23 +86,33 @@
       </article>
 
     </div>
+
+    <!-- PAKETE: einzeln buchbar. Der Absatz darunter nennt die Regel für Ladepunkte aus dem Gesetz GEIG. -->
+    <div id="pakete">
+      <h3>Auch als einzelnes Paket</h3>
+      <ul class="spalten">
+        <li><b>Ladecheck</b> Wir prüfen, wie viele Ladepunkte oder Leitungswege Ihr Parkplatz braucht und ob der Stromanschluss reicht.</li>
+        <li><b>Studie für Photovoltaik</b> Wir prüfen, was auf Ihr Dach passt, was es kostet und wie viel Strom es bringt.</li>
+        <li><b>Ausschreibung</b> Wir schreiben das Leistungsverzeichnis, prüfen die Angebote und schlagen eine Firma vor.</li>
+      </ul>
+      <p>Seit dem 1. Januar 2027 brauchen bestehende Gebäude mit mehr als 20 Stellplätzen, die nicht überwiegend zum Wohnen dienen, einen Ladepunkt je zehn Stellplätze oder vorbereitete Leitungswege für die Hälfte der Plätze. Es gibt Übergangsfristen und Ausnahmen, zum Beispiel für kleine und mittlere Unternehmen, die ihr Gebäude überwiegend selbst nutzen.</p>
+    </div>
   </section>
 
   <!-- ===== GEBÄUDE ===== -->
   <section id="gebaeude">
     <h2>Wofür wir planen</h2>
-    <p>Unser Schwerpunkt sind Gebäude, in denen Strom und Daten zuverlässig laufen müssen, im Neubau und im Bestand.</p>
+    <p>Unser Schwerpunkt sind Gebäude, in denen Strom und Daten zuverlässig laufen müssen, vor allem im Bestand.</p>
     <ul>
       <li>Bahnhöfe</li>
+      <li>Kliniken</li>
       <li>Polizei- und Justizbauten</li>
       <li>Bürogebäude</li>
-      <li>Schulen und Kitas</li>
       <li>Pflegeheime</li>
-      <li>Gewerbe</li>
-      <li>Industrie</li>
+      <li>Tiefgaragen und Parkplätze</li>
       <li>Kultur und Sport</li>
     </ul>
-    <p>Unsere Ingenieure haben bereits an Bahnhöfen, Bürogebäuden, Pflegeheimen und Gebäuden mit hohen Sicherheitsanforderungen gearbeitet.</p>
+    <p>Unsere Ingenieure haben in anderen Büros schon für Bahnhöfe, eine Universitätsklinik, Bürogebäude, Pflegeheime und den Justizvollzug geplant. <a class="nur-mit-frueheren" href="projekte.html">Frühere Projekte ansehen</a></p>
   </section>
 
   <!-- ===== WAS UNS AUSMACHT ===== -->
@@ -126,7 +137,7 @@
   <!-- ===== ABLAUF: jeder Punkt auf der Leitung ist eine Leistungsphase ===== -->
   <section id="ablauf">
     <h2>So arbeiten wir</h2>
-    <p>Wir begleiten Ihr Projekt in allen neun Leistungsphasen der HOAI.</p>
+    <p>Wir begleiten Ihr Projekt in allen neun Leistungsphasen der HOAI. Sie können auch nur einzelne Phasen beauftragen.</p>
     <ol>
       <li>
         <div class="phasen" aria-hidden="true"><b>1</b><b>2</b></div>
@@ -158,7 +169,7 @@
       <p class="muster">Musterprojekt, frei erfunden</p>
       <h2>Neue Technik für ein altes Bürohaus</h2>
       <p>Ein Bürohaus aus den 1970er-Jahren bekommt eine neue Stromversorgung und ein neues Datennetz. Zuerst wird die neue Hauptverteilung aufgebaut. Dann werden die Etagen nacheinander umgebaut, damit im Haus weitergearbeitet werden kann.</p>
-      <a class="knopf" href="projekte.html">Projekt ansehen</a>
+      <a class="knopf" href="projekte.html#musterprojekt">Alle Musterprojekte ansehen</a>
     </div>
   </section>
 
@@ -209,11 +220,19 @@
       </details>
       <details>
         <summary>Was kostet die Planung?</summary>
-        <p>Das hängt davon ab, wie groß und aufwendig Ihr Projekt ist und welche Leistungsphasen Sie brauchen. Das Honorar vereinbaren wir mit Ihnen, bevor wir anfangen.</p>
+        <p>Das hängt davon ab, wie groß und aufwendig Ihr Projekt ist und welche Leistungsphasen Sie brauchen. Das Honorar vereinbaren wir mit Ihnen, bevor wir anfangen. Kleine Pakete wie den Ladecheck gibt es zum Festpreis.</p>
       </details>
       <details>
         <summary>Was brauchen Sie für ein erstes Gespräch?</summary>
         <p>Die Adresse, vorhandene Pläne und eine grobe Vorstellung, was gebaut werden soll. Wenn noch etwas fehlt, klären wir das gemeinsam.</p>
+      </details>
+      <details>
+        <summary>Können wir auch nur einzelne Leistungsphasen beauftragen?</summary>
+        <p>Ja. Sie können zum Beispiel nur die Ausführungsplanung oder nur die Ausschreibung beauftragen.</p>
+      </details>
+      <details>
+        <summary>Arbeiten Sie auch für andere Ingenieurbüros?</summary>
+        <p>Ja. Wir übernehmen Teile der Planung, wenn bei Ihnen Leute oder Zeit fehlen.</p>
       </details>
     </div>
   </section>
@@ -229,7 +248,7 @@
     </p>
     <div class="spalten">
       <p><small>E-Mail</small> <a href="mailto:info@example.com">info@example.com</a></p>
-      <p><small>Adresse</small> Musterstraße 1<br>10999 Berlin</p>
+      <p><small>Adresse</small> Musterstraße 1<br>12345 Berlin</p>
     </div>
   </section>
 

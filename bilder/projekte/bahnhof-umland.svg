@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-275 -165 550 475" fill="none">
+<!-- Kleiner Bahnhof, frei erfunden: gezeichnet, kein Foto -->
+<!-- Boden -->
+<polygon points="0.0,0.0 259.8,150.0 0.0,300.0 -259.8,150.0" fill="#dfe7ec"/>
+
+<!-- Empfangsgebäude -->
+<polygon points="-19.1,61.0 128.2,146.0 128.2,62.0 -19.1,-23.0" fill="#d9bfa9"/>
+<polygon points="178.4,117.0 128.2,146.0 128.2,62.0 178.4,33.0" fill="#c4a88f"/>
+<polygon points="31.2,-52.0 178.4,33.0 128.2,62.0 -19.1,-23.0" fill="#e3cdbb"/>
+<polygon points="-13.7,50.1 0.1,58.0 0.1,38.0 -13.7,30.1" fill="#ffd98a"/>
+<polygon points="10.9,64.3 24.6,72.2 24.6,52.2 10.9,44.3" fill="#7fc8de"/>
+<polygon points="35.4,78.4 49.2,86.4 49.2,66.4 35.4,58.4" fill="#7fc8de"/>
+<polygon points="60.0,92.6 73.7,100.5 73.7,80.5 60.0,72.6" fill="#7fc8de"/>
+<polygon points="84.5,106.8 98.2,114.7 98.2,94.7 84.5,86.8" fill="#7fc8de"/>
+<polygon points="109.0,120.9 122.8,128.9 122.8,108.9 109.0,100.9" fill="#ffd98a"/>
+<polygon points="172.9,106.2 158.8,114.3 158.8,94.3 172.9,86.2" fill="#5fb3cd"/>
+<polygon points="147.8,120.7 133.7,128.8 133.7,108.8 147.8,100.7" fill="#f0c063"/>
+<polygon points="-13.7,12.1 0.1,20.0 0.1,0.0 -13.7,-7.9" fill="#7fc8de"/>
+<polygon points="10.9,26.3 24.6,34.2 24.6,14.2 10.9,6.3" fill="#ffd98a"/>
+<polygon points="35.4,40.4 49.2,48.4 49.2,28.4 35.4,20.4" fill="#7fc8de"/>
+<polygon points="60.0,54.6 73.7,62.5 73.7,42.5 60.0,34.6" fill="#7fc8de"/>
+<polygon points="84.5,68.8 98.2,76.7 98.2,56.7 84.5,48.8" fill="#7fc8de"/>
+<polygon points="109.0,82.9 122.8,90.9 122.8,70.9 109.0,62.9" fill="#7fc8de"/>
+<polygon points="172.9,68.2 158.8,76.3 158.8,56.3 172.9,48.2" fill="#5fb3cd"/>
+<polygon points="147.8,82.7 133.7,90.8 133.7,70.8 147.8,62.7" fill="#5fb3cd"/>
+<polygon points="-31.2,-24.0 129.9,69.0 160.2,23.5 -0.9,-69.5" fill="#b5735a"/>
+<polygon points="129.9,69.0 190.5,34.0 160.2,23.5" fill="#d9bfa9"/>
+<polyline points="-15.6,31.0 -15.6,5.0" stroke="#8a7462" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-15.6" cy="-11.0" r="20" fill="#8fbb95"/><circle cx="-20.6" cy="-16.0" r="13.6" fill="#a9cdac"/>
+<polyline points="190.5,152.0 190.5,126.0" stroke="#8a7462" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190.5" cy="110.0" r="20" fill="#8fbb95"/><circle cx="185.5" cy="105.0" r="13.6" fill="#a9cdac"/>
+
+<!-- Gleise und Zug -->
+<polygon points="-90.1,52.0 169.7,202.0 143.8,217.0 -116.0,67.0" fill="#b9c6cf"/>
+<polyline points="-86.6,58.0 -105.7,69.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-74.5,65.0 -93.5,76.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-62.4,72.0 -81.4,83.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-50.2,79.0 -69.3,90.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-38.1,86.0 -57.2,97.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-26.0,93.0 -45.0,104.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-13.9,100.0 -32.9,111.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-1.7,107.0 -20.8,118.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.4,114.0 -8.7,125.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="22.5,121.0 3.5,132.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="34.6,128.0 15.6,139.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="46.8,135.0 27.7,146.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.9,142.0 39.8,153.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="71.0,149.0 52.0,160.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="83.1,156.0 64.1,167.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95.3,163.0 76.2,174.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="107.4,170.0 88.3,181.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="119.5,177.0 100.5,188.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="131.6,184.0 112.6,195.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="143.8,191.0 124.7,202.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155.9,198.0 136.8,209.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-97.9,56.5 161.9,206.5" stroke="#566672" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-108.2,62.5 151.6,212.5" stroke="#566672" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+
+<!-- Bahnsteig -->
+<polygon points="-169.7,98.0 90.1,248.0 90.1,238.0 -169.7,88.0" fill="#fff"/>
+<polygon points="136.8,221.0 90.1,248.0 90.1,238.0 136.8,211.0" fill="#dbe3e8"/>
+<polygon points="-123.0,61.0 136.8,211.0 90.1,238.0 -169.7,88.0" fill="#fff"/>
+<polygon points="-105.7,101.0 -100.5,104.0 -100.5,56.0 -105.7,53.0" fill="#38434d"/>
+<polygon points="-95.3,101.0 -100.5,104.0 -100.5,56.0 -95.3,53.0" fill="#2c343c"/>
+<polygon points="-100.5,50.0 -95.3,53.0 -100.5,56.0 -105.7,53.0" fill="#4a5661"/>
+<polygon points="-53.7,131.0 -48.5,134.0 -48.5,86.0 -53.7,83.0" fill="#38434d"/>
+<polygon points="-43.3,131.0 -48.5,134.0 -48.5,86.0 -43.3,83.0" fill="#2c343c"/>
+<polygon points="-48.5,80.0 -43.3,83.0 -48.5,86.0 -53.7,83.0" fill="#4a5661"/>
+<polygon points="-1.7,161.0 3.5,164.0 3.5,116.0 -1.7,113.0" fill="#38434d"/>
+<polygon points="8.7,161.0 3.5,164.0 3.5,116.0 8.7,113.0" fill="#2c343c"/>
+<polygon points="3.5,110.0 8.7,113.0 3.5,116.0 -1.7,113.0" fill="#4a5661"/>
+<polygon points="50.2,191.0 55.4,194.0 55.4,146.0 50.2,143.0" fill="#38434d"/>
+<polygon points="60.6,191.0 55.4,194.0 55.4,146.0 60.6,143.0" fill="#2c343c"/>
+<polygon points="55.4,140.0 60.6,143.0 55.4,146.0 50.2,143.0" fill="#4a5661"/>
+
+<!-- Dach und Strom -->
+<polygon points="-140.3,53.0 55.4,166.0 55.4,160.0 -140.3,47.0" fill="#aebcc6"/>
+<polygon points="95.3,143.0 55.4,166.0 55.4,160.0 95.3,137.0" fill="#93a2ad"/>
+<polygon points="-100.5,24.0 95.3,137.0 55.4,160.0 -140.3,47.0" fill="#fff"/>
+<polyline points="-162.8,84.0 64.1,215.0 79.7,206.0 79.7,156.0" stroke="#f0a020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="91.8" cy="159.0" r="15" fill="#ffd98a" opacity=".55"/>
+<polyline points="91.8,229.0 91.8,159.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="91.8" cy="159.0" r="6" fill="#f0a020"/>
+<polygon points="-178.4,103.0 81.4,253.0 55.4,268.0 -204.4,118.0" fill="#b9c6cf"/>
+<polyline points="-174.9,109.0 -194.0,120.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-162.8,116.0 -181.9,127.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-150.7,123.0 -169.7,134.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-138.6,130.0 -157.6,141.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-126.4,137.0 -145.5,148.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-114.3,144.0 -133.4,155.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-102.2,151.0 -121.2,162.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-90.1,158.0 -109.1,169.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-77.9,165.0 -97.0,176.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-65.8,172.0 -84.9,183.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-53.7,179.0 -72.7,190.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-41.6,186.0 -60.6,197.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-29.4,193.0 -48.5,204.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-17.3,200.0 -36.4,211.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-5.2,207.0 -24.2,218.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="6.9,214.0 -12.1,225.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="19.1,221.0 0.0,232.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="31.2,228.0 12.1,239.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="43.3,235.0 24.2,246.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="55.4,242.0 36.4,253.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="67.5,249.0 48.5,260.0" stroke="#93a2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-186.2,107.5 73.6,257.5" stroke="#566672" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-196.6,113.5 63.2,263.5" stroke="#566672" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="-169.7,130.0 -105.7,167.0 -105.7,137.0 -169.7,100.0" fill="#fff"/>
+<polygon points="-86.6,156.0 -105.7,167.0 -105.7,137.0 -86.6,126.0" fill="#dbe3e8"/>
+<polygon points="-150.7,89.0 -86.6,126.0 -105.7,137.0 -169.7,100.0" fill="#fff"/>
+<polygon points="-169.7,126.0 -105.7,163.0 -105.7,159.0 -169.7,122.0" fill="#f0a020"/>
+<polygon points="-164.5,120.0 -151.6,127.5 -151.6,117.5 -164.5,110.0" fill="#2f4a63"/>
+<polygon points="-145.5,131.0 -132.5,138.5 -132.5,128.5 -145.5,121.0" fill="#2f4a63"/>
+<polygon points="-126.4,142.0 -113.4,149.5 -113.4,139.5 -126.4,132.0" fill="#2f4a63"/>
+<polygon points="-103.1,168.5 -39.0,205.5 -39.0,175.5 -103.1,138.5" fill="#fff"/>
+<polygon points="-19.9,194.5 -39.0,205.5 -39.0,175.5 -19.9,164.5" fill="#dbe3e8"/>
+<polygon points="-84.0,127.5 -19.9,164.5 -39.0,175.5 -103.1,138.5" fill="#fff"/>
+<polygon points="-103.1,164.5 -39.0,201.5 -39.0,197.5 -103.1,160.5" fill="#f0a020"/>
+<polygon points="-97.9,158.5 -84.9,166.0 -84.9,156.0 -97.9,148.5" fill="#2f4a63"/>
+<polygon points="-78.8,169.5 -65.8,177.0 -65.8,167.0 -78.8,159.5" fill="#2f4a63"/>
+<polygon points="-59.8,180.5 -46.8,188.0 -46.8,178.0 -59.8,170.5" fill="#2f4a63"/>
+<polygon points="-36.4,207.0 27.7,244.0 27.7,214.0 -36.4,177.0" fill="#fff"/>
+<polygon points="46.8,233.0 27.7,244.0 27.7,214.0 46.8,203.0" fill="#dbe3e8"/>
+<polygon points="-17.3,166.0 46.8,203.0 27.7,214.0 -36.4,177.0" fill="#fff"/>
+<polygon points="-36.4,203.0 27.7,240.0 27.7,236.0 -36.4,199.0" fill="#f0a020"/>
+<polygon points="-31.2,197.0 -18.2,204.5 -18.2,194.5 -31.2,187.0" fill="#2f4a63"/>
+<polygon points="-12.1,208.0 0.9,215.5 0.9,205.5 -12.1,198.0" fill="#2f4a63"/>
+<polygon points="6.9,219.0 19.9,226.5 19.9,216.5 6.9,209.0" fill="#2f4a63"/>
+<polygon points="44.2,221.5 30.3,229.5 30.3,217.5 44.2,209.5" fill="#2c343c"/>
+<polyline points="-211.3,152.0 -211.3,126.0" stroke="#8a7462" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-211.3" cy="112.4" r="17" fill="#8fbb95"/><circle cx="-215.6" cy="108.2" r="11.6" fill="#a9cdac"/>
+<polyline points="-12.1,269.0 -12.1,243.0" stroke="#8a7462" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-12.1" cy="229.4" r="17" fill="#8fbb95"/><circle cx="-16.4" cy="225.2" r="11.6" fill="#a9cdac"/>
+</svg>

@@ -7,15 +7,16 @@
   <meta charset="UTF-8">
   <title>PlanKubik engineering office</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Design of electrical and communication systems in Berlin">
+  <meta name="description" content="Engineering office for electrical and communication systems in Berlin. Design in all work phases, plus studies for EV charging and solar power.">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="../bilder/logo.png">
-  <link rel="stylesheet" href="../style.css?v=15"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="../style.css?v=17"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
   <script src="../hell-dunkel.js"></script>
+  <script src="../einstellungen.js"></script>
   <script src="../menue.js" defer></script>
   <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
   <meta property="og:title" content="PlanKubik, engineering office in Berlin (draft)">
-  <meta property="og:description" content="We design power and data networks for your building.">
+  <meta property="og:description" content="Engineering office for electrical and communication systems in Berlin. Design in all work phases, plus studies for EV charging and solar power.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ibpk-berlin.de/en/">
   <meta property="og:image" content="https://ibpk-berlin.de/bilder/vorschau-en.jpg">
@@ -52,7 +53,7 @@
   <section id="start">
     <div>
       <h1>We design power and data networks for your building</h1>
-      <p>We are a building services engineering office in Berlin-Kreuzberg. We work for building owners, architects and lead design consultants.</p>
+      <p>We are an engineering office for electrical and communication systems in Berlin. We work for building owners, architects, lead design consultants and other engineering firms.</p>
       <a class="knopf" href="#kontakt">Discuss your project</a>
     </div>
     <!-- Als object statt img, damit die Animation in der Zeichnung laufen kann. Nach einer Änderung an haus.svg die Zahl in beiden Sprachen um 1 erhöhen. #en am Ende schaltet die Beschriftung auf Englisch. -->
@@ -68,7 +69,7 @@
         <h3>Electrical systems <small>Full design scope</small></h3>
         <ul>
           <li><b>Power supply</b> From the transformer to the charging station</li>
-          <li><b>On-site power</b> Solar panels, battery storage and backup power</li>
+          <li><b>On-site power</b> Solar panels, battery storage, backup power and UPS systems</li>
           <li><b>Lighting</b> Indoor, outdoor and emergency lighting</li>
           <li><b>Lightning protection and earthing</b> Protection for buildings and equipment</li>
         </ul>
@@ -85,23 +86,33 @@
       </article>
 
     </div>
+
+    <!-- PAKETE: einzeln buchbar. Der Absatz darunter nennt die Regel für Ladepunkte aus dem Gesetz GEIG. -->
+    <div id="pakete">
+      <h3>Also available as a single package</h3>
+      <ul class="spalten">
+        <li><b>EV charging check</b> We check how many charging points or cable routes your car park needs and whether your power supply is sufficient.</li>
+        <li><b>Solar study</b> We check what fits on your roof, what it costs and how much power it will generate.</li>
+        <li><b>Tender</b> We write the bill of quantities, evaluate the tenders and recommend a contractor.</li>
+      </ul>
+      <p>Since 1 January 2027, existing buildings in Germany that are not mainly residential and have more than 20 parking spaces need one charging point for every ten spaces, or prepared cable routes for half of the spaces. There are transition periods and exceptions, for example for small and medium-sized companies that mainly use their building themselves.</p>
+    </div>
   </section>
 
   <!-- ===== GEBÄUDE ===== -->
   <section id="gebaeude">
     <h2>Buildings we design for</h2>
-    <p>We focus on new and existing buildings where power and data have to work reliably.</p>
+    <p>We focus on buildings where power and data have to work reliably, especially existing ones.</p>
     <ul>
       <li>Railway stations</li>
+      <li>hospitals</li>
       <li>police buildings and prisons</li>
       <li>offices</li>
-      <li>schools and nurseries</li>
       <li>care homes</li>
-      <li>commercial buildings</li>
-      <li>industrial buildings</li>
+      <li>underground garages and car parks</li>
       <li>cultural and sports venues</li>
     </ul>
-    <p>Our engineers have already worked on railway stations, office buildings, care homes and buildings with high security requirements.</p>
+    <p>At other offices, our engineers have already worked on railway stations, a university hospital, office buildings, care homes and prisons. <a class="nur-mit-frueheren" href="projects.html">View previous projects</a></p>
   </section>
 
   <!-- ===== WAS UNS AUSMACHT ===== -->
@@ -126,7 +137,7 @@
   <!-- ===== ABLAUF: jeder Punkt auf der Leitung ist eine Leistungsphase ===== -->
   <section id="ablauf">
     <h2>How we work</h2>
-    <p>We support your project from the first idea to the finished building. In Germany, this means all nine work phases of the HOAI, the German fee schedule for architects and engineers. We cover cost groups 440 and 450 under DIN 276, the German standard for building costs.</p>
+    <p>We support your project from the first idea to the finished building. In Germany, this means all nine work phases of the HOAI, the German fee schedule for architects and engineers. You can also book individual phases only. We cover cost groups 440 and 450 under DIN 276, the German standard for building costs.</p>
     <ol>
       <li>
         <div class="phasen" aria-hidden="true"><b>1</b><b>2</b></div>
@@ -158,7 +169,7 @@
       <p class="muster">Sample project, entirely fictional</p>
       <h2>New systems for an old office building</h2>
       <p>An office building from the 1970s gets a new power supply and a new data network. The new main switchboard is installed first. The floors are then refurbished one by one, so that people can keep working in the building.</p>
-      <a class="knopf" href="projects.html">View project</a>
+      <a class="knopf" href="projects.html#musterprojekt">View all sample projects</a>
     </div>
   </section>
 
@@ -209,11 +220,19 @@
       </details>
       <details>
         <summary>What do your services cost?</summary>
-        <p>That depends on the size and complexity of your project and on the services you need. We agree the fee with you before we start.</p>
+        <p>That depends on the size and complexity of your project and on the services you need. We agree the fee with you before we start. Small packages such as the EV charging check have a fixed price.</p>
       </details>
       <details>
         <summary>What do you need for a first meeting?</summary>
         <p>The address, any existing plans and a rough idea of what you want to build. If something is missing, we will work it out together.</p>
+      </details>
+      <details>
+        <summary>Can we book individual work phases only?</summary>
+        <p>Yes. For example, you can book only the construction drawings or only the tender.</p>
+      </details>
+      <details>
+        <summary>Do you also work for other engineering firms?</summary>
+        <p>Yes. We take on parts of the design when you are short of people or time.</p>
       </details>
     </div>
   </section>
@@ -229,7 +248,7 @@
     </p>
     <div class="spalten">
       <p><small>Email</small> <a href="mailto:info@example.com">info@example.com</a></p>
-      <p><small>Address</small> Musterstraße 1<br>10999 Berlin, Germany</p>
+      <p><small>Address</small> Musterstraße 1<br>12345 Berlin, Germany</p>
     </div>
   </section>
 
