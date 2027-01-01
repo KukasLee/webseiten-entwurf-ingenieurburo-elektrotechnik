@@ -123,7 +123,7 @@ Im Abschnitt FRÜHERE PROJEKTE in `projekte.html` stehen vier Gruppen. Jedes Pro
 
 Zum Löschen entfernst du den ganzen Block, zum Ergänzen kopierst du einen. Der Satz ganz oben sagt, dass die Arbeit in einem anderen Büro war und nicht bei PlanKubik. Er muss stehen bleiben. Echte Namen, Orte und Bauherren nennen wir dort nicht, auch nicht in Bildtexten und Dateinamen.
 
-`&shy;` in langen Wörtern erlaubt einen Trennstrich, wenn das Wort am Handy nicht in die Zeile passt. Sonst sieht man es nicht.
+`&shy;` in langen Wörtern erlaubt einen Trennstrich, wenn das Wort am Handy nicht in die Zeile passt. Sonst sieht man es nicht. `&#8288;` macht das Gegenteil: Dort bricht die Zeile nie um.
 
 ### Ein Teamfoto einsetzen
 
@@ -149,7 +149,7 @@ Im Abschnitt KONTAKT steht die E-Mail **dreimal**: im Knopf „Projekt anfragen�
 
 ### Eine Farbe ändern
 
-Ganz oben in `style.css` steht zum Beispiel `--strom: #f0a020;`. Ändere nur den Wert hinter dem Doppelpunkt. Die Farbe ändert sich dann überall, nur im Haus nicht: Dessen Farben stehen in `bilder/haus.svg`. Farbwerte findest du, wenn du nach „Color Picker“ suchst.
+Ganz oben in `style.css` steht zum Beispiel `--strom: #f0a020;`. Ändere nur den Wert hinter dem Doppelpunkt. Die Farbe ändert sich dann überall, nur in den Zeichnungen und im Logo nicht: Deren Farben stehen in den Dateien im Ordner `bilder`, beim Haus in `bilder/haus.svg`. Farbwerte findest du, wenn du nach „Color Picker“ suchst.
 
 Die Wörter im Haus, zum Beispiel „Netzwerk“, sind gezeichnet und lassen sich nicht einfach umschreiben.
 

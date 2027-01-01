@@ -3,11 +3,13 @@
 // Die dunklen Farben stehen in style.css unter FARBEN. Die Datei lädt vor der Seite, damit nichts aufblitzt.
 const geraetDunkel = matchMedia('(prefers-color-scheme: dark)')
 let farbwahl = null // null = wie am Gerät, sonst 'hell' oder 'dunkel'
+let wirdGedruckt = false // auf Papier immer hell, sonst wäre die Schrift kaum lesbar
 
 // Der Browser merkt sich die Wahl. Ist das gesperrt, gilt sie nur bis zum nächsten Seitenwechsel.
 try { farbwahl = localStorage.getItem('farbwahl') } catch {}
 
 function istDunkel() {
+  if (wirdGedruckt) return false
   return farbwahl ? farbwahl === 'dunkel' : geraetDunkel.matches
 }
 
@@ -20,6 +22,8 @@ function farbenAnwenden() {
 
 farbenAnwenden()
 geraetDunkel.addEventListener('change', farbenAnwenden)
+addEventListener('beforeprint', () => { wirdGedruckt = true; farbenAnwenden() })
+addEventListener('afterprint', () => { wirdGedruckt = false; farbenAnwenden() })
 
 document.addEventListener('DOMContentLoaded', () => {
   farbenAnwenden()

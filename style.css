@@ -858,3 +858,12 @@ footer {
     transition: none !important;
   }
 }
+
+/* ===== DRUCKEN: dunkle Flächen mit drucken, sonst wäre die weiße Schrift darauf kaum zu sehen ===== */
+@media print {
+  .hinweis,
+  .knopf,
+  #kontakt {
+    print-color-adjust: exact;
+  }
+}
