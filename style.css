@@ -384,13 +384,17 @@ button:focus-visible {
 }
 
 /* ===== ABLAUF: eine Leitung mit neun Punkten ===== */
-#ablauf h2 {
+#ablauf h2,
+#team h2 {
   margin-bottom: 8px;
+}
+#ablauf ol,
+#team .spalten {
+  margin-top: 40px;
 }
 #ablauf ol {
   display: grid;
   grid-template-columns: 2fr 3fr 2fr 2fr;
-  margin-top: 40px;
 }
 #ablauf li p {
   padding-right: 28px;
