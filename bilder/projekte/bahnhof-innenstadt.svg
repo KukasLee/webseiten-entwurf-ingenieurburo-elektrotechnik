@@ -159,7 +159,7 @@
 <polygon points="-13.9,217.0 -0.9,224.5 -0.9,214.5 -13.9,207.0" fill="#2f4a63"/>
 <polygon points="5.2,228.0 18.2,235.5 18.2,225.5 5.2,218.0" fill="#2f4a63"/>
 <polygon points="42.4,230.5 28.6,238.5 28.6,226.5 42.4,218.5" fill="#2c343c"/>
-<circle cx="75.3" cy="176.5" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="75.3" cy="176.5" r="13" fill="#fbe6b4"/>
 <polyline points="75.3,240.5 75.3,176.5" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="75.3" cy="176.5" r="6" fill="#f0a020"/>
 <polyline points="-232.1,134.0 27.7,284.0" stroke="#f0a020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>

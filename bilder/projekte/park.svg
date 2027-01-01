@@ -26,10 +26,10 @@
 <circle cx="180.1" cy="113.6" r="23" fill="#8fbb95"/><circle cx="174.4" cy="107.8" r="15.6" fill="#a9cdac"/>
 <polyline points="110.8,162.0 110.8,136.0" stroke="#8a7462" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="110.8" cy="121.6" r="18" fill="#8fbb95"/><circle cx="106.3" cy="117.1" r="12.2" fill="#a9cdac"/>
-<circle cx="72.7" cy="20.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="72.7" cy="20.0" r="13" fill="#fbe6b4"/>
 <polyline points="72.7,82.0 72.7,20.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.7" cy="20.0" r="6" fill="#f0a020"/>
-<circle cx="24.2" cy="48.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="24.2" cy="48.0" r="13" fill="#fbe6b4"/>
 <polyline points="24.2,110.0 24.2,48.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="24.2" cy="48.0" r="6" fill="#f0a020"/>
 <polygon points="-94.4,74.5 -68.4,89.5 -68.4,82.5 -94.4,67.5" fill="#d9bfa9"/>
@@ -46,16 +46,16 @@
 <polygon points="109.1,167.0 135.1,182.0 132.5,183.5 106.5,168.5" fill="#e3cdbb"/>
 <polyline points="0.0,150.0 0.0,124.0" stroke="#8a7462" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="0.0" cy="106.4" r="22" fill="#8fbb95"/><circle cx="-5.5" cy="100.9" r="15.0" fill="#a9cdac"/>
-<circle cx="-126.4" cy="41.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="-126.4" cy="41.0" r="13" fill="#fbe6b4"/>
 <polyline points="-126.4,103.0 -126.4,41.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="-126.4" cy="41.0" r="6" fill="#f0a020"/>
-<circle cx="-79.7" cy="68.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="-79.7" cy="68.0" r="13" fill="#fbe6b4"/>
 <polyline points="-79.7,130.0 -79.7,68.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="-79.7" cy="68.0" r="6" fill="#f0a020"/>
-<circle cx="34.6" cy="134.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="34.6" cy="134.0" r="13" fill="#fbe6b4"/>
 <polyline points="34.6,196.0 34.6,134.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="34.6" cy="134.0" r="6" fill="#f0a020"/>
-<circle cx="83.1" cy="162.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="83.1" cy="162.0" r="13" fill="#fbe6b4"/>
 <polyline points="83.1,224.0 83.1,162.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="83.1" cy="162.0" r="6" fill="#f0a020"/>
 <polyline points="-166.3,130.0 -166.3,104.0" stroke="#8a7462" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -82,10 +82,10 @@
 <polygon points="37.2,201.5 63.2,216.5 63.2,207.5 37.2,192.5" fill="#d9bfa9"/>
 <polygon points="65.8,215.0 63.2,216.5 63.2,207.5 65.8,206.0" fill="#c4a88f"/>
 <polygon points="39.8,191.0 65.8,206.0 63.2,207.5 37.2,192.5" fill="#e3cdbb"/>
-<circle cx="-126.4" cy="135.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="-126.4" cy="135.0" r="13" fill="#fbe6b4"/>
 <polyline points="-126.4,197.0 -126.4,135.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="-126.4" cy="135.0" r="6" fill="#f0a020"/>
-<circle cx="-81.4" cy="161.0" r="15" fill="#ffd98a" opacity=".55"/>
+<circle cx="-81.4" cy="161.0" r="13" fill="#fbe6b4"/>
 <polyline points="-81.4,223.0 -81.4,161.0" stroke="#2c343c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="-81.4" cy="161.0" r="6" fill="#f0a020"/>
 </svg>
