@@ -20,7 +20,18 @@
   --linie: #c3ced6;
   --strom: #f0a020;
   --daten: #1689b0;
+  --dunkel: #2c343c; /* dunkle Flächen, bleiben auch im Dunkelmodus dunkel */
+  --auf-dunkel: #ffffff; /* Schrift auf dunklen Flächen */
   color-scheme: light;
+}
+/* Dunkelmodus: dieselben Farben noch einmal, hell-dunkel.js schaltet um */
+.dunkel {
+  --hell: #1d242a;
+  --weiss: #14191d;
+  --text: #e9eef1;
+  --linie: #46525c;
+  --daten: #3aa9cf;
+  color-scheme: dark;
 }
 
 /* ===== GRUNDLAGEN ===== */
@@ -106,8 +117,8 @@ footer {
 /* ===== HINWEIS UND MENÜ ===== */
 .hinweis {
   padding: 6px 20px;
-  background: var(--text);
-  color: var(--weiss);
+  background: var(--dunkel);
+  color: var(--auf-dunkel);
   text-align: center;
   font-size: 15px;
 }
@@ -165,6 +176,40 @@ nav a[aria-current] {
 .sprache:hover {
   text-decoration: underline;
 }
+/* Hell oder dunkel: Mond, im Dunkelmodus Sonne. Beide sind hier gezeichnet, es gibt kein Bild dazu. */
+.farbwechsel {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.farbwechsel::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  box-shadow: inset 6px -4px 0 1px;
+}
+.dunkel .farbwechsel::before {
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+  /* die acht Strahlen */
+  box-shadow:
+    0 -10px 0 -3.5px,
+    0 10px 0 -3.5px,
+    -10px 0 0 -3.5px,
+    10px 0 0 -3.5px,
+    -7px -7px 0 -3.5px,
+    7px -7px 0 -3.5px,
+    -7px 7px 0 -3.5px,
+    7px 7px 0 -3.5px;
+}
 /* Knöpfe zum Öffnen und Schließen, nur am Handy sichtbar */
 .auf,
 .zu {
@@ -211,6 +256,7 @@ button:focus-visible {
   width: 100%;
   aspect-ratio: 620 / 790;
   max-height: min(640px, 85vh); /* passt immer ganz auf den Bildschirm */
+  color-scheme: light; /* sonst bekommt die Zeichnung im Dunkelmodus einen weißen Kasten */
 }
 .knopf {
   display: inline-block;
@@ -361,6 +407,9 @@ button:focus-visible {
 .projekt h2 {
   margin-bottom: 16px;
 }
+.dunkel .projekt img {
+  filter: brightness(0.9); /* blendet im Dunkelmodus nicht so */
+}
 .projekt .knopf {
   margin-top: 28px;
 }
@@ -369,6 +418,7 @@ button:focus-visible {
   margin-bottom: 16px;
   padding: 2px 12px;
   background: var(--strom);
+  color: var(--dunkel);
   font-weight: 600;
 }
 dl {
@@ -399,15 +449,15 @@ dt {
   margin-bottom: 8px;
 }
 .weiter {
-  background: var(--text);
-  color: var(--weiss);
+  background: var(--dunkel);
+  color: var(--auf-dunkel);
 }
 .weiter .knopf {
   background: var(--strom);
-  color: var(--text);
+  color: var(--dunkel);
 }
 .weiter .knopf:hover {
-  background: var(--weiss);
+  background: var(--auf-dunkel);
 }
 
 /* ===== TEAM ===== */
@@ -505,12 +555,13 @@ details p {
 }
 mark {
   background: #ffe08a; /* gelb: muss noch ausgefüllt werden */
+  color: var(--dunkel);
 }
 
 /* ===== KONTAKT UND FUSSZEILE ===== */
 #kontakt {
-  background: var(--text);
-  color: var(--weiss);
+  background: var(--dunkel);
+  color: var(--auf-dunkel);
 }
 #kontakt h2 {
   margin-bottom: 8px;
@@ -523,16 +574,16 @@ mark {
 }
 #kontakt .knopf {
   background: var(--strom);
-  color: var(--text);
+  color: var(--dunkel);
 }
 #kontakt .telefon {
   background: none;
   box-shadow: inset 0 0 0 2px;
-  color: var(--weiss);
+  color: var(--auf-dunkel);
 }
 #kontakt .knopf:hover {
-  background: var(--weiss);
-  color: var(--text);
+  background: var(--auf-dunkel);
+  color: var(--dunkel);
 }
 #kontakt .spalten {
   margin-top: 36px;
@@ -542,7 +593,7 @@ mark {
 #kontakt small {
   display: block;
   margin-bottom: 4px;
-  color: var(--linie);
+  opacity: 0.8;
 }
 footer {
   display: flex;
@@ -578,8 +629,14 @@ footer {
     padding-right: 0;
   }
 }
-/* Nur Tablet: drei Punkte passen nebeneinander */
+/* Nur Tablet: Menü rückt zusammen, drei Punkte passen nebeneinander */
 @media (min-width: 761px) and (max-width: 1000px) {
+  header {
+    column-gap: 16px;
+  }
+  nav {
+    gap: 20px;
+  }
   .spalten {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     column-gap: 28px;
@@ -670,7 +727,7 @@ footer {
       display: block;
     }
     .auf {
-      order: 1; /* die drei Striche stehen ganz rechts, nach der Sprache */
+      order: 1; /* die drei Striche stehen ganz rechts */
     }
     header {
       gap: 8px;

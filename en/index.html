@@ -10,7 +10,8 @@
   <meta name="description" content="Design of electrical and communication systems in Berlin">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="../bilder/logo.png">
-  <link rel="stylesheet" href="../style.css?v=14"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="../style.css?v=15"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <script src="../hell-dunkel.js"></script>
   <script src="../menue.js" defer></script>
   <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
   <meta property="og:title" content="PlanKubik, engineering office in Berlin (draft)">
@@ -42,6 +43,7 @@
       <a href="#kontakt">Contact</a>
     </nav>
     <a class="sprache" href="../index.html" lang="de" hreflang="de" title="Deutsch">DE</a>
+    <button type="button" class="farbwechsel" aria-label="Dark mode" title="Dark mode"></button>
   </header>
 
   <main>
@@ -54,7 +56,7 @@
       <a class="knopf" href="#kontakt">Discuss your project</a>
     </div>
     <!-- Als object statt img, damit die Animation in der Zeichnung laufen kann. Nach einer Änderung an haus.svg die Zahl in beiden Sprachen um 1 erhöhen. #en am Ende schaltet die Beschriftung auf Englisch. -->
-    <object id="haus" tabindex="-1" type="image/svg+xml" data="../bilder/haus.svg?v=4#en" role="img" aria-label="Building on four levels: solar panels on the roof, then workstations, network, and a switchboard and charging station in the basement, connected by power and data lines"></object>
+    <object id="haus" tabindex="-1" type="image/svg+xml" data="../bilder/haus.svg?v=5#en" role="img" aria-label="Building on four levels: solar panels on the roof, then workstations, network, and a switchboard and charging station in the basement, connected by power and data lines"></object>
   </section>
 
   <!-- ===== LEISTUNGEN: Reihenfolge wie in der DIN 276. strom und daten bestimmen die Farbe der Leitung. ===== -->

@@ -36,6 +36,10 @@
   #en:target { display: inline }
   #en:target ~ #de { display: none }
 
+  /* Dunkelmodus: helle Schrift, etwas ruhigere Flächen. hell-dunkel.js setzt die Klasse. */
+  .dunkel #de path, .dunkel #en path { fill: #e9eef1 }
+  .dunkel [fill="#fff"] { fill: #dde5ea }
+
   .warten * { animation-play-state: paused !important }
 </style>
 

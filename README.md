@@ -18,6 +18,7 @@ datenschutz.html            Datenschutz
 404.html                    Erscheint, wenn es eine Adresse nicht gibt
 style.css                   Aussehen beider Sprachen: Farben, Schriftgrößen, Abstände
 menue.js                    Klappmenü am Handy, für beide Sprachen
+hell-dunkel.js              Knopf für den Dunkelmodus (Mond und Sonne)
 
 bilder/haus.svg             Zeichnung mit dem fließenden Strom
 bilder/musterprojekt.svg    Zeichnung vom Musterprojekt
@@ -80,7 +81,7 @@ Jede Sprache hat eigene Texte. **Änderst du etwas auf Deutsch, ändere es auch 
 | Menü und Hinweis ganz oben | `index.html` **und** `projekte.html` | MENÜ |
 | Text beim Verschicken des Links | `index.html` **und** `projekte.html` | KOPF, Zeilen mit `og:` |
 | Rechtliche Angaben | `impressum.html` und `datenschutz.html` | gelbe Stellen mit `<mark>` |
-| Farben der Website | `style.css` | FARBEN |
+| Farben der Website, hell und dunkel | `style.css` | FARBEN |
 | Farben und Animation vom Haus | `bilder/haus.svg` | ganz oben, dort erklärt |
 
 ## Beispiele
@@ -136,7 +137,16 @@ Ganz oben in `style.css` steht zum Beispiel `--strom: #f0a020;`. Ändere nur den
 
 Die Wörter im Haus, zum Beispiel „Netzwerk“, sind gezeichnet und lassen sich nicht einfach umschreiben.
 
+Darunter stehen bei `.dunkel` die Farben für den Dunkelmodus. Was dort nicht steht, ist in beiden gleich, zum Beispiel das Orange. Sieh dir nach jeder Änderung beide Ansichten an.
+
 **Danach wichtig:** Erhöhe in allen sieben HTML-Dateien, auch in den beiden im Ordner `en`, die Zahl hinter `style.css?v=` um 1. Bei `bilder/haus.svg` machst du dasselbe hinter `haus.svg?v=` in beiden `index.html`. Sonst zeigen Handys noch die alte Fassung.
+
+### Den Dunkelmodus wieder entfernen
+
+1. Lösche in allen sieben HTML-Dateien die Zeile mit `hell-dunkel.js`.
+2. Lösche in `index.html`, `projekte.html` und den beiden englischen Dateien die Zeile mit `class="farbwechsel"`.
+
+Die Website ist dann immer hell. Der Rest darf stehen bleiben, er stört nicht.
 
 ### Das Vorschaubild ändern
 
