@@ -18,12 +18,9 @@ datenschutz.html            Datenschutz
 404.html                    Erscheint, wenn es eine Adresse nicht gibt
 style.css                   Aussehen beider Sprachen: Farben, Schriftgrößen, Abstände
 menue.js                    Klappmenü am Handy, für beide Sprachen
-einstellungen.js            Frühere Projekte ein- oder ausblenden
 hell-dunkel.js              Knopf für den Dunkelmodus (Mond und Sonne)
 
 bilder/haus.svg             Zeichnung mit dem fließenden Strom
-bilder/musterprojekt.svg    Zeichnung vom ersten Musterprojekt
-bilder/musterprojekt-….svg  Zeichnungen der beiden anderen Musterprojekte
 bilder/projekte/            Zeichnungen der früheren Projekte, für beide Sprachen
 bilder/vorschau.jpg         Bild, das beim Verschicken des Links erscheint
 bilder/vorschau-en.jpg      Dasselbe auf Englisch
@@ -70,15 +67,12 @@ Jede Sprache hat eigene Texte. **Änderst du etwas auf Deutsch, ändere es auch 
 | Ich möchte ändern | Datei | Abschnitt |
 |---|---|---|
 | Große Überschrift und Einleitung | `index.html` | START |
-| Leistungen und ihre Erklärungen | `index.html` | LEISTUNGEN |
-| Einzelne Pakete und Regel für Ladepunkte | `index.html` | LEISTUNGEN, darin PAKETE |
+| Leistungen, einzelne Pakete und ihre Erklärungen | `index.html` | LEISTUNGEN |
 | Gebäudearten und bisherige Erfahrung | `index.html` | GEBÄUDE |
 | Unsere Stärken | `index.html` | WAS UNS AUSMACHT |
 | Leistungsphasen | `index.html` | ABLAUF |
-| Kurzer Text zum Projekt | `index.html` | PROJEKT |
-| Frühere Projekte | `projekte.html` | FRÜHERE PROJEKTE |
-| Frühere Projekte ein- oder ausblenden | `einstellungen.js` | EINSTELLUNG |
-| Die drei Musterprojekte | `projekte.html` | MUSTERPROJEKTE |
+| Das eine Projekt auf der Startseite | `index.html` | PROJEKT |
+| Alle früheren Projekte | `projekte.html` | FRÜHERE PROJEKTE |
 | Namen und Fotos | `index.html` | TEAM |
 | Abschnitt für neue Mitarbeiter | `index.html` | MITARBEITEN |
 | Häufige Fragen | `index.html` | FRAGEN |
@@ -111,12 +105,6 @@ Kopiere alles von `<details>` bis `</details>` und füge es darunter ein:
 </details>
 ```
 
-### Frühere Projekte ein- oder ausblenden
-
-In `einstellungen.js` steht `const fruehereProjekteZeigen = true`. Schreibe `false` statt `true`, dann verschwinden sie auf Deutsch und Englisch, zusammen mit den Links auf den Startseiten. Die Einleitung der Projektseite ändert sich mit.
-
-Die Texte stehen dann trotzdem noch im Code und sind dort lesbar. Darf etwas gar nicht genannt werden, lösche es ganz.
-
 ### Ein früheres Projekt ergänzen oder löschen
 
 Im Abschnitt FRÜHERE PROJEKTE in `projekte.html` stehen vier Gruppen. Jedes Projekt ist ein Block von `<article>` bis `</article>`:
@@ -124,7 +112,7 @@ Im Abschnitt FRÜHERE PROJEKTE in `projekte.html` stehen vier Gruppen. Jedes Pro
 ```html
 <article>
   <img src="bilder/projekte/bahnhof-umland.svg" width="550" height="475" alt="Was auf dem Bild zu sehen ist">
-  <h4>Name des Projekts</h4>
+  <h3>Name des Projekts</h3>
   <p>Was gemacht wurde</p>
   <p><small>Aufgabe, Leistungsphasen, Jahre</small></p>
 </article>
@@ -133,10 +121,6 @@ Im Abschnitt FRÜHERE PROJEKTE in `projekte.html` stehen vier Gruppen. Jedes Pro
 Zum Löschen entfernst du den ganzen Block, zum Ergänzen kopierst du einen. Der Satz ganz oben sagt, dass die Arbeit in einem anderen Büro war und nicht bei PlanKubik. Er muss stehen bleiben. Echte Namen, Orte und Bauherren nennen wir dort nicht, auch nicht in Bildtexten und Dateinamen.
 
 `&shy;` in langen Wörtern erlaubt einen Trennstrich, wenn das Wort am Handy nicht in die Zeile passt. Sonst sieht man es nicht.
-
-### Ein eigenes Projekt ergänzen
-
-Kopiere im Abschnitt MUSTERPROJEKTE alles von `<article>` bis `</article>` und füge es darunter ein. Lösche in der Kopie die Zeile mit „Musterprojekt, frei erfunden“.
 
 ### Ein Teamfoto einsetzen
 
@@ -205,10 +189,9 @@ Alles immer in beiden Sprachen:
 
 - [ ] Impressum und Datenschutz ausfüllen und prüfen lassen. Im Impressum den Abschnitt „Hinweis“ löschen, dort steht noch, dass es nur eine Idee ist
 - [ ] Team und Kontakt ausfüllen
-- [ ] Musterprojekte ersetzen oder löschen, auf der Startseite und der Projektseite
 - [ ] Abschnitt MITARBEITEN: echte Stellen eintragen oder den Abschnitt löschen
 - [ ] Beim früheren Büro und den Auftraggebern klären, welche früheren Projekte genannt werden dürfen
-- [ ] Regel für Ladepunkte im Abschnitt PAKETE prüfen, das Gesetz dazu heißt GEIG
+- [ ] Regel für Ladepunkte im Abschnitt FRAGEN prüfen, das Gesetz dazu heißt GEIG
 - [ ] Leistungen, Stärken und Antworten auf die Fragen fachlich prüfen, auch das Englisch
 - [ ] Hinweis ganz oben und „(Entwurf)“ oder „(draft)“ in den `og:`-Zeilen löschen
 - [ ] Link zu Flora Falls löschen

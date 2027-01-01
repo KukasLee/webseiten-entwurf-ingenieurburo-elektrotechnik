@@ -10,9 +10,8 @@
   <meta name="description" content="Engineering office for electrical and communication systems in Berlin. Design in all work phases, plus studies for EV charging and solar power.">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="../bilder/logo.png">
-  <link rel="stylesheet" href="../style.css?v=17"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="../style.css?v=18"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
   <script src="../hell-dunkel.js"></script>
-  <script src="../einstellungen.js"></script>
   <script src="../menue.js" defer></script>
   <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
   <meta property="og:title" content="PlanKubik, engineering office in Berlin (draft)">
@@ -53,7 +52,7 @@
   <section id="start">
     <div>
       <h1>We design power and data networks for your building</h1>
-      <p>We are an engineering office for electrical and communication systems in Berlin. We work for building owners, architects, lead design consultants and other engineering firms.</p>
+      <p>We are an engineering office for electrical and communication systems in Berlin. We work for building owners, architects and lead design consultants.</p>
       <a class="knopf" href="#kontakt">Discuss your project</a>
     </div>
     <!-- Als object statt img, damit die Animation in der Zeichnung laufen kann. Nach einer Änderung an haus.svg die Zahl in beiden Sprachen um 1 erhöhen. #en am Ende schaltet die Beschriftung auf Englisch. -->
@@ -85,34 +84,33 @@
         </ul>
       </article>
 
-    </div>
+      <!-- am Computer über die ganze Breite, die Punkte nebeneinander -->
+      <article class="pakete">
+        <h3>Single packages <small>For smaller projects too</small></h3>
+        <ul>
+          <li><b>EV charging check</b> What your car park needs now</li>
+          <li><b>Solar study</b> What a system will deliver and cost</li>
+          <li><b>Tender</b> From the bill of quantities to the contract award</li>
+        </ul>
+      </article>
 
-    <!-- PAKETE: einzeln buchbar. Der Absatz darunter nennt die Regel für Ladepunkte aus dem Gesetz GEIG. -->
-    <div id="pakete">
-      <h3>Also available as a single package</h3>
-      <ul class="spalten">
-        <li><b>EV charging check</b> We check how many charging points or cable routes your car park needs and whether your power supply is sufficient.</li>
-        <li><b>Solar study</b> We check what fits on your roof, what it costs and how much power it will generate.</li>
-        <li><b>Tender</b> We write the bill of quantities, evaluate the tenders and recommend a contractor.</li>
-      </ul>
-      <p>Since 1 January 2027, existing buildings in Germany that are not mainly residential and have more than 20 parking spaces need one charging point for every ten spaces, or prepared cable routes for half of the spaces. There are transition periods and exceptions, for example for small and medium-sized companies that mainly use their building themselves.</p>
     </div>
   </section>
 
   <!-- ===== GEBÄUDE ===== -->
   <section id="gebaeude">
     <h2>Buildings we design for</h2>
-    <p>We focus on buildings where power and data have to work reliably, especially existing ones.</p>
+    <p>We focus on existing buildings where power and data have to work reliably.</p>
     <ul>
       <li>Railway stations</li>
       <li>hospitals</li>
       <li>police buildings and prisons</li>
       <li>offices</li>
       <li>care homes</li>
-      <li>underground garages and car parks</li>
+      <li>underground car parks</li>
       <li>cultural and sports venues</li>
     </ul>
-    <p>At other offices, our engineers have already worked on railway stations, a university hospital, office buildings, care homes and prisons. <a class="nur-mit-frueheren" href="projects.html">View previous projects</a></p>
+    <p>Our engineers have already worked on buildings like these at other offices.</p>
   </section>
 
   <!-- ===== WAS UNS AUSMACHT ===== -->
@@ -137,7 +135,7 @@
   <!-- ===== ABLAUF: jeder Punkt auf der Leitung ist eine Leistungsphase ===== -->
   <section id="ablauf">
     <h2>How we work</h2>
-    <p>We support your project from the first idea to the finished building. In Germany, this means all nine work phases of the HOAI, the German fee schedule for architects and engineers. You can also book individual phases only. We cover cost groups 440 and 450 under DIN 276, the German standard for building costs.</p>
+    <p>We support your project through all nine work phases of the HOAI, the German fee schedule for architects and engineers, or take on individual phases only. We cover cost groups 440 and 450 under DIN 276, the German standard for building costs.</p>
     <ol>
       <li>
         <div class="phasen" aria-hidden="true"><b>1</b><b>2</b></div>
@@ -162,14 +160,14 @@
     </ol>
   </section>
 
-  <!-- ===== PROJEKT: kurzer Anreißer, die ganze Geschichte steht in projects.html. Frei erfunden, vor dem Start ersetzen. ===== -->
+  <!-- ===== PROJEKT: ein früheres Projekt mit Bild, alle anderen stehen in projects.html. Keine echten Namen nennen. ===== -->
   <section class="projekt">
-    <img src="../bilder/musterprojekt.svg" width="640" height="560" alt="Drawing of an office building with solar panels on the roof and two charging stations">
+    <img src="../bilder/projekte/bahnhof-innenstadt.svg" width="640" height="553" alt="Drawing of a railway station with two platforms and a train">
     <div>
-      <p class="muster">Sample project, entirely fictional</p>
-      <h2>New systems for an old office building</h2>
-      <p>An office building from the 1970s gets a new power supply and a new data network. The new main switchboard is installed first. The floors are then refurbished one by one, so that people can keep working in the building.</p>
-      <a class="knopf" href="projects.html#musterprojekt">View all sample projects</a>
+      <p class="schild">Previous project</p>
+      <h2>Modernising a city centre railway station</h2>
+      <p>At another office, one of our engineers led the design of the electrical and communication systems, from the initial concept to design development.</p>
+      <a class="knopf" href="projects.html">View all previous projects</a>
     </div>
   </section>
 
@@ -195,11 +193,11 @@
     </div>
   </section>
 
-  <!-- ===== MITARBEITEN: sobald es echte Stellen gibt, die Zeile mit "muster" löschen ===== -->
+  <!-- ===== MITARBEITEN: sobald es echte Stellen gibt, die Zeile mit "schild" löschen ===== -->
   <section id="mitarbeiten">
     <h2>Would you like to join our team?</h2>
     <div>
-      <p class="muster">Example, no open positions yet</p>
+      <p class="schild">Example, no open positions yet</p>
       <p>We are looking for people who design electrical or communication systems, whether you have years of experience or are just starting out. You will support projects from the initial concept to final acceptance and work directly with the three of us.</p>
       <p>A short email is enough. You do not need a cover letter.</p>
       <a class="knopf" href="mailto:info@example.com?subject=Application">Write to us</a>
@@ -223,12 +221,12 @@
         <p>That depends on the size and complexity of your project and on the services you need. We agree the fee with you before we start. Small packages such as the EV charging check have a fixed price.</p>
       </details>
       <details>
-        <summary>What do you need for a first meeting?</summary>
-        <p>The address, any existing plans and a rough idea of what you want to build. If something is missing, we will work it out together.</p>
+        <summary>Does our car park need charging points?</summary>
+        <p>Often, yes. Since 1 January 2027, existing buildings in Germany that are not mainly residential and have more than 20 parking spaces need one charging point for every ten spaces, or prepared cable routes for half of the spaces. There are transition periods and exceptions. Our EV charging check shows what applies to your building.</p>
       </details>
       <details>
-        <summary>Can we book individual work phases only?</summary>
-        <p>Yes. For example, you can book only the construction drawings or only the tender.</p>
+        <summary>What do you need for a first meeting?</summary>
+        <p>The address, any existing plans and a rough idea of what you want to build. If something is missing, we will work it out together.</p>
       </details>
       <details>
         <summary>Do you also work for other engineering firms?</summary>

@@ -10,9 +10,8 @@
   <meta name="description" content="Ingenieurbüro für Elektro- und Fernmeldetechnik in Berlin. Planung in allen Leistungsphasen, dazu Studien für Ladestationen und Photovoltaik.">
   <meta name="robots" content="noindex"> <!-- Google soll die Seite noch nicht zeigen. Zum Start diese Zeile löschen. -->
   <link rel="icon" href="bilder/logo.png">
-  <link rel="stylesheet" href="style.css?v=17"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
+  <link rel="stylesheet" href="style.css?v=18"> <!-- Nach jeder Änderung an style.css die Zahl in allen HTML-Dateien um 1 erhöhen, sonst zeigen Handys noch das alte Design -->
   <script src="hell-dunkel.js"></script>
-  <script src="einstellungen.js"></script>
   <script src="menue.js" defer></script>
   <!-- Vorschau, wenn jemand den Link verschickt, zum Beispiel per WhatsApp. Hier müssen ganze Adressen mit https stehen. -->
   <meta property="og:title" content="PlanKubik, Ingenieurbüro in Berlin (Entwurf)">
@@ -53,7 +52,7 @@
   <section id="start">
     <div>
       <h1>Wir planen Strom und Datennetze für Ihr Gebäude</h1>
-      <p>Wir sind ein Ingenieurbüro für Elektro- und Fernmeldetechnik in Berlin und arbeiten für Bauherren, Architekturbüros, Generalplaner und andere Ingenieurbüros.</p>
+      <p>Wir sind ein Ingenieurbüro für Elektro- und Fernmeldetechnik in Berlin und arbeiten für Bauherren, Architekturbüros und Generalplaner.</p>
       <a class="knopf" href="#kontakt">Projekt besprechen</a>
     </div>
     <!-- Als object statt img, damit die Animation in der Zeichnung laufen kann. Nach einer Änderung an haus.svg die Zahl in beiden Sprachen um 1 erhöhen. -->
@@ -85,34 +84,33 @@
         </ul>
       </article>
 
-    </div>
+      <!-- am Computer über die ganze Breite, die Punkte nebeneinander -->
+      <article class="pakete">
+        <h3>Einzelne Pakete <small>Auch für kleine Aufträge</small></h3>
+        <ul>
+          <li><b>Ladecheck</b> Was Ihr Parkplatz jetzt braucht</li>
+          <li><b>Photovoltaik-Studie</b> Was eine Anlage bringt und kostet</li>
+          <li><b>Ausschreibung</b> Vom Leistungsverzeichnis bis zur Vergabe</li>
+        </ul>
+      </article>
 
-    <!-- PAKETE: einzeln buchbar. Der Absatz darunter nennt die Regel für Ladepunkte aus dem Gesetz GEIG. -->
-    <div id="pakete">
-      <h3>Auch als einzelnes Paket</h3>
-      <ul class="spalten">
-        <li><b>Ladecheck</b> Wir prüfen, wie viele Ladepunkte oder Leitungswege Ihr Parkplatz braucht und ob der Stromanschluss reicht.</li>
-        <li><b>Studie für Photovoltaik</b> Wir prüfen, was auf Ihr Dach passt, was es kostet und wie viel Strom es bringt.</li>
-        <li><b>Ausschreibung</b> Wir schreiben das Leistungsverzeichnis, prüfen die Angebote und schlagen eine Firma vor.</li>
-      </ul>
-      <p>Seit dem 1. Januar 2027 brauchen bestehende Gebäude mit mehr als 20 Stellplätzen, die nicht überwiegend zum Wohnen dienen, einen Ladepunkt je zehn Stellplätze oder vorbereitete Leitungswege für die Hälfte der Plätze. Es gibt Übergangsfristen und Ausnahmen, zum Beispiel für kleine und mittlere Unternehmen, die ihr Gebäude überwiegend selbst nutzen.</p>
     </div>
   </section>
 
   <!-- ===== GEBÄUDE ===== -->
   <section id="gebaeude">
     <h2>Wofür wir planen</h2>
-    <p>Unser Schwerpunkt sind Gebäude, in denen Strom und Daten zuverlässig laufen müssen, vor allem im Bestand.</p>
+    <p>Unser Schwerpunkt sind bestehende Gebäude, in denen Strom und Daten zuverlässig laufen müssen.</p>
     <ul>
       <li>Bahnhöfe</li>
       <li>Kliniken</li>
       <li>Polizei- und Justizbauten</li>
       <li>Bürogebäude</li>
       <li>Pflegeheime</li>
-      <li>Tiefgaragen und Parkplätze</li>
+      <li>Tiefgaragen</li>
       <li>Kultur und Sport</li>
     </ul>
-    <p>Unsere Ingenieure haben in anderen Büros schon für Bahnhöfe, eine Universitätsklinik, Bürogebäude, Pflegeheime und den Justizvollzug geplant. <a class="nur-mit-frueheren" href="projekte.html">Frühere Projekte ansehen</a></p>
+    <p>An solchen Gebäuden haben unsere Ingenieure schon in anderen Büros gearbeitet.</p>
   </section>
 
   <!-- ===== WAS UNS AUSMACHT ===== -->
@@ -137,7 +135,7 @@
   <!-- ===== ABLAUF: jeder Punkt auf der Leitung ist eine Leistungsphase ===== -->
   <section id="ablauf">
     <h2>So arbeiten wir</h2>
-    <p>Wir begleiten Ihr Projekt in allen neun Leistungsphasen der HOAI. Sie können auch nur einzelne Phasen beauftragen.</p>
+    <p>Wir begleiten Ihr Projekt durch alle neun Leistungsphasen der HOAI oder übernehmen nur einzelne davon.</p>
     <ol>
       <li>
         <div class="phasen" aria-hidden="true"><b>1</b><b>2</b></div>
@@ -162,14 +160,14 @@
     </ol>
   </section>
 
-  <!-- ===== PROJEKT: kurzer Anreißer, die ganze Geschichte steht in projekte.html. Frei erfunden, vor dem Start ersetzen. ===== -->
+  <!-- ===== PROJEKT: ein früheres Projekt mit Bild, alle anderen stehen in projekte.html. Keine echten Namen nennen. ===== -->
   <section class="projekt">
-    <img src="bilder/musterprojekt.svg" width="640" height="560" alt="Zeichnung eines Bürohauses mit Photovoltaik auf dem Dach und zwei Ladestationen">
+    <img src="bilder/projekte/bahnhof-innenstadt.svg" width="640" height="553" alt="Zeichnung eines Bahnhofs mit zwei Bahnsteigen und einem Zug">
     <div>
-      <p class="muster">Musterprojekt, frei erfunden</p>
-      <h2>Neue Technik für ein altes Bürohaus</h2>
-      <p>Ein Bürohaus aus den 1970er-Jahren bekommt eine neue Stromversorgung und ein neues Datennetz. Zuerst wird die neue Hauptverteilung aufgebaut. Dann werden die Etagen nacheinander umgebaut, damit im Haus weitergearbeitet werden kann.</p>
-      <a class="knopf" href="projekte.html#musterprojekt">Alle Musterprojekte ansehen</a>
+      <p class="schild">Früheres Projekt</p>
+      <h2>Modernisierung eines Bahnhofs in der Innenstadt</h2>
+      <p>In einem anderen Büro hat einer unserer Ingenieure die Planung der Elektro- und Fernmeldetechnik geleitet, vom ersten Konzept bis zum Entwurf.</p>
+      <a class="knopf" href="projekte.html">Alle früheren Projekte ansehen</a>
     </div>
   </section>
 
@@ -195,11 +193,11 @@
     </div>
   </section>
 
-  <!-- ===== MITARBEITEN: sobald es echte Stellen gibt, die Zeile mit "muster" löschen ===== -->
+  <!-- ===== MITARBEITEN: sobald es echte Stellen gibt, die Zeile mit "schild" löschen ===== -->
   <section id="mitarbeiten">
     <h2>Möchten Sie bei uns arbeiten?</h2>
     <div>
-      <p class="muster">Beispiel, noch keine offenen Stellen</p>
+      <p class="schild">Beispiel, noch keine offenen Stellen</p>
       <p>Wir suchen Menschen, die Elektrotechnik oder Fernmeldetechnik planen, ob mit viel Berufserfahrung oder direkt nach dem Abschluss. Sie begleiten Projekte vom ersten Konzept bis zur Abnahme und arbeiten direkt mit uns dreien zusammen.</p>
       <p>Eine kurze E-Mail genügt, ein Anschreiben ist nicht nötig.</p>
       <a class="knopf" href="mailto:info@example.com?subject=Bewerbung">Schreiben Sie uns</a>
@@ -223,12 +221,12 @@
         <p>Das hängt davon ab, wie groß und aufwendig Ihr Projekt ist und welche Leistungsphasen Sie brauchen. Das Honorar vereinbaren wir mit Ihnen, bevor wir anfangen. Kleine Pakete wie den Ladecheck gibt es zum Festpreis.</p>
       </details>
       <details>
-        <summary>Was brauchen Sie für ein erstes Gespräch?</summary>
-        <p>Die Adresse, vorhandene Pläne und eine grobe Vorstellung, was gebaut werden soll. Wenn noch etwas fehlt, klären wir das gemeinsam.</p>
+        <summary>Braucht unser Parkplatz Ladepunkte?</summary>
+        <p>Oft ja. Seit dem 1. Januar 2027 brauchen bestehende Gebäude mit mehr als 20 Stellplätzen, die nicht überwiegend zum Wohnen dienen, einen Ladepunkt je zehn Stellplätze oder vorbereitete Leitungswege für die Hälfte der Plätze. Es gibt Übergangsfristen und Ausnahmen. Was für Ihr Gebäude gilt, klären wir im Ladecheck.</p>
       </details>
       <details>
-        <summary>Können wir auch nur einzelne Leistungsphasen beauftragen?</summary>
-        <p>Ja. Sie können zum Beispiel nur die Ausführungsplanung oder nur die Ausschreibung beauftragen.</p>
+        <summary>Was brauchen Sie für ein erstes Gespräch?</summary>
+        <p>Die Adresse, vorhandene Pläne und eine grobe Vorstellung, was gebaut werden soll. Wenn noch etwas fehlt, klären wir das gemeinsam.</p>
       </details>
       <details>
         <summary>Arbeiten Sie auch für andere Ingenieurbüros?</summary>
